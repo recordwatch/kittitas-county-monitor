@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T21:19:14",
+  "generatedAt": "2026-11-28T22:19:14",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 328,
     "bookingsObserved": 214,
-    "releasesObserved": 231,
-    "inCustody": 97,
+    "releasesObserved": 233,
+    "inCustody": 95,
     "uniquePeople": 328
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-11-28",
       "booked": 2,
-      "released": 0
+      "released": 2
     }
   ],
   "topCharges": [
@@ -219,7 +219,12 @@
     {
       "name": "MAL MISCH 3RD DEG",
       "count": 12,
-      "pct": 1.8
+      "pct": 1.7
+    },
+    {
+      "name": "OPER VEH W/OUT IGNITION INTERLOCK",
+      "count": 12,
+      "pct": 1.7
     },
     {
       "name": "Assault 4th-Domestic Violence",
@@ -238,11 +243,6 @@
     },
     {
       "name": "DWLS 2ND DEGREE",
-      "count": 11,
-      "pct": 1.6
-    },
-    {
-      "name": "OPER VEH W/OUT IGNITION INTERLOCK",
       "count": 11,
       "pct": 1.6
     },
@@ -266,19 +266,19 @@
     {
       "name": "SUP",
       "count": 300,
-      "pct": 43.9,
+      "pct": 43.7,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 204,
-      "pct": 29.8,
+      "pct": 29.7,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 84,
-      "pct": 12.3,
+      "pct": 12.2,
       "label": "U.S. Marshals hold"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "OCC",
-      "count": 23,
-      "pct": 3.4,
+      "count": 25,
+      "pct": 3.6,
       "label": "OCC"
     },
     {
@@ -406,18 +406,18 @@
     }
   ],
   "releaseSources": {
-    "official": 230,
+    "official": 232,
     "observed": 1,
     "releasedListOnly": 30
   },
   "stay": {
-    "releasedCount": 231,
+    "releasedCount": 233,
     "medianDays": 2.5,
-    "meanDays": 25.8,
+    "meanDays": 25.6,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 77
+        "count": 78
       },
       {
         "label": "1–3 days",
@@ -429,7 +429,7 @@
       },
       {
         "label": "1–4 weeks",
-        "count": 38
+        "count": 39
       },
       {
         "label": "1–3 months",
@@ -444,11 +444,11 @@
     "currentLongestDaysHeld": 961.2
   },
   "bond": {
-    "withBond": 44,
+    "withBond": 42,
     "noBond": 53,
-    "medianBond": 87500,
+    "medianBond": 100000,
     "maxBond": 2000000,
-    "totalBond": 11491950
+    "totalBond": 11455950
   },
   "chargesPerBooking": 2.1
 }
