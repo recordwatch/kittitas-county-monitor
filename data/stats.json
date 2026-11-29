@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T10:19:15",
+  "generatedAt": "2026-11-29T11:19:16",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 328,
-    "bookingsObserved": 214,
+    "bookingsTracked": 329,
+    "bookingsObserved": 215,
     "releasesObserved": 233,
-    "inCustody": 95,
-    "uniquePeople": 328
+    "inCustody": 96,
+    "uniquePeople": 329
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -169,12 +169,12 @@
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 67,
-      "pct": 9.8
+      "pct": 9.7
     },
     {
       "name": "DWLS THIRD DEGREE",
       "count": 45,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "THEFT 3RD DEG",
@@ -271,8 +271,8 @@
     },
     {
       "name": "LDC",
-      "count": 204,
-      "pct": 29.7,
+      "count": 205,
+      "pct": 29.8,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 272,
-      "pct": 82.9
+      "count": 273,
+      "pct": 83
     },
     {
       "name": "Female",
       "count": 56,
-      "pct": 17.1
+      "pct": 17
     }
   ],
   "ages": {
@@ -323,7 +323,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 56
+        "count": 57
       },
       {
         "label": "25–34",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 91,
-      "pct": 28.3
+      "pct": 28.2
     },
     {
       "name": "SPOKANE, WA",
@@ -365,19 +365,19 @@
       "pct": 5.9
     },
     {
+      "name": "KITTITAS, WA",
+      "count": 8,
+      "pct": 2.5
+    },
+    {
       "name": "MOSES LAKE, WA",
       "count": 8,
       "pct": 2.5
     },
     {
-      "name": "KITTITAS, WA",
-      "count": 7,
-      "pct": 2.2
-    },
-    {
       "name": "NESPELEM, WA",
       "count": 5,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "OMAK, WA",
@@ -440,15 +440,15 @@
         "count": 17
       }
     ],
-    "currentMedianDaysHeld": 64.9,
-    "currentLongestDaysHeld": 961.7
+    "currentMedianDaysHeld": 65,
+    "currentLongestDaysHeld": 961.8
   },
   "bond": {
-    "withBond": 42,
+    "withBond": 43,
     "noBond": 53,
     "medianBond": 100000,
     "maxBond": 2000000,
-    "totalBond": 11455950
+    "totalBond": 11456450
   },
   "chargesPerBooking": 2.1
 }
