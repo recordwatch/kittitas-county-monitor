@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:19:18",
+  "generatedAt": "2026-11-30T14:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 333,
@@ -448,7 +448,7 @@
     "noBond": 52,
     "medianBond": 100000,
     "maxBond": 2000000,
-    "totalBond": 11425700
+    "totalBond": 11424800
   },
   "chargesPerBooking": 2.1
 }
