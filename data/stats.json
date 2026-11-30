@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-11-29T23:19:15",
+  "generatedAt": "2026-11-30T00:19:17",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 330,
-    "bookingsObserved": 216,
+    "bookingsTracked": 331,
+    "bookingsObserved": 217,
     "releasesObserved": 237,
-    "inCustody": 93,
-    "uniquePeople": 330
+    "inCustody": 94,
+    "uniquePeople": 331
   },
   "bookingsByDay": [
-    {
-      "date": "2026-10-31",
-      "booked": 2,
-      "released": 3
-    },
     {
       "date": "2026-11-01",
       "booked": 7,
@@ -156,15 +151,20 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 2,
+      "booked": 3,
       "released": 4
+    },
+    {
+      "date": "2026-11-30",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 70,
-      "pct": 10.1
+      "count": 71,
+      "pct": 10.3
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -189,7 +189,7 @@
     {
       "name": "HOLD FOR USM, FBI, MP",
       "count": 19,
-      "pct": 2.8
+      "pct": 2.7
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -283,8 +283,8 @@
     },
     {
       "name": "UDC",
-      "count": 54,
-      "pct": 7.8,
+      "count": 55,
+      "pct": 8,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -296,7 +296,7 @@
     {
       "name": "OS",
       "count": 10,
-      "pct": 1.5,
+      "pct": 1.4,
       "label": "OS"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 274,
-      "pct": 83
+      "count": 275,
+      "pct": 83.1
     },
     {
       "name": "Female",
       "count": 56,
-      "pct": 17
+      "pct": 16.9
     }
   ],
   "ages": {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 119
+        "count": 120
       },
       {
         "label": "45–54",
@@ -347,12 +347,12 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 92,
-      "pct": 28.4
+      "pct": 28.3
     },
     {
       "name": "SPOKANE, WA",
       "count": 31,
-      "pct": 9.6
+      "pct": 9.5
     },
     {
       "name": "CLE ELUM, WA",
@@ -362,7 +362,7 @@
     {
       "name": "YAKIMA, WA",
       "count": 19,
-      "pct": 5.9
+      "pct": 5.8
     },
     {
       "name": "KITTITAS, WA",
@@ -444,11 +444,11 @@
     "currentLongestDaysHeld": 962.3
   },
   "bond": {
-    "withBond": 41,
+    "withBond": 42,
     "noBond": 52,
     "medianBond": 100000,
     "maxBond": 2000000,
-    "totalBond": 11430700
+    "totalBond": 11431700
   },
   "chargesPerBooking": 2.1
 }
