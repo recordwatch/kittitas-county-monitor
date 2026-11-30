@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T22:19:16",
+  "generatedAt": "2026-11-29T23:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 329,
-    "bookingsObserved": 215,
+    "bookingsTracked": 330,
+    "bookingsObserved": 216,
     "releasesObserved": 237,
-    "inCustody": 92,
-    "uniquePeople": 329
+    "inCustody": 93,
+    "uniquePeople": 330
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-29",
-      "booked": 1,
+      "booked": 2,
       "released": 4
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 70,
-      "pct": 10.2
+      "pct": 10.1
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 300,
-      "pct": 43.7,
+      "pct": 43.5,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 205,
-      "pct": 29.8,
+      "count": 207,
+      "pct": 30,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "UDC",
       "count": 54,
-      "pct": 7.9,
+      "pct": 7.8,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 273,
+      "count": 274,
       "pct": 83
     },
     {
@@ -335,7 +335,7 @@
       },
       {
         "label": "45–54",
-        "count": 49
+        "count": 50
       },
       {
         "label": "55+",
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 91,
-      "pct": 28.2
+      "count": 92,
+      "pct": 28.4
     },
     {
       "name": "SPOKANE, WA",
@@ -440,15 +440,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 65.8,
-    "currentLongestDaysHeld": 962.2
+    "currentMedianDaysHeld": 65.5,
+    "currentLongestDaysHeld": 962.3
   },
   "bond": {
-    "withBond": 40,
+    "withBond": 41,
     "noBond": 52,
     "medianBond": 100000,
     "maxBond": 2000000,
-    "totalBond": 11429700
+    "totalBond": 11430700
   },
   "chargesPerBooking": 2.1
 }
