@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T08:19:15",
+  "generatedAt": "2026-11-30T09:19:17",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 332,
-    "bookingsObserved": 218,
+    "bookingsTracked": 333,
+    "bookingsObserved": 219,
     "releasesObserved": 237,
-    "inCustody": 95,
-    "uniquePeople": 332
+    "inCustody": 96,
+    "uniquePeople": 333
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-11-30",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
@@ -217,6 +217,11 @@
       "pct": 1.9
     },
     {
+      "name": "DWLS 2ND DEGREE",
+      "count": 12,
+      "pct": 1.7
+    },
+    {
       "name": "MAL MISCH 3RD DEG",
       "count": 12,
       "pct": 1.7
@@ -238,11 +243,6 @@
     },
     {
       "name": "Violation of DV NCO",
-      "count": 11,
-      "pct": 1.6
-    },
-    {
-      "name": "DWLS 2ND DEGREE",
       "count": 11,
       "pct": 1.6
     },
@@ -271,14 +271,14 @@
     },
     {
       "name": "LDC",
-      "count": 207,
-      "pct": 30,
+      "count": 208,
+      "pct": 30.1,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 84,
-      "pct": 12.2,
+      "pct": 12.1,
       "label": "U.S. Marshals hold"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 275,
-      "pct": 82.8
+      "count": 276,
+      "pct": 82.9
     },
     {
       "name": "Female",
       "count": 57,
-      "pct": 17.2
+      "pct": 17.1
     }
   ],
   "ages": {
@@ -335,7 +335,7 @@
       },
       {
         "label": "45–54",
-        "count": 50
+        "count": 51
       },
       {
         "label": "55+",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 92,
-      "pct": 28.2
+      "pct": 28.1
     },
     {
       "name": "SPOKANE, WA",
@@ -367,12 +367,12 @@
     {
       "name": "KITTITAS, WA",
       "count": 8,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "MOSES LAKE, WA",
       "count": 8,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "NESPELEM, WA",
@@ -400,7 +400,7 @@
       "pct": 1.2
     },
     {
-      "name": "SUNNYSIDE, WA",
+      "name": "SNOHOMISH, WA",
       "count": 3,
       "pct": 0.9
     }
@@ -440,15 +440,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 65.8,
+    "currentMedianDaysHeld": 63.9,
     "currentLongestDaysHeld": 962.7
   },
   "bond": {
-    "withBond": 42,
+    "withBond": 43,
     "noBond": 53,
     "medianBond": 100000,
     "maxBond": 2000000,
-    "totalBond": 11431700
+    "totalBond": 11432700
   },
   "chargesPerBooking": 2.1
 }
