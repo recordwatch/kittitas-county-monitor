@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T10:19:16",
+  "generatedAt": "2026-12-01T11:19:16",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 336,
-    "bookingsObserved": 222,
+    "bookingsTracked": 337,
+    "bookingsObserved": 223,
     "releasesObserved": 243,
-    "inCustody": 93,
-    "uniquePeople": 336
+    "inCustody": 94,
+    "uniquePeople": 337
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 73,
-      "pct": 10.5
+      "count": 74,
+      "pct": 10.6
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 302,
-      "pct": 43.4,
+      "pct": 43.3,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 210,
-      "pct": 30.2,
+      "count": 211,
+      "pct": 30.3,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 278,
-      "pct": 82.7
+      "count": 279,
+      "pct": 82.8
     },
     {
       "name": "Female",
       "count": 58,
-      "pct": 17.3
+      "pct": 17.2
     }
   ],
   "ages": {
@@ -327,7 +327,7 @@
       },
       {
         "label": "25–34",
-        "count": 81
+        "count": 82
       },
       {
         "label": "35–44",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 94,
-      "pct": 28.5
+      "pct": 28.4
     },
     {
       "name": "SPOKANE, WA",
@@ -357,20 +357,20 @@
     {
       "name": "CLE ELUM, WA",
       "count": 21,
-      "pct": 6.4
+      "pct": 6.3
     },
     {
       "name": "YAKIMA, WA",
       "count": 20,
-      "pct": 6.1
-    },
-    {
-      "name": "KITTITAS, WA",
-      "count": 8,
-      "pct": 2.4
+      "pct": 6
     },
     {
       "name": "MOSES LAKE, WA",
+      "count": 9,
+      "pct": 2.7
+    },
+    {
+      "name": "KITTITAS, WA",
       "count": 8,
       "pct": 2.4
     },
@@ -440,15 +440,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 66.9,
-    "currentLongestDaysHeld": 963.7
+    "currentMedianDaysHeld": 67,
+    "currentLongestDaysHeld": 963.8
   },
   "bond": {
-    "withBond": 39,
+    "withBond": 40,
     "noBond": 54,
     "medianBond": 100000,
     "maxBond": 2000000,
-    "totalBond": 11224800
+    "totalBond": 11249800
   },
   "chargesPerBooking": 2.1
 }
