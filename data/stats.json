@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T15:19:21",
+  "generatedAt": "2026-12-01T16:19:18",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 337,
-    "bookingsObserved": 223,
+    "bookingsTracked": 338,
+    "bookingsObserved": 224,
     "releasesObserved": 247,
-    "inCustody": 90,
-    "uniquePeople": 337
+    "inCustody": 91,
+    "uniquePeople": 338
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 2,
+      "booked": 3,
       "released": 4
     }
   ],
@@ -217,6 +217,11 @@
       "pct": 1.9
     },
     {
+      "name": "Assault 4th-Domestic Violence",
+      "count": 12,
+      "pct": 1.7
+    },
+    {
       "name": "DWLS 2ND DEGREE",
       "count": 12,
       "pct": 1.7
@@ -232,11 +237,6 @@
       "pct": 1.7
     },
     {
-      "name": "Assault 4th-Domestic Violence",
-      "count": 11,
-      "pct": 1.6
-    },
-    {
       "name": "CRIM TRESPASS 2ND",
       "count": 11,
       "pct": 1.6
@@ -247,6 +247,11 @@
       "pct": 1.6
     },
     {
+      "name": "RESISTING ARREST",
+      "count": 10,
+      "pct": 1.4
+    },
+    {
       "name": "THEFT 2ND DEGREE",
       "count": 9,
       "pct": 1.3
@@ -255,30 +260,25 @@
       "name": "CRIM TRESPASS 1ST",
       "count": 9,
       "pct": 1.3
-    },
-    {
-      "name": "RESISTING ARREST",
-      "count": 9,
-      "pct": 1.3
     }
   ],
   "courts": [
     {
       "name": "SUP",
       "count": 302,
-      "pct": 43.3,
+      "pct": 43.2,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 211,
-      "pct": 30.3,
+      "count": 213,
+      "pct": 30.5,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 84,
-      "pct": 12.1,
+      "pct": 12,
       "label": "U.S. Marshals hold"
     },
     {
@@ -310,12 +310,12 @@
     {
       "name": "Male",
       "count": 279,
-      "pct": 82.8
+      "pct": 82.5
     },
     {
       "name": "Female",
-      "count": 58,
-      "pct": 17.2
+      "count": 59,
+      "pct": 17.5
     }
   ],
   "ages": {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 121
+        "count": 122
       },
       {
         "label": "45–54",
@@ -347,12 +347,12 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 94,
-      "pct": 28.4
+      "pct": 28.3
     },
     {
       "name": "SPOKANE, WA",
       "count": 31,
-      "pct": 9.4
+      "pct": 9.3
     },
     {
       "name": "CLE ELUM, WA",
@@ -380,6 +380,11 @@
       "pct": 1.5
     },
     {
+      "name": "EASTON, WA",
+      "count": 4,
+      "pct": 1.2
+    },
+    {
       "name": "OMAK, WA",
       "count": 4,
       "pct": 1.2
@@ -398,11 +403,6 @@
       "name": "RENTON, WA",
       "count": 4,
       "pct": 1.2
-    },
-    {
-      "name": "SNOHOMISH, WA",
-      "count": 3,
-      "pct": 0.9
     }
   ],
   "releaseSources": {
@@ -440,15 +440,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 65.2,
-    "currentLongestDaysHeld": 963.9
+    "currentMedianDaysHeld": 63.3,
+    "currentLongestDaysHeld": 964
   },
   "bond": {
-    "withBond": 40,
+    "withBond": 41,
     "noBond": 50,
     "medianBond": 100000,
     "maxBond": 2000000,
-    "totalBond": 11249800
+    "totalBond": 11250300
   },
   "chargesPerBooking": 2.1
 }
