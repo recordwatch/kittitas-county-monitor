@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:19:16",
+  "generatedAt": "2026-12-02T09:10:37",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 341,
@@ -380,11 +380,6 @@
       "pct": 1.5
     },
     {
-      "name": "EASTON, WA",
-      "count": 4,
-      "pct": 1.2
-    },
-    {
       "name": "OMAK, WA",
       "count": 4,
       "pct": 1.2
@@ -403,6 +398,11 @@
       "name": "RENTON, WA",
       "count": 4,
       "pct": 1.2
+    },
+    {
+      "name": "KENT, WA",
+      "count": 3,
+      "pct": 0.9
     }
   ],
   "releaseSources": {
