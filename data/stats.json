@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:19:17",
+  "generatedAt": "2026-12-01T20:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 339,
@@ -271,8 +271,8 @@
     },
     {
       "name": "LDC",
-      "count": 215,
-      "pct": 30.7,
+      "count": 213,
+      "pct": 30.4,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "UDC",
-      "count": 56,
-      "pct": 8,
+      "count": 58,
+      "pct": 8.3,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -440,8 +440,8 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 61.4,
-    "currentLongestDaysHeld": 964.1
+    "currentMedianDaysHeld": 61.5,
+    "currentLongestDaysHeld": 964.2
   },
   "bond": {
     "withBond": 42,
