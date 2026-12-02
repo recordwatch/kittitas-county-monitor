@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T21:19:17",
+  "generatedAt": "2026-12-01T22:19:20",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 339,
-    "bookingsObserved": 225,
-    "releasesObserved": 247,
-    "inCustody": 92,
-    "uniquePeople": 339
+    "bookingsTracked": 340,
+    "bookingsObserved": 226,
+    "releasesObserved": 246,
+    "inCustody": 94,
+    "uniquePeople": 340
   },
   "bookingsByDay": [
     {
@@ -97,7 +97,7 @@
     {
       "date": "2026-11-19",
       "booked": 7,
-      "released": 4
+      "released": 3
     },
     {
       "date": "2026-11-20",
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-01",
-      "booked": 4,
+      "booked": 5,
       "released": 4
     }
   ],
@@ -209,17 +209,17 @@
     {
       "name": "OPER VEH W/OUT IGNITION INTERLOCK",
       "count": 13,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "HARASSMENT",
       "count": 13,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "POSS DEPICT OF MINOR/SEX EXPLI",
       "count": 13,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "Assault 4th-Domestic Violence",
@@ -265,14 +265,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 302,
-      "pct": 43.1,
+      "count": 301,
+      "pct": 42.9,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 213,
-      "pct": 30.4,
+      "count": 215,
+      "pct": 30.6,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -310,12 +310,12 @@
     {
       "name": "Male",
       "count": 280,
-      "pct": 82.6
+      "pct": 82.4
     },
     {
       "name": "Female",
-      "count": 59,
-      "pct": 17.4
+      "count": 60,
+      "pct": 17.6
     }
   ],
   "ages": {
@@ -323,7 +323,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 58
+        "count": 59
       },
       {
         "label": "25–34",
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 95,
-      "pct": 28.5
+      "count": 96,
+      "pct": 28.7
     },
     {
       "name": "SPOKANE, WA",
@@ -406,18 +406,18 @@
     }
   ],
   "releaseSources": {
-    "official": 246,
+    "official": 245,
     "observed": 1,
     "releasedListOnly": 31
   },
   "stay": {
-    "releasedCount": 247,
+    "releasedCount": 246,
     "medianDays": 2.6,
-    "meanDays": 26.1,
+    "meanDays": 26.2,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 82
+        "count": 81
       },
       {
         "label": "1–3 days",
@@ -440,15 +440,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 61.5,
+    "currentMedianDaysHeld": 58.5,
     "currentLongestDaysHeld": 964.2
   },
   "bond": {
-    "withBond": 42,
-    "noBond": 50,
-    "medianBond": 87500,
+    "withBond": 43,
+    "noBond": 51,
+    "medianBond": 75000,
     "maxBond": 2000000,
-    "totalBond": 11280300
+    "totalBond": 11281300
   },
   "chargesPerBooking": 2.1
 }
