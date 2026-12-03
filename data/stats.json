@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-02T23:19:17",
+  "generatedAt": "2026-12-03T00:19:16",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 341,
-    "bookingsObserved": 227,
+    "bookingsTracked": 342,
+    "bookingsObserved": 228,
     "releasesObserved": 251,
-    "inCustody": 90,
-    "uniquePeople": 341
+    "inCustody": 91,
+    "uniquePeople": 342
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-03",
-      "booked": 6,
-      "released": 6
-    },
     {
       "date": "2026-11-04",
       "booked": 0,
@@ -156,8 +151,13 @@
     },
     {
       "date": "2026-12-02",
-      "booked": 1,
+      "booked": 2,
       "released": 4
+    },
+    {
+      "date": "2026-12-03",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -222,6 +222,11 @@
       "pct": 1.8
     },
     {
+      "name": "CRIM TRESPASS 2ND",
+      "count": 12,
+      "pct": 1.7
+    },
+    {
       "name": "Assault 4th-Domestic Violence",
       "count": 12,
       "pct": 1.7
@@ -237,14 +242,9 @@
       "pct": 1.7
     },
     {
-      "name": "CRIM TRESPASS 2ND",
-      "count": 11,
-      "pct": 1.6
-    },
-    {
       "name": "Violation of DV NCO",
       "count": 11,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "RESISTING ARREST",
@@ -266,7 +266,7 @@
     {
       "name": "SUP",
       "count": 305,
-      "pct": 43.1,
+      "pct": 43,
       "label": "Superior Court"
     },
     {
@@ -278,7 +278,7 @@
     {
       "name": "USM",
       "count": 84,
-      "pct": 11.9,
+      "pct": 11.8,
       "label": "U.S. Marshals hold"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "OCC",
-      "count": 25,
-      "pct": 3.5,
+      "count": 26,
+      "pct": 3.7,
       "label": "OCC"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 281,
-      "pct": 82.4
+      "count": 282,
+      "pct": 82.5
     },
     {
       "name": "Female",
       "count": 60,
-      "pct": 17.6
+      "pct": 17.5
     }
   ],
   "ages": {
@@ -327,7 +327,7 @@
       },
       {
         "label": "25–34",
-        "count": 83
+        "count": 84
       },
       {
         "label": "35–44",
@@ -347,12 +347,12 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 96,
-      "pct": 28.7
+      "pct": 28.6
     },
     {
       "name": "SPOKANE, WA",
       "count": 31,
-      "pct": 9.3
+      "pct": 9.2
     },
     {
       "name": "CLE ELUM, WA",
@@ -366,8 +366,8 @@
     },
     {
       "name": "MOSES LAKE, WA",
-      "count": 9,
-      "pct": 2.7
+      "count": 10,
+      "pct": 3
     },
     {
       "name": "KITTITAS, WA",
@@ -440,15 +440,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 66.5,
+    "currentMedianDaysHeld": 64.6,
     "currentLongestDaysHeld": 965.3
   },
   "bond": {
-    "withBond": 43,
+    "withBond": 44,
     "noBond": 47,
     "medianBond": 75000,
     "maxBond": 2000000,
-    "totalBond": 11304800
+    "totalBond": 11305400
   },
   "chargesPerBooking": 2.1
 }
