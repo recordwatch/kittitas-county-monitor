@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:19:17",
+  "generatedAt": "2026-12-02T18:19:17",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 341,
@@ -163,13 +163,13 @@
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 74,
-      "pct": 10.5
+      "count": 75,
+      "pct": 10.6
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 67,
-      "pct": 9.5
+      "pct": 9.4
     },
     {
       "name": "DWLS THIRD DEGREE",
@@ -271,7 +271,7 @@
     },
     {
       "name": "LDC",
-      "count": 216,
+      "count": 217,
       "pct": 30.6,
       "label": "Lower Kittitas District Court"
     },
@@ -441,7 +441,7 @@
       }
     ],
     "currentMedianDaysHeld": 66.3,
-    "currentLongestDaysHeld": 965
+    "currentLongestDaysHeld": 965.1
   },
   "bond": {
     "withBond": 43,
