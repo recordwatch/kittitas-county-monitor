@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T16:19:20",
+  "generatedAt": "2026-12-03T17:19:17",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 344,
-    "bookingsObserved": 230,
-    "releasesObserved": 255,
-    "inCustody": 89,
-    "uniquePeople": 344
+    "bookingsTracked": 346,
+    "bookingsObserved": 232,
+    "releasesObserved": 256,
+    "inCustody": 90,
+    "uniquePeople": 346
   },
   "bookingsByDay": [
     {
@@ -156,30 +156,30 @@
     },
     {
       "date": "2026-12-03",
-      "booked": 2,
-      "released": 4
+      "booked": 4,
+      "released": 5
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 75,
-      "pct": 10.5
+      "pct": 10.4
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 67,
-      "pct": 9.4
+      "pct": 9.3
     },
     {
       "name": "DWLS THIRD DEGREE",
       "count": 47,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "THEFT 3RD DEG",
       "count": 27,
-      "pct": 3.8
+      "pct": 3.7
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -202,6 +202,11 @@
       "pct": 2.2
     },
     {
+      "name": "HARASSMENT",
+      "count": 15,
+      "pct": 2.1
+    },
+    {
       "name": "ASSAULT 2ND DEGREE",
       "count": 15,
       "pct": 2.1
@@ -213,11 +218,6 @@
     },
     {
       "name": "OPER VEH W/OUT IGNITION INTERLOCK",
-      "count": 13,
-      "pct": 1.8
-    },
-    {
-      "name": "HARASSMENT",
       "count": 13,
       "pct": 1.8
     },
@@ -254,31 +254,31 @@
     {
       "name": "ASLT 4TH DOMESTIC VIOLENCE",
       "count": 9,
-      "pct": 1.3
+      "pct": 1.2
     },
     {
       "name": "THEFT 2ND DEGREE",
       "count": 9,
-      "pct": 1.3
+      "pct": 1.2
     }
   ],
   "courts": [
     {
       "name": "SUP",
-      "count": 307,
-      "pct": 43.1,
+      "count": 314,
+      "pct": 43.6,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 218,
-      "pct": 30.6,
+      "pct": 30.3,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 85,
-      "pct": 11.9,
+      "pct": 11.8,
       "label": "U.S. Marshals hold"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 282,
-      "pct": 82
+      "count": 284,
+      "pct": 82.1
     },
     {
       "name": "Female",
       "count": 62,
-      "pct": 18
+      "pct": 17.9
     }
   ],
   "ages": {
@@ -335,11 +335,11 @@
       },
       {
         "label": "45–54",
-        "count": 52
+        "count": 53
       },
       {
         "label": "55+",
-        "count": 24
+        "count": 25
       }
     ]
   },
@@ -347,17 +347,17 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 98,
-      "pct": 29
+      "pct": 28.8
     },
     {
       "name": "SPOKANE, WA",
       "count": 31,
-      "pct": 9.2
+      "pct": 9.1
     },
     {
       "name": "CLE ELUM, WA",
-      "count": 21,
-      "pct": 6.2
+      "count": 22,
+      "pct": 6.5
     },
     {
       "name": "YAKIMA, WA",
@@ -367,7 +367,7 @@
     {
       "name": "MOSES LAKE, WA",
       "count": 10,
-      "pct": 3
+      "pct": 2.9
     },
     {
       "name": "KITTITAS, WA",
@@ -406,18 +406,18 @@
     }
   ],
   "releaseSources": {
-    "official": 254,
+    "official": 255,
     "observed": 1,
-    "releasedListOnly": 31
+    "releasedListOnly": 32
   },
   "stay": {
-    "releasedCount": 255,
+    "releasedCount": 256,
     "medianDays": 2.6,
-    "meanDays": 25.6,
+    "meanDays": 25.5,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 84
+        "count": 85
       },
       {
         "label": "1–3 days",
@@ -440,12 +440,12 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 69.2,
+    "currentMedianDaysHeld": 67.3,
     "currentLongestDaysHeld": 966
   },
   "bond": {
     "withBond": 42,
-    "noBond": 47,
+    "noBond": 48,
     "medianBond": 87500,
     "maxBond": 2000000,
     "totalBond": 11215800
