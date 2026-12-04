@@ -24,6 +24,126 @@
     "baseline": false
   },
   {
+    "id": "45882",
+    "localId": "109819",
+    "name": "COLE, SEAN DAVID",
+    "age": 41,
+    "city": "YAKIMA, WA",
+    "bookedAt": "2026-12-04T09:05:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "statute": "HOLD",
+        "caseNumber": "HOLD",
+        "court": "USM"
+      }
+    ],
+    "bondTotal": null,
+    "detailsCheckedAt": "2026-12-04T10:36:13",
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T10:36:13",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "46519",
+    "localId": "110966",
+    "name": "JUDGE, ZACK JAY",
+    "age": 34,
+    "city": "SPOKANE VALLEY, WA",
+    "bookedAt": "2026-12-04T09:05:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "statute": "HOLD",
+        "caseNumber": "HOLD",
+        "court": "USM"
+      }
+    ],
+    "bondTotal": null,
+    "detailsCheckedAt": "2026-12-04T10:36:13",
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T10:36:13",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "47326",
+    "localId": "112434",
+    "name": "MARCHAND, LEWIS PATRICK",
+    "age": 66,
+    "city": "OMAK, WA",
+    "bookedAt": "2026-12-04T09:05:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "statute": "HOLD",
+        "caseNumber": "HOLD",
+        "court": "USM"
+      }
+    ],
+    "bondTotal": null,
+    "detailsCheckedAt": "2026-12-04T10:36:13",
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T10:36:13",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "46313",
+    "localId": "110604",
+    "name": "MCCREA, WARREN EUGENE",
+    "age": 38,
+    "city": "GRAND COULEE, WA",
+    "bookedAt": "2026-12-04T09:05:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "statute": "HOLD",
+        "caseNumber": "HOLD",
+        "court": "USM"
+      }
+    ],
+    "bondTotal": null,
+    "detailsCheckedAt": "2026-12-04T10:36:13",
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T10:36:13",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "47985",
+    "localId": "113607",
+    "name": "REASONABLE, ROBERT A",
+    "age": 25,
+    "city": "UNKNOWN, WA",
+    "bookedAt": "2026-12-04T09:05:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "statute": "HOLD",
+        "caseNumber": "HOLD",
+        "court": "USM"
+      }
+    ],
+    "bondTotal": null,
+    "detailsCheckedAt": "2026-12-04T10:36:13",
+    "status": "in_custody",
+    "firstSeen": "2026-12-04T10:36:13",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "47982",
     "name": "LARSEN, BRIAN LOCKRUM",
     "age": 39,
@@ -271,7 +391,7 @@
       }
     ],
     "bondTotal": 15000,
-    "detailsCheckedAt": "2026-12-04T07:19:17",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-12-02T02:19:18",
     "releasedAt": null,
@@ -409,7 +529,7 @@
       }
     ],
     "bondTotal": 15000,
-    "detailsCheckedAt": "2026-12-04T07:19:17",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-12-01T11:19:16",
     "releasedAt": null,
@@ -1228,7 +1348,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-04T07:19:17",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-11-20T17:19:16",
     "releasedAt": null,
@@ -1806,7 +1926,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-04T07:19:17",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-11-13T11:19:17",
     "releasedAt": null,
@@ -2022,7 +2142,7 @@
       }
     ],
     "bondTotal": 75000,
-    "detailsCheckedAt": "2026-12-04T07:19:17",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-11-12T14:19:14",
     "releasedAt": null,
@@ -2755,7 +2875,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-04T07:19:17",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-11-06T12:19:15",
     "releasedAt": null,
@@ -4248,7 +4368,7 @@
       }
     ],
     "bondTotal": 300000,
-    "detailsCheckedAt": "2026-12-04T07:19:17",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-24T03:19:14",
     "releasedAt": null,
@@ -5168,7 +5288,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-04T07:19:17",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-16T13:19:13",
     "releasedAt": null,
@@ -5192,7 +5312,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-04T07:19:17",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-16T13:19:13",
     "releasedAt": null,
@@ -5546,7 +5666,7 @@
       }
     ],
     "bondTotal": 25100,
-    "detailsCheckedAt": "2026-12-04T07:19:17",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-13T22:19:14",
     "releasedAt": null,
@@ -7097,7 +7217,7 @@
       }
     ],
     "bondTotal": 5000,
-    "detailsCheckedAt": "2026-12-04T06:19:16",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -7145,7 +7265,7 @@
       }
     ],
     "bondTotal": 2700,
-    "detailsCheckedAt": "2026-12-04T06:19:16",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -7205,7 +7325,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-04T06:19:16",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -8158,7 +8278,7 @@
       }
     ],
     "bondTotal": 25000,
-    "detailsCheckedAt": "2026-12-04T06:19:16",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -8230,11 +8350,11 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-11-10T13:19:15",
-    "status": "released",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
+    "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
-    "releasedAt": "2026-11-10T12:15:00",
-    "releaseSource": "official",
+    "releasedAt": null,
+    "releaseSource": null,
     "baseline": true
   },
   {
@@ -9060,7 +9180,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-04T06:19:16",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9132,7 +9252,7 @@
       }
     ],
     "bondTotal": 750000,
-    "detailsCheckedAt": "2026-12-04T06:19:16",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9740,7 +9860,7 @@
       }
     ],
     "bondTotal": 60000,
-    "detailsCheckedAt": "2026-12-04T06:19:16",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9902,7 +10022,7 @@
       }
     ],
     "bondTotal": 500000,
-    "detailsCheckedAt": "2026-12-04T06:19:16",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10688,7 +10808,7 @@
       }
     ],
     "bondTotal": 500000,
-    "detailsCheckedAt": "2026-12-04T06:19:16",
+    "detailsCheckedAt": "2026-12-04T10:36:13",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
