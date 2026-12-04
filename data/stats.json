@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T13:19:16",
+  "generatedAt": "2026-12-04T14:19:21",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 354,
-    "bookingsObserved": 240,
+    "bookingsTracked": 355,
+    "bookingsObserved": 241,
     "releasesObserved": 260,
-    "inCustody": 94,
-    "uniquePeople": 354
+    "inCustody": 95,
+    "uniquePeople": 355
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 6,
+      "booked": 7,
       "released": 2
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 27,
-      "pct": 3.7
+      "count": 28,
+      "pct": 3.8
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -247,44 +247,44 @@
       "pct": 1.5
     },
     {
-      "name": "RESISTING ARREST",
+      "name": "BURGLARY 2ND DEGREE",
       "count": 10,
       "pct": 1.4
     },
     {
-      "name": "ASLT 4TH DOMESTIC VIOLENCE",
-      "count": 9,
-      "pct": 1.2
+      "name": "THEFT 2ND DEGREE",
+      "count": 10,
+      "pct": 1.4
     },
     {
-      "name": "THEFT 2ND DEGREE",
-      "count": 9,
-      "pct": 1.2
+      "name": "RESISTING ARREST",
+      "count": 10,
+      "pct": 1.4
     }
   ],
   "courts": [
     {
       "name": "SUP",
-      "count": 319,
-      "pct": 43.5,
+      "count": 324,
+      "pct": 43.8,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 220,
-      "pct": 30,
+      "pct": 29.8,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 91,
-      "pct": 12.4,
+      "pct": 12.3,
       "label": "U.S. Marshals hold"
     },
     {
       "name": "UDC",
       "count": 58,
-      "pct": 7.9,
+      "pct": 7.8,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 291,
-      "pct": 82.2
+      "count": 292,
+      "pct": 82.3
     },
     {
       "name": "Female",
       "count": 63,
-      "pct": 17.8
+      "pct": 17.7
     }
   ],
   "ages": {
@@ -327,7 +327,7 @@
       },
       {
         "label": "25–34",
-        "count": 87
+        "count": 88
       },
       {
         "label": "35–44",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 98,
-      "pct": 28.2
+      "pct": 28.1
     },
     {
       "name": "SPOKANE, WA",
@@ -440,12 +440,12 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 59.6,
+    "currentMedianDaysHeld": 59.1,
     "currentLongestDaysHeld": 966.9
   },
   "bond": {
     "withBond": 42,
-    "noBond": 52,
+    "noBond": 53,
     "medianBond": 100000,
     "maxBond": 2000000,
     "totalBond": 11646800
