@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T09:19:18",
+  "generatedAt": "2026-12-04T10:19:17",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 348,
-    "bookingsObserved": 234,
-    "releasesObserved": 259,
+    "bookingsTracked": 349,
+    "bookingsObserved": 235,
+    "releasesObserved": 260,
     "inCustody": 89,
-    "uniquePeople": 348
+    "uniquePeople": 349
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 0,
-      "released": 0
+      "booked": 1,
+      "released": 1
     }
   ],
   "topCharges": [
@@ -168,8 +168,8 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 67,
-      "pct": 9.2
+      "count": 68,
+      "pct": 9.3
     },
     {
       "name": "DWLS THIRD DEGREE",
@@ -277,8 +277,8 @@
     },
     {
       "name": "USM",
-      "count": 85,
-      "pct": 11.7,
+      "count": 86,
+      "pct": 11.8,
       "label": "U.S. Marshals hold"
     },
     {
@@ -310,12 +310,12 @@
     {
       "name": "Male",
       "count": 286,
-      "pct": 82.2
+      "pct": 81.9
     },
     {
       "name": "Female",
-      "count": 62,
-      "pct": 17.8
+      "count": 63,
+      "pct": 18.1
     }
   ],
   "ages": {
@@ -335,7 +335,7 @@
       },
       {
         "label": "45–54",
-        "count": 53
+        "count": 54
       },
       {
         "label": "55+",
@@ -347,12 +347,12 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 98,
-      "pct": 28.7
+      "pct": 28.6
     },
     {
       "name": "SPOKANE, WA",
       "count": 31,
-      "pct": 9.1
+      "pct": 9
     },
     {
       "name": "CLE ELUM, WA",
@@ -406,14 +406,14 @@
     }
   ],
   "releaseSources": {
-    "official": 259,
+    "official": 260,
     "observed": 0,
     "releasedListOnly": 34
   },
   "stay": {
-    "releasedCount": 259,
+    "releasedCount": 260,
     "medianDays": 2.5,
-    "meanDays": 25.6,
+    "meanDays": 25.8,
     "buckets": [
       {
         "label": "< 1 day",
@@ -433,14 +433,14 @@
       },
       {
         "label": "1–3 months",
-        "count": 48
+        "count": 49
       },
       {
         "label": "3+ months",
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 66,
+    "currentMedianDaysHeld": 62,
     "currentLongestDaysHeld": 966.7
   },
   "bond": {
