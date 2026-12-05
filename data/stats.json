@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T01:38:30",
+  "generatedAt": "2026-12-05T06:19:14",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 358,
-    "bookingsObserved": 244,
+    "bookingsTracked": 359,
+    "bookingsObserved": 245,
     "releasesObserved": 260,
-    "inCustody": 98,
-    "uniquePeople": 358
+    "inCustody": 99,
+    "uniquePeople": 359
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 1,
+      "booked": 2,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 80,
-      "pct": 10.3
+      "count": 81,
+      "pct": 10.4
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -173,8 +173,8 @@
     },
     {
       "name": "DWLS THIRD DEGREE",
-      "count": 49,
-      "pct": 6.3
+      "count": 50,
+      "pct": 6.4
     },
     {
       "name": "THEFT 3RD DEG",
@@ -194,12 +194,12 @@
     {
       "name": "POSSESION OF A CONTROLLED SUBS",
       "count": 19,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "HARASSMENT",
       "count": 19,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -207,14 +207,14 @@
       "pct": 2.3
     },
     {
-      "name": "ASSAULT 2ND DEGREE",
+      "name": "OPER VEH W/OUT IGNITION INTERLOCK",
       "count": 16,
       "pct": 2.1
     },
     {
-      "name": "OPER VEH W/OUT IGNITION INTERLOCK",
-      "count": 15,
-      "pct": 1.9
+      "name": "ASSAULT 2ND DEGREE",
+      "count": 16,
+      "pct": 2.1
     },
     {
       "name": "DWLS 2ND DEGREE",
@@ -234,12 +234,12 @@
     {
       "name": "CRIM TRESPASS 2ND",
       "count": 12,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "MAL MISCH 3RD DEG",
       "count": 12,
-      "pct": 1.6
+      "pct": 1.5
     },
     {
       "name": "UNLAW POSS FIREARM",
@@ -266,19 +266,19 @@
     {
       "name": "SUP",
       "count": 348,
-      "pct": 45.1,
+      "pct": 44.9,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 225,
-      "pct": 29.1,
+      "count": 228,
+      "pct": 29.4,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 91,
-      "pct": 11.8,
+      "pct": 11.7,
       "label": "U.S. Marshals hold"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 295,
-      "pct": 82.4
+      "count": 296,
+      "pct": 82.5
     },
     {
       "name": "Female",
       "count": 63,
-      "pct": 17.6
+      "pct": 17.5
     }
   ],
   "ages": {
@@ -327,7 +327,7 @@
       },
       {
         "label": "25–34",
-        "count": 90
+        "count": 91
       },
       {
         "label": "35–44",
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 98,
-      "pct": 27.8
+      "count": 99,
+      "pct": 28
     },
     {
       "name": "SPOKANE, WA",
@@ -357,12 +357,12 @@
     {
       "name": "CLE ELUM, WA",
       "count": 22,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "YAKIMA, WA",
       "count": 21,
-      "pct": 6
+      "pct": 5.9
     },
     {
       "name": "MOSES LAKE, WA",
@@ -372,7 +372,7 @@
     {
       "name": "KITTITAS, WA",
       "count": 9,
-      "pct": 2.6
+      "pct": 2.5
     },
     {
       "name": "OMAK, WA",
@@ -402,7 +402,7 @@
     {
       "name": "WAPATO, WA",
       "count": 3,
-      "pct": 0.9
+      "pct": 0.8
     }
   ],
   "releaseSources": {
@@ -440,15 +440,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 56.1,
-    "currentLongestDaysHeld": 967.4
+    "currentMedianDaysHeld": 55.1,
+    "currentLongestDaysHeld": 967.6
   },
   "bond": {
-    "withBond": 43,
+    "withBond": 44,
     "noBond": 55,
-    "medianBond": 100000,
+    "medianBond": 87500,
     "maxBond": 2000000,
-    "totalBond": 11653300
+    "totalBond": 11653800
   },
   "chargesPerBooking": 2.2
 }
