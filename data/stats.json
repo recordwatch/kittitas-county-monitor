@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:19:13",
+  "generatedAt": "2026-12-04T22:19:16",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 357,
@@ -164,7 +164,7 @@
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 78,
-      "pct": 10.2
+      "pct": 10.1
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -174,12 +174,12 @@
     {
       "name": "DWLS THIRD DEGREE",
       "count": 48,
-      "pct": 6.3
+      "pct": 6.2
     },
     {
       "name": "THEFT 3RD DEG",
       "count": 28,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -192,14 +192,14 @@
       "pct": 2.6
     },
     {
-      "name": "HARASSMENT",
+      "name": "POSSESION OF A CONTROLLED SUBS",
       "count": 19,
       "pct": 2.5
     },
     {
-      "name": "POSSESION OF A CONTROLLED SUBS",
-      "count": 18,
-      "pct": 2.3
+      "name": "HARASSMENT",
+      "count": 19,
+      "pct": 2.5
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -266,19 +266,19 @@
     {
       "name": "SUP",
       "count": 348,
-      "pct": 45.4,
+      "pct": 45.3,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 223,
-      "pct": 29.1,
+      "count": 225,
+      "pct": 29.3,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 91,
-      "pct": 11.9,
+      "pct": 11.8,
       "label": "U.S. Marshals hold"
     },
     {
@@ -440,7 +440,7 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 57,
+    "currentMedianDaysHeld": 57.1,
     "currentLongestDaysHeld": 967.2
   },
   "bond": {
@@ -450,5 +450,5 @@
     "maxBond": 2000000,
     "totalBond": 11646800
   },
-  "chargesPerBooking": 2.1
+  "chargesPerBooking": 2.2
 }
