@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T16:19:14",
+  "generatedAt": "2026-12-04T17:19:19",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 355,
-    "bookingsObserved": 241,
+    "bookingsTracked": 356,
+    "bookingsObserved": 242,
     "releasesObserved": 260,
-    "inCustody": 95,
-    "uniquePeople": 355
+    "inCustody": 96,
+    "uniquePeople": 356
   },
   "bookingsByDay": [
     {
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-04",
-      "booked": 7,
+      "booked": 8,
       "released": 2
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 76,
-      "pct": 10.3
+      "count": 77,
+      "pct": 10.4
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 73,
-      "pct": 9.9
+      "pct": 9.8
     },
     {
       "name": "DWLS THIRD DEGREE",
@@ -202,6 +202,11 @@
       "pct": 2.3
     },
     {
+      "name": "OPER VEH W/OUT IGNITION INTERLOCK",
+      "count": 15,
+      "pct": 2
+    },
+    {
       "name": "HARASSMENT",
       "count": 15,
       "pct": 2
@@ -212,27 +217,22 @@
       "pct": 2
     },
     {
-      "name": "OPER VEH W/OUT IGNITION INTERLOCK",
-      "count": 14,
-      "pct": 1.9
+      "name": "DWLS 2ND DEGREE",
+      "count": 13,
+      "pct": 1.7
     },
     {
       "name": "Assault 4th-Domestic Violence",
       "count": 13,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "POSS DEPICT OF MINOR/SEX EXPLI",
       "count": 13,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "CRIM TRESPASS 2ND",
-      "count": 12,
-      "pct": 1.6
-    },
-    {
-      "name": "DWLS 2ND DEGREE",
       "count": 12,
       "pct": 1.6
     },
@@ -249,30 +249,30 @@
     {
       "name": "BURGLARY 2ND DEGREE",
       "count": 10,
-      "pct": 1.4
+      "pct": 1.3
     },
     {
       "name": "THEFT 2ND DEGREE",
       "count": 10,
-      "pct": 1.4
+      "pct": 1.3
     },
     {
       "name": "RESISTING ARREST",
       "count": 10,
-      "pct": 1.4
+      "pct": 1.3
     }
   ],
   "courts": [
     {
       "name": "SUP",
       "count": 324,
-      "pct": 43.8,
+      "pct": 43.7,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 220,
-      "pct": 29.8,
+      "count": 223,
+      "pct": 30.1,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -290,13 +290,13 @@
     {
       "name": "OCC",
       "count": 27,
-      "pct": 3.7,
+      "pct": 3.6,
       "label": "OCC"
     },
     {
       "name": "OS",
       "count": 10,
-      "pct": 1.4,
+      "pct": 1.3,
       "label": "OS"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 292,
+      "count": 293,
       "pct": 82.3
     },
     {
@@ -327,7 +327,7 @@
       },
       {
         "label": "25–34",
-        "count": 88
+        "count": 89
       },
       {
         "label": "35–44",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 98,
-      "pct": 28.1
+      "pct": 28
     },
     {
       "name": "SPOKANE, WA",
@@ -371,8 +371,8 @@
     },
     {
       "name": "KITTITAS, WA",
-      "count": 8,
-      "pct": 2.3
+      "count": 9,
+      "pct": 2.6
     },
     {
       "name": "OMAK, WA",
@@ -440,12 +440,12 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 59.2,
+    "currentMedianDaysHeld": 58,
     "currentLongestDaysHeld": 967
   },
   "bond": {
     "withBond": 42,
-    "noBond": 53,
+    "noBond": 54,
     "medianBond": 100000,
     "maxBond": 2000000,
     "totalBond": 11646800
