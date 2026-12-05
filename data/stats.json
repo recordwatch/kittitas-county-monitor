@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T01:19:16",
+  "generatedAt": "2026-12-05T01:38:30",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 357,
-    "bookingsObserved": 243,
+    "bookingsTracked": 358,
+    "bookingsObserved": 244,
     "releasesObserved": 260,
-    "inCustody": 97,
-    "uniquePeople": 357
+    "inCustody": 98,
+    "uniquePeople": 358
   },
   "bookingsByDay": [
     {
@@ -156,25 +156,25 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 78,
-      "pct": 10.1
+      "count": 80,
+      "pct": 10.3
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 73,
-      "pct": 9.5
+      "pct": 9.4
     },
     {
       "name": "DWLS THIRD DEGREE",
-      "count": 48,
-      "pct": 6.2
+      "count": 49,
+      "pct": 6.3
     },
     {
       "name": "THEFT 3RD DEG",
@@ -184,7 +184,7 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 22,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "HOLD FOR USM, FBI, MP",
@@ -214,7 +214,7 @@
     {
       "name": "OPER VEH W/OUT IGNITION INTERLOCK",
       "count": 15,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "DWLS 2ND DEGREE",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 348,
-      "pct": 45.3,
+      "pct": 45.1,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 225,
-      "pct": 29.3,
+      "pct": 29.1,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -283,14 +283,14 @@
     },
     {
       "name": "UDC",
-      "count": 58,
-      "pct": 7.6,
+      "count": 61,
+      "pct": 7.9,
       "label": "Upper Kittitas District Court"
     },
     {
       "name": "OCC",
-      "count": 27,
-      "pct": 3.5,
+      "count": 28,
+      "pct": 3.6,
       "label": "OCC"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 294,
+      "count": 295,
       "pct": 82.4
     },
     {
@@ -323,7 +323,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 61
+        "count": 62
       },
       {
         "label": "25–34",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 98,
-      "pct": 27.9
+      "pct": 27.8
     },
     {
       "name": "SPOKANE, WA",
@@ -400,7 +400,7 @@
       "pct": 1.1
     },
     {
-      "name": "UNKNOWN, WA",
+      "name": "WAPATO, WA",
       "count": 3,
       "pct": 0.9
     }
@@ -440,15 +440,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 57.2,
+    "currentMedianDaysHeld": 56.1,
     "currentLongestDaysHeld": 967.4
   },
   "bond": {
-    "withBond": 42,
+    "withBond": 43,
     "noBond": 55,
     "medianBond": 100000,
     "maxBond": 2000000,
-    "totalBond": 11646800
+    "totalBond": 11653300
   },
   "chargesPerBooking": 2.2
 }
