@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:19:17",
+  "generatedAt": "2026-12-04T19:19:20",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 357,
@@ -347,12 +347,12 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 98,
-      "pct": 28
+      "pct": 27.9
     },
     {
       "name": "SPOKANE, WA",
       "count": 31,
-      "pct": 8.9
+      "pct": 8.8
     },
     {
       "name": "CLE ELUM, WA",
@@ -366,8 +366,8 @@
     },
     {
       "name": "MOSES LAKE, WA",
-      "count": 10,
-      "pct": 2.9
+      "count": 11,
+      "pct": 3.1
     },
     {
       "name": "KITTITAS, WA",
