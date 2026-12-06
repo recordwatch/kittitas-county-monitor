@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T15:19:15",
+  "generatedAt": "2026-12-05T16:19:16",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 359,
-    "bookingsObserved": 245,
+    "bookingsTracked": 360,
+    "bookingsObserved": 246,
     "releasesObserved": 261,
-    "inCustody": 98,
-    "uniquePeople": 359
+    "inCustody": 99,
+    "uniquePeople": 360
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-05",
-      "booked": 2,
+      "booked": 3,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 81,
-      "pct": 10.4
+      "count": 82,
+      "pct": 10.6
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 348,
-      "pct": 44.9,
+      "pct": 44.8,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 228,
-      "pct": 29.4,
+      "count": 229,
+      "pct": 29.5,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 296,
+      "count": 297,
       "pct": 82.5
     },
     {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 126
+        "count": 127
       },
       {
         "label": "45–54",
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 99,
-      "pct": 28
+      "count": 100,
+      "pct": 28.2
     },
     {
       "name": "SPOKANE, WA",
@@ -440,12 +440,12 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 56.6,
-    "currentLongestDaysHeld": 967.9
+    "currentMedianDaysHeld": 55.6,
+    "currentLongestDaysHeld": 968
   },
   "bond": {
     "withBond": 44,
-    "noBond": 54,
+    "noBond": 55,
     "medianBond": 87500,
     "maxBond": 2000000,
     "totalBond": 11653800
