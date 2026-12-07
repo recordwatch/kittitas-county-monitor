@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:19:15",
+  "generatedAt": "2026-12-07T05:19:20",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 367,
@@ -163,8 +163,8 @@
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 85,
-      "pct": 10.8
+      "count": 86,
+      "pct": 11
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -189,7 +189,7 @@
     {
       "name": "HOLD FOR USM, FBI, MP",
       "count": 20,
-      "pct": 2.6
+      "pct": 2.5
     },
     {
       "name": "POSSESION OF A CONTROLLED SUBS",
@@ -271,8 +271,8 @@
     },
     {
       "name": "LDC",
-      "count": 235,
-      "pct": 30,
+      "count": 236,
+      "pct": 30.1,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -444,11 +444,11 @@
     "currentLongestDaysHeld": 969.5
   },
   "bond": {
-    "withBond": 49,
-    "noBond": 55,
-    "medianBond": 60000,
+    "withBond": 50,
+    "noBond": 54,
+    "medianBond": 55000,
     "maxBond": 2000000,
-    "totalBond": 11745300
+    "totalBond": 11760300
   },
   "chargesPerBooking": 2.1
 }
