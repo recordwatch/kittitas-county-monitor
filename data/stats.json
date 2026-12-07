@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T19:19:15",
+  "generatedAt": "2026-12-06T20:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 364,
-    "bookingsObserved": 250,
+    "bookingsTracked": 365,
+    "bookingsObserved": 251,
     "releasesObserved": 263,
-    "inCustody": 101,
-    "uniquePeople": 364
+    "inCustody": 102,
+    "uniquePeople": 365
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 1,
+      "booked": 2,
       "released": 2
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 83,
-      "pct": 10.6
+      "count": 84,
+      "pct": 10.7
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -271,8 +271,8 @@
     },
     {
       "name": "LDC",
-      "count": 232,
-      "pct": 29.7,
+      "count": 233,
+      "pct": 29.8,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 301,
+      "count": 302,
       "pct": 82.7
     },
     {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 127
+        "count": 128
       },
       {
         "label": "45–54",
@@ -347,12 +347,12 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 102,
-      "pct": 28.5
+      "pct": 28.4
     },
     {
       "name": "SPOKANE, WA",
       "count": 31,
-      "pct": 8.7
+      "pct": 8.6
     },
     {
       "name": "CLE ELUM, WA",
@@ -362,7 +362,7 @@
     {
       "name": "YAKIMA, WA",
       "count": 21,
-      "pct": 5.9
+      "pct": 5.8
     },
     {
       "name": "MOSES LAKE, WA",
@@ -385,6 +385,11 @@
       "pct": 1.4
     },
     {
+      "name": "TACOMA, WA",
+      "count": 4,
+      "pct": 1.1
+    },
+    {
       "name": "EVERETT, WA",
       "count": 4,
       "pct": 1.1
@@ -398,11 +403,6 @@
       "name": "RENTON, WA",
       "count": 4,
       "pct": 1.1
-    },
-    {
-      "name": "WAPATO, WA",
-      "count": 3,
-      "pct": 0.8
     }
   ],
   "releaseSources": {
@@ -440,12 +440,12 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 54.4,
-    "currentLongestDaysHeld": 969.1
+    "currentMedianDaysHeld": 54.2,
+    "currentLongestDaysHeld": 969.2
   },
   "bond": {
     "withBond": 49,
-    "noBond": 52,
+    "noBond": 53,
     "medianBond": 60000,
     "maxBond": 2000000,
     "totalBond": 11745300
