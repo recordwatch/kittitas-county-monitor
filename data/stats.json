@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-06T23:19:18",
+  "generatedAt": "2026-12-07T00:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 366,
-    "bookingsObserved": 252,
+    "bookingsTracked": 367,
+    "bookingsObserved": 253,
     "releasesObserved": 263,
-    "inCustody": 103,
-    "uniquePeople": 366
+    "inCustody": 104,
+    "uniquePeople": 367
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-07",
-      "booked": 3,
-      "released": 4
-    },
     {
       "date": "2026-11-08",
       "booked": 3,
@@ -156,15 +151,20 @@
     },
     {
       "date": "2026-12-06",
-      "booked": 3,
+      "booked": 4,
       "released": 2
+    },
+    {
+      "date": "2026-12-07",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 84,
-      "pct": 10.7
+      "count": 85,
+      "pct": 10.8
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 348,
-      "pct": 44.5,
+      "pct": 44.4,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 234,
-      "pct": 29.9,
+      "count": 235,
+      "pct": 30,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -302,14 +302,14 @@
     {
       "name": "CEMU",
       "count": 9,
-      "pct": 1.2,
+      "pct": 1.1,
       "label": "CEMU"
     }
   ],
   "sex": [
     {
       "name": "Male",
-      "count": 303,
+      "count": 304,
       "pct": 82.8
     },
     {
@@ -335,7 +335,7 @@
       },
       {
         "label": "45–54",
-        "count": 56
+        "count": 57
       },
       {
         "label": "55+",
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 102,
-      "pct": 28.3
+      "count": 103,
+      "pct": 28.5
     },
     {
       "name": "SPOKANE, WA",
@@ -367,7 +367,7 @@
     {
       "name": "MOSES LAKE, WA",
       "count": 11,
-      "pct": 3.1
+      "pct": 3
     },
     {
       "name": "KITTITAS, WA",
@@ -440,12 +440,12 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 54.1,
+    "currentMedianDaysHeld": 52.8,
     "currentLongestDaysHeld": 969.3
   },
   "bond": {
     "withBond": 49,
-    "noBond": 54,
+    "noBond": 55,
     "medianBond": 60000,
     "maxBond": 2000000,
     "totalBond": 11745300
