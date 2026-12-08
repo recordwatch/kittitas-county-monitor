@@ -1,5 +1,59 @@
 [
   {
+    "id": "44269",
+    "localId": "112660",
+    "name": "PETE, IRA CHARLES",
+    "age": 40,
+    "city": "TOPPENISH, WA",
+    "bookedAt": "2026-12-08T09:30:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "VEHICLE PROWLING",
+        "statute": "9A.52.100",
+        "caseNumber": "42665ELL/WRT",
+        "court": "LDC"
+      },
+      {
+        "description": "THEFT 3RD DEG",
+        "statute": "9A.56.050",
+        "caseNumber": "42655ELL/WRT",
+        "court": "LDC"
+      }
+    ],
+    "bondTotal": 15000,
+    "detailsCheckedAt": "2026-12-08T12:19:15",
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T12:19:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "47838",
+    "localId": "113632",
+    "name": "WILCOX, GAVIN JOHN",
+    "age": 24,
+    "city": "WALLA WALLA, WA",
+    "bookedAt": "2026-12-08T09:30:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "statute": "7.105.450.1",
+        "caseNumber": "CC2026324ELL/WRT",
+        "court": "LDC"
+      }
+    ],
+    "bondTotal": 15000,
+    "detailsCheckedAt": "2026-12-08T12:19:15",
+    "status": "in_custody",
+    "firstSeen": "2026-12-08T12:19:15",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "9074",
     "name": "DWINELL, NATHAN JON",
     "age": 46,
@@ -41,7 +95,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-12-07T13:19:17",
     "releasedAt": null,
@@ -240,7 +294,7 @@
       }
     ],
     "bondTotal": 15000,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-12-05T16:42:41",
     "releasedAt": null,
@@ -498,7 +552,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-12-04T10:19:17",
     "releasedAt": null,
@@ -849,7 +903,7 @@
       }
     ],
     "bondTotal": 2000,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-12-03T00:19:16",
     "releasedAt": null,
@@ -1938,7 +1992,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-11-20T17:19:16",
     "releasedAt": null,
@@ -2516,7 +2570,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-11-13T11:19:17",
     "releasedAt": null,
@@ -2732,7 +2786,7 @@
       }
     ],
     "bondTotal": 75000,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-11-12T14:19:14",
     "releasedAt": null,
@@ -2930,7 +2984,7 @@
       }
     ],
     "bondTotal": 5000,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-11-10T17:19:15",
     "releasedAt": null,
@@ -2954,7 +3008,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-11-10T14:06:35",
     "releasedAt": null,
@@ -2978,7 +3032,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-11-10T16:19:15",
     "releasedAt": null,
@@ -3002,7 +3056,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-11-10T16:19:15",
     "releasedAt": null,
@@ -3465,7 +3519,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-11-06T12:19:15",
     "releasedAt": null,
@@ -7717,7 +7771,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -8796,7 +8850,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9006,7 +9060,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9132,7 +9186,7 @@
       }
     ],
     "bondTotal": 100000,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9235,7 +9289,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10016,7 +10070,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10354,7 +10408,7 @@
       }
     ],
     "bondTotal": 165200,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11284,7 +11338,7 @@
       }
     ],
     "bondTotal": 705000,
-    "detailsCheckedAt": "2026-12-08T08:19:16",
+    "detailsCheckedAt": "2026-12-08T12:19:15",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,

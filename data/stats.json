@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T11:19:16",
+  "generatedAt": "2026-12-08T12:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 370,
-    "bookingsObserved": 256,
+    "bookingsTracked": 372,
+    "bookingsObserved": 258,
     "releasesObserved": 270,
-    "inCustody": 100,
-    "uniquePeople": 370
+    "inCustody": 102,
+    "uniquePeople": 372
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 0,
+      "booked": 2,
       "released": 1
     }
   ],
@@ -164,12 +164,12 @@
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 88,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 73,
-      "pct": 9.3
+      "pct": 9.2
     },
     {
       "name": "DWLS THIRD DEGREE",
@@ -178,8 +178,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 29,
-      "pct": 3.7
+      "count": 30,
+      "pct": 3.8
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -192,6 +192,11 @@
       "pct": 2.5
     },
     {
+      "name": "PROTECTION ORDER VIOLATION",
+      "count": 19,
+      "pct": 2.4
+    },
+    {
       "name": "POSSESION OF A CONTROLLED SUBS",
       "count": 19,
       "pct": 2.4
@@ -200,11 +205,6 @@
       "name": "HARASSMENT",
       "count": 19,
       "pct": 2.4
-    },
-    {
-      "name": "PROTECTION ORDER VIOLATION",
-      "count": 18,
-      "pct": 2.3
     },
     {
       "name": "OPER VEH W/OUT IGNITION INTERLOCK",
@@ -224,12 +224,12 @@
     {
       "name": "DWLS 2ND DEGREE",
       "count": 13,
-      "pct": 1.7
+      "pct": 1.6
     },
     {
       "name": "POSS DEPICT OF MINOR/SEX EXPLI",
       "count": 13,
-      "pct": 1.7
+      "pct": 1.6
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -266,19 +266,19 @@
     {
       "name": "SUP",
       "count": 347,
-      "pct": 44.1,
+      "pct": 44,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 236,
-      "pct": 30,
+      "count": 239,
+      "pct": 30.3,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 91,
-      "pct": 11.6,
+      "pct": 11.5,
       "label": "U.S. Marshals hold"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 306,
-      "pct": 82.7
+      "count": 308,
+      "pct": 82.8
     },
     {
       "name": "Female",
       "count": 64,
-      "pct": 17.3
+      "pct": 17.2
     }
   ],
   "ages": {
@@ -323,7 +323,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 64
+        "count": 65
       },
       {
         "label": "25–34",
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 129
+        "count": 130
       },
       {
         "label": "45–54",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 102,
-      "pct": 28
+      "pct": 27.9
     },
     {
       "name": "SPOKANE, WA",
@@ -440,15 +440,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 57.2,
+    "currentMedianDaysHeld": 55.9,
     "currentLongestDaysHeld": 970.8
   },
   "bond": {
-    "withBond": 47,
+    "withBond": 49,
     "noBond": 53,
     "medianBond": 75000,
     "maxBond": 2000000,
-    "totalBond": 12786800
+    "totalBond": 12816800
   },
   "chargesPerBooking": 2.1
 }
