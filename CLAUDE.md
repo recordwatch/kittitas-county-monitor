@@ -49,8 +49,25 @@ endpoint returns 401 — don't use it. Details still load after release.
 - Court codes: SUP Superior, LDC / UDC = Lower / Upper Kittitas District
   Court, USM = U.S. Marshals hold; OS, CEMU, OCC unknown.
 - Dates are `M/D/YYYY h:mm:ss AM/PM` Pacific; stored as `YYYY-MM-DDTHH:MM:SS`.
-- Safety: if the roster comes back empty or < 50% of the previous in-custody
-  count, the run exits non-zero without marking anyone released.
+- Safety: if the roster comes back empty, or more than 15% **and** more than
+  5 of the people in custody last run are missing from it by booking id,
+  the run exits non-zero without marking anyone released (was a 50% head
+  count drop until 2026-12-09). 15%, like Skagit, because it runs hourly and
+  releases bunch up per run: a backtest of 1,651 runs (2026-10..12-09) found
+  at most 8 of 115 people (7.0%) leaving between two runs. A trip writes
+  nothing, so it repeats every run until handled: for a real large drop, run
+  the workflow by hand with `allow_large_drop` checked (`ALLOW_LARGE_DROP=1`).
+  An empty roster is never accepted.
+- Column headers are checked before any table is read (`ROSTER_HEADERS`,
+  `RELEASED_HEADERS`, `DETAILS_HEADERS` in `scrapers/kittitas.js`, added
+  2026-12-09), because columns are read by position. A changed in-custody
+  header fails the run with nothing written. A changed released header logs
+  the error and drops that table, so release times fall back to `observed`
+  (retried for 3 days). A changed details header counts as a failed details
+  fetch, so the charges we have are kept.
+- Tests: `npm test` (parser header checks, and end-to-end runs of
+  `scrape.js` against built pages in a throwaway `DATA_DIR`, with
+  `SKIP_DETAILS=1`).
 
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's

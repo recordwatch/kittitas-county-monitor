@@ -78,12 +78,38 @@ function bookingIdOf($, row) {
   return ($(row).find('input.get-details').attr('id') || '').replace(/^id-/, '') || null;
 }
 
+// Columns are read by position, so headers are checked first (live page,
+// 2026-12-09). A changed in-custody header throws: the run fails with nothing
+// written. A changed released header drops that table (returned as
+// releasedHeaderError), so release times fall back to observed and are
+// retried. A changed details header throws inside parseDetails, which
+// fetchDetails turns into a failed fetch: the charges we have are kept.
+export const ROSTER_HEADERS = ['Name', 'Age', 'City & State', 'Local ID', 'Arrest Date', 'Arrest Info', 'Victim Info / Notification'];
+export const RELEASED_HEADERS = ['Name', 'Age', 'City & State', 'Arrest Date', 'Released Date', 'Arrest Info', 'Victim Info / Notification'];
+export const DETAILS_HEADERS = ['Statute', 'Offense', 'Case', 'Court'];
+
+function headersOf($, table) {
+  return $(table).first().children('thead').find('th').toArray().map(th => clean($(th).text()));
+}
+
+function sameHeaders(found, expected) {
+  return found.length === expected.length && found.every((h, i) => h === expected[i]);
+}
+
+const headerError = (what, expected, found) =>
+  `${what}: column headers changed (expected ${JSON.stringify(expected)}, got ${JSON.stringify(found)})`;
+
 // The page holds two tables: #tblRoster-here (in custody: name, age,
 // city & state, local id, arrest date) and #tblRoster-released (recent
 // releases: name, age, city & state, arrest date, released date). The
 // county's page sometimes repeats a row; callers dedupe by id.
 export function parseRoster(html) {
   const $ = cheerio.load(html);
+  const hereHeaders = headersOf($, '#tblRoster-here');
+  if (!sameHeaders(hereHeaders, ROSTER_HEADERS)) throw new Error(headerError('Roster', ROSTER_HEADERS, hereHeaders));
+  const releasedHeaders = headersOf($, '#tblRoster-released');
+  const releasedHeaderError = sameHeaders(releasedHeaders, RELEASED_HEADERS)
+    ? null : headerError('Released', RELEASED_HEADERS, releasedHeaders);
 
   const inCustody = $('#tblRoster-here tr.inmateRow').toArray().map(row => {
     const [name, age, city, localId, arrestDate] = $(row).children('td').toArray().map(td => clean($(td).text()));
@@ -97,7 +123,7 @@ export function parseRoster(html) {
     };
   }).filter(p => p.id && p.name);
 
-  const released = $('#tblRoster-released tr').toArray().slice(1).map(row => {
+  const released = releasedHeaderError ? [] : $('#tblRoster-released tr').toArray().slice(1).map(row => {
     const [name, age, city, arrestDate, releasedDate] = $(row).children('td').toArray().map(td => clean($(td).text()));
     return {
       id: bookingIdOf($, row),
@@ -116,7 +142,7 @@ export function parseRoster(html) {
     __EVENTVALIDATION: $('#__EVENTVALIDATION').val()
   };
 
-  return { inCustody, released, formState };
+  return { inCustody, released, formState, releasedHeaderError };
 }
 
 // The details panel (#pnDetails) after a postback: "Sex: M", an offenses
@@ -126,6 +152,12 @@ export function parseDetails(html) {
   const panel = $('#pnDetails');
   const text = clean(panel.text());
   if (!/Offenses:/.test(text)) return null;
+  // The offenses table's header row is its first row (no thead).
+  const table = panel.find('table').first();
+  if (table.length) {
+    const found = table.find('tr').first().children('th').toArray().map(th => clean($(th).text()));
+    if (!sameHeaders(found, DETAILS_HEADERS)) throw new Error(headerError('Details', DETAILS_HEADERS, found));
+  }
 
   const charges = panel.find('table tr').toArray().slice(1).map(tr => {
     // toArray() rather than .map().get(): cheerio's map drops null results,
@@ -170,5 +202,7 @@ export async function fetchRoster() {
   const html = process.env.ROSTER_HTML_FILE
     ? fs.readFileSync(process.env.ROSTER_HTML_FILE, 'utf-8')
     : await requestWithRetry(ROSTER_URL);
-  return parseRoster(html);
+  const roster = parseRoster(html);
+  if (roster.releasedHeaderError) console.error(`${roster.releasedHeaderError}; release times fall back to observed this run`);
+  return roster;
 }
