@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T15:19:16",
+  "generatedAt": "2026-12-08T16:19:25",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 372,
-    "bookingsObserved": 258,
-    "releasesObserved": 270,
+    "bookingsTracked": 373,
+    "bookingsObserved": 259,
+    "releasesObserved": 271,
     "inCustody": 102,
-    "uniquePeople": 372
+    "uniquePeople": 373
   },
   "bookingsByDay": [
     {
@@ -156,20 +156,20 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 2,
-      "released": 2
+      "booked": 3,
+      "released": 3
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 89,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 73,
-      "pct": 9.2
+      "count": 74,
+      "pct": 9.3
     },
     {
       "name": "DWLS THIRD DEGREE",
@@ -272,13 +272,13 @@
     {
       "name": "LDC",
       "count": 240,
-      "pct": 30.4,
+      "pct": 30.3,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
-      "count": 91,
-      "pct": 11.5,
+      "count": 92,
+      "pct": 11.6,
       "label": "U.S. Marshals hold"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 308,
+      "count": 309,
       "pct": 82.8
     },
     {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 130
+        "count": 131
       },
       {
         "label": "45–54",
@@ -347,12 +347,12 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 102,
-      "pct": 27.9
+      "pct": 27.8
     },
     {
       "name": "SPOKANE, WA",
-      "count": 31,
-      "pct": 8.5
+      "count": 32,
+      "pct": 8.7
     },
     {
       "name": "CLE ELUM, WA",
@@ -407,13 +407,13 @@
   ],
   "releaseSources": {
     "official": 270,
-    "observed": 0,
+    "observed": 1,
     "releasedListOnly": 36
   },
   "stay": {
-    "releasedCount": 270,
+    "releasedCount": 271,
     "medianDays": 2.5,
-    "meanDays": 24.8,
+    "meanDays": 25,
     "buckets": [
       {
         "label": "< 1 day",
@@ -433,22 +433,22 @@
       },
       {
         "label": "1–3 months",
-        "count": 49
+        "count": 50
       },
       {
         "label": "3+ months",
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 56,
-    "currentLongestDaysHeld": 970.9
+    "currentMedianDaysHeld": 54.5,
+    "currentLongestDaysHeld": 971
   },
   "bond": {
-    "withBond": 50,
-    "noBond": 52,
-    "medianBond": 67500,
+    "withBond": 49,
+    "noBond": 53,
+    "medianBond": 75000,
     "maxBond": 2000000,
-    "totalBond": 12832800
+    "totalBond": 12830100
   },
   "chargesPerBooking": 2.1
 }
