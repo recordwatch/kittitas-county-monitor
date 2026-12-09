@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T18:19:20",
+  "generatedAt": "2026-12-08T19:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 377,
-    "bookingsObserved": 263,
+    "bookingsTracked": 378,
+    "bookingsObserved": 264,
     "releasesObserved": 270,
-    "inCustody": 107,
-    "uniquePeople": 377
+    "inCustody": 108,
+    "uniquePeople": 378
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-08",
-      "booked": 7,
+      "booked": 8,
       "released": 3
     }
   ],
@@ -222,6 +222,11 @@
       "pct": 1.9
     },
     {
+      "name": "CRIM TRESPASS 2ND",
+      "count": 13,
+      "pct": 1.6
+    },
+    {
       "name": "DWLS 2ND DEGREE",
       "count": 13,
       "pct": 1.6
@@ -230,11 +235,6 @@
       "name": "POSS DEPICT OF MINOR/SEX EXPLI",
       "count": 13,
       "pct": 1.6
-    },
-    {
-      "name": "CRIM TRESPASS 2ND",
-      "count": 12,
-      "pct": 1.5
     },
     {
       "name": "MAL MISCH 3RD DEG",
@@ -271,8 +271,8 @@
     },
     {
       "name": "LDC",
-      "count": 241,
-      "pct": 30.3,
+      "count": 242,
+      "pct": 30.4,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "UDC",
       "count": 64,
-      "pct": 8.1,
+      "pct": 8,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 313,
-      "pct": 83
+      "count": 314,
+      "pct": 83.1
     },
     {
       "name": "Female",
       "count": 64,
-      "pct": 17
+      "pct": 16.9
     }
   ],
   "ages": {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 132
+        "count": 133
       },
       {
         "label": "45–54",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 102,
-      "pct": 27.5
+      "pct": 27.4
     },
     {
       "name": "SPOKANE, WA",
@@ -356,8 +356,8 @@
     },
     {
       "name": "CLE ELUM, WA",
-      "count": 23,
-      "pct": 6.2
+      "count": 24,
+      "pct": 6.5
     },
     {
       "name": "YAKIMA, WA",
@@ -440,15 +440,15 @@
         "count": 18
       }
     ],
-    "currentMedianDaysHeld": 53.3,
+    "currentMedianDaysHeld": 50.4,
     "currentLongestDaysHeld": 971.1
   },
   "bond": {
-    "withBond": 49,
+    "withBond": 50,
     "noBond": 58,
-    "medianBond": 75000,
+    "medianBond": 67500,
     "maxBond": 2000000,
-    "totalBond": 12830100
+    "totalBond": 12830200
   },
   "chargesPerBooking": 2.1
 }
