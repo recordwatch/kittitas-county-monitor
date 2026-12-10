@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T14:19:18",
+  "generatedAt": "2026-12-10T15:19:17",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 378,
-    "bookingsObserved": 264,
+    "bookingsTracked": 379,
+    "bookingsObserved": 265,
     "releasesObserved": 277,
-    "inCustody": 101,
-    "uniquePeople": 378
+    "inCustody": 102,
+    "uniquePeople": 379
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-10",
-      "booked": 0,
+      "booked": 1,
       "released": 4
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 89,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -265,14 +265,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 347,
-      "pct": 43.5,
+      "count": 349,
+      "pct": 43.7,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 243,
-      "pct": 30.5,
+      "pct": 30.4,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 314,
+      "count": 315,
       "pct": 83.1
     },
     {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 133
+        "count": 134
       },
       {
         "label": "45–54",
@@ -346,18 +346,18 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 102,
-      "pct": 27.4
+      "count": 103,
+      "pct": 27.6
     },
     {
       "name": "SPOKANE, WA",
       "count": 33,
-      "pct": 8.9
+      "pct": 8.8
     },
     {
       "name": "CLE ELUM, WA",
       "count": 24,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "YAKIMA, WA",
@@ -367,7 +367,7 @@
     {
       "name": "MOSES LAKE, WA",
       "count": 11,
-      "pct": 3
+      "pct": 2.9
     },
     {
       "name": "KITTITAS, WA",
@@ -440,15 +440,15 @@
         "count": 21
       }
     ],
-    "currentMedianDaysHeld": 55.1,
+    "currentMedianDaysHeld": 53.3,
     "currentLongestDaysHeld": 972.9
   },
   "bond": {
     "withBond": 43,
-    "noBond": 58,
+    "noBond": 59,
     "medianBond": 75000,
     "maxBond": 2000000,
-    "totalBond": 11412000
+    "totalBond": 11397000
   },
   "chargesPerBooking": 2.1
 }
