@@ -660,20 +660,20 @@
         "court": "SUP"
       },
       {
-        "description": "OBSTRUCT PUBL SERVANT",
-        "statute": "9A.76.020.3",
+        "description": "POSSESION OF A CONTROLLED SUBS",
+        "statute": "69.50.4013",
         "caseNumber": "2610025819",
         "court": "SUP"
       },
       {
-        "description": "POSSESION OF A CONTROLLED SUBS",
-        "statute": "69.50.4013",
+        "description": "OBSTRUCT PUBL SERVANT",
+        "statute": "9A.76.020.3",
         "caseNumber": "2610025819",
         "court": "SUP"
       }
     ],
     "bondTotal": 50000,
-    "detailsCheckedAt": "2026-12-10T23:19:17",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-12-04T17:28:54",
     "releasedAt": null,
@@ -690,9 +690,9 @@
     "sex": "M",
     "charges": [
       {
-        "description": "DRIVING UNDER THE INFLUENCE",
-        "statute": "46.61.502",
-        "caseNumber": "18676KCS/COMM",
+        "description": "DWLS 2ND DEGREE",
+        "statute": "46.20.342.1B",
+        "caseNumber": "5A0818187KCS/COMM",
         "court": "LDC"
       },
       {
@@ -702,14 +702,14 @@
         "court": "LDC"
       },
       {
-        "description": "DWLS 2ND DEGREE",
-        "statute": "46.20.342.1B",
-        "caseNumber": "5A0818187KCS/COMM",
+        "description": "DRIVING UNDER THE INFLUENCE",
+        "statute": "46.61.502",
+        "caseNumber": "18676KCS/COMM",
         "court": "LDC"
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-12-04T17:19:19",
     "releasedAt": null,
@@ -829,7 +829,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-12-04T10:36:13",
     "releasedAt": null,
@@ -853,7 +853,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-12-04T10:36:13",
     "releasedAt": null,
@@ -1203,118 +1203,10 @@
     "sex": "M",
     "charges": [
       {
-        "description": "DISPLAY/CONCEAL DANGEROUS WPN",
-        "statute": "9.41.250",
-        "caseNumber": "26CR82431ELL/WRT",
-        "court": "LDC"
-      },
-      {
         "description": "OPER VEH W/OUT IGNITION INTERLOCK",
         "statute": "46.20.740",
         "caseNumber": "26CR82431ELL/WRT",
         "court": "LDC"
-      },
-      {
-        "description": "ASSAULT 2ND DEGREE",
-        "statute": "9A.36.021.1",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "UNLAW POSS FIREARM",
-        "statute": "9.41.040",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "FORGERY",
-        "statute": "9A.60.020",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "POSS STOLEN PROP 2",
-        "statute": "9A.56.160",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "ASSAULT 2ND DEGREE",
-        "statute": "9A.36.021.1",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "UNLAW POSS FIREARM",
-        "statute": "9.41.040",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "UNLAW POSS FIREARM",
-        "statute": "9.41.040",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "UNLAW POSS FIREARM",
-        "statute": "9.41.040",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "UNLAW POSS FIREARM",
-        "statute": "9.41.040",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "UNLAW POSS FIREARM",
-        "statute": "9.41.040",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "ASSAULT 4TH DEGREE",
-        "statute": "9A.36.041",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "HARASSMENT",
-        "statute": "9A.46.020",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "RECKLESS ENDANGER",
-        "statute": "9A.36.050",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "RECKLESS ENDANGER",
-        "statute": "9A.36.050",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "HARASSMENT",
-        "statute": "9A.46.020",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "ASSAULT 4TH DEGREE",
-        "statute": "9A.36.041",
-        "caseNumber": "2610025619",
-        "court": "SUP"
-      },
-      {
-        "description": "HARASSMENT",
-        "statute": "9A.46.020",
-        "caseNumber": "2610025619",
-        "court": "SUP"
       },
       {
         "description": "POSS / DELIVERY VUCSA",
@@ -1323,8 +1215,110 @@
         "court": "SUP"
       },
       {
-        "description": "POSS STOLEN PROP 2",
-        "statute": "9A.56.160",
+        "description": "UNLAW POSS FIREARM",
+        "statute": "9.41.040",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "UNLAW POSS FIREARM",
+        "statute": "9.41.040",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "UNLAW POSS FIREARM",
+        "statute": "9.41.040",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "UNLAW POSS FIREARM",
+        "statute": "9.41.040",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "UNLAW POSS FIREARM",
+        "statute": "9.41.040",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "UNLAW POSS FIREARM",
+        "statute": "9.41.040",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "DISPLAY/CONCEAL DANGEROUS WPN",
+        "statute": "9.41.250",
+        "caseNumber": "26CR82431ELL/WRT",
+        "court": "LDC"
+      },
+      {
+        "description": "DISPLAY/CONCEAL DANGEROUS WPN",
+        "statute": "9.41.250",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "DISPLAY/CONCEAL DANGEROUS WPN",
+        "statute": "9.41.250",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "ASSAULT 2ND DEGREE",
+        "statute": "9A.36.021.1",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "ASSAULT 2ND DEGREE",
+        "statute": "9A.36.021.1",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "statute": "9A.36.041",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "statute": "9A.36.041",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "RECKLESS ENDANGER",
+        "statute": "9A.36.050",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "RECKLESS ENDANGER",
+        "statute": "9A.36.050",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "HARASSMENT",
+        "statute": "9A.46.020",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "HARASSMENT",
+        "statute": "9A.46.020",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "HARASSMENT",
+        "statute": "9A.46.020",
         "caseNumber": "2610025619",
         "court": "SUP"
       },
@@ -1335,20 +1329,26 @@
         "court": "SUP"
       },
       {
-        "description": "DISPLAY/CONCEAL DANGEROUS WPN",
-        "statute": "9.41.250",
+        "description": "POSS STOLEN PROP 2",
+        "statute": "9A.56.160",
         "caseNumber": "2610025619",
         "court": "SUP"
       },
       {
-        "description": "DISPLAY/CONCEAL DANGEROUS WPN",
-        "statute": "9.41.250",
+        "description": "POSS STOLEN PROP 2",
+        "statute": "9A.56.160",
+        "caseNumber": "2610025619",
+        "court": "SUP"
+      },
+      {
+        "description": "FORGERY",
+        "statute": "9A.60.020",
         "caseNumber": "2610025619",
         "court": "SUP"
       }
     ],
     "bondTotal": 1030000,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-12-01T17:19:15",
     "releasedAt": null,
@@ -1529,7 +1529,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-11-30T07:19:14",
     "releasedAt": null,
@@ -3500,10 +3500,10 @@
     "sex": "F",
     "charges": [
       {
-        "description": "RESIDENTIAL BURGLARY",
-        "statute": "9A.52.025",
-        "caseNumber": "2610024119",
-        "court": "SUP"
+        "description": "DRIVING UNDER THE INFLUENCE",
+        "statute": "46.61.502",
+        "caseNumber": "26CR138045KCS/COMM",
+        "court": "LDC"
       },
       {
         "description": "Violation of DV NCO",
@@ -3512,14 +3512,14 @@
         "court": "SUP"
       },
       {
-        "description": "DRIVING UNDER THE INFLUENCE",
-        "statute": "46.61.502",
-        "caseNumber": "26CR138045KCS/COMM",
-        "court": "LDC"
+        "description": "RESIDENTIAL BURGLARY",
+        "statute": "9A.52.025",
+        "caseNumber": "2610024119",
+        "court": "SUP"
       }
     ],
     "bondTotal": 100000,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-11-09T00:19:21",
     "releasedAt": null,
@@ -3754,7 +3754,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-11-06T12:19:15",
     "releasedAt": null,
@@ -5168,50 +5168,8 @@
     "sex": "M",
     "charges": [
       {
-        "description": "RESIDENTIAL BURGLARY",
-        "statute": "9A.52.025",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "ASSAULT 4TH DEGREE",
-        "statute": "9A.36.041",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
         "description": "FURNISH/CONSUME ALCOH TO MINOR",
         "statute": "66.44.270",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "RESISTING ARREST",
-        "statute": "9A.76.040",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "OBS PUB SER",
-        "statute": "9A.76.020",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "BURGLARY 1ST",
-        "statute": "9A.52.020",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "VEHICLE PROWLING",
-        "statute": "9A.52.100",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "MAL MIS 2ND",
-        "statute": "9A.48.080",
         "caseNumber": "2610023219",
         "court": "SUP"
       },
@@ -5222,8 +5180,20 @@
         "court": "SUP"
       },
       {
+        "description": "ASSAULT 4TH DEGREE",
+        "statute": "9A.36.041",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
         "description": "HARASSMENT",
         "statute": "9A.46.020",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
+        "description": "MAL MIS 2ND",
+        "statute": "9A.48.080",
         "caseNumber": "2610023219",
         "court": "SUP"
       },
@@ -5234,8 +5204,38 @@
         "court": "SUP"
       },
       {
+        "description": "BURGLARY 1ST",
+        "statute": "9A.52.020",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
+        "description": "RESIDENTIAL BURGLARY",
+        "statute": "9A.52.025",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
+        "description": "VEHICLE PROWLING",
+        "statute": "9A.52.100",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
         "description": "OBS PUB SER",
         "statute": "9A.76.020",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
+        "description": "OBS PUB SER",
+        "statute": "9A.76.020",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
+        "description": "RESISTING ARREST",
+        "statute": "9A.76.040",
         "caseNumber": "2610023219",
         "court": "SUP"
       },
@@ -5247,7 +5247,7 @@
       }
     ],
     "bondTotal": 300000,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-24T03:19:14",
     "releasedAt": null,
@@ -5517,7 +5517,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-22T18:19:13",
     "releasedAt": null,
@@ -9241,7 +9241,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9265,7 +9265,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9295,7 +9295,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9421,7 +9421,7 @@
       }
     ],
     "bondTotal": 100000,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9524,7 +9524,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9800,44 +9800,14 @@
     "sex": "M",
     "charges": [
       {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2610016719",
-        "court": "SUP"
-      },
-      {
         "description": "UNLAWFUL POSS FRARM 2ND DEGREE",
         "statute": "9.41.040(2)(a)",
         "caseNumber": "2610016719",
         "court": "SUP"
       },
       {
-        "description": "RAPE OF A CHILD",
-        "statute": "9A.44.073",
-        "caseNumber": "2610016719",
-        "court": "SUP"
-      },
-      {
         "description": "SEXUAL/EXPLOIT MINOR",
         "statute": "9.68A.040",
-        "caseNumber": "2610016719",
-        "court": "SUP"
-      },
-      {
-        "description": "RAPE OF A CHILD",
-        "statute": "9A.44.073",
-        "caseNumber": "2610016719",
-        "court": "SUP"
-      },
-      {
-        "description": "RAPE OF A CHILD",
-        "statute": "9A.44.073",
-        "caseNumber": "2610016719",
-        "court": "SUP"
-      },
-      {
-        "description": "RAPE OF A CHILD",
-        "statute": "9A.44.073",
         "caseNumber": "2610016719",
         "court": "SUP"
       },
@@ -9880,12 +9850,42 @@
       {
         "description": "POSS DEPICT OF MINOR/SEX EXPLI",
         "statute": "9.68A.070",
+        "caseNumber": "2610016719",
+        "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2610016719",
+        "court": "SUP"
+      },
+      {
+        "description": "RAPE OF A CHILD",
+        "statute": "9A.44.073",
+        "caseNumber": "2610016719",
+        "court": "SUP"
+      },
+      {
+        "description": "RAPE OF A CHILD",
+        "statute": "9A.44.073",
+        "caseNumber": "2610016719",
+        "court": "SUP"
+      },
+      {
+        "description": "RAPE OF A CHILD",
+        "statute": "9A.44.073",
+        "caseNumber": "2610016719",
+        "court": "SUP"
+      },
+      {
+        "description": "RAPE OF A CHILD",
+        "statute": "9A.44.073",
         "caseNumber": "2610016719",
         "court": "SUP"
       }
     ],
     "bondTotal": 750000,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9909,7 +9909,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11170,14 +11170,8 @@
     "sex": "M",
     "charges": [
       {
-        "description": "UNLAWFUL IMPRISONMMT",
-        "statute": "9A.40.040",
-        "caseNumber": "2610002919",
-        "court": "SUP"
-      },
-      {
-        "description": "OBSTRUCT PUBL SERVANT",
-        "statute": "9A.76.020.3",
+        "description": "DWLS THIRD DEGREE",
+        "statute": "46.20.342.1C",
         "caseNumber": "2610002919",
         "court": "SUP"
       },
@@ -11194,8 +11188,8 @@
         "court": "SUP"
       },
       {
-        "description": "DWLS THIRD DEGREE",
-        "statute": "46.20.342.1C",
+        "description": "POSS / DELIVERY VUCSA",
+        "statute": "69.50.401",
         "caseNumber": "2610002919",
         "court": "SUP"
       },
@@ -11206,26 +11200,32 @@
         "court": "SUP"
       },
       {
-        "description": "UNDECTABLE/UNTRACEABLE FIREARMS",
-        "statute": "9.41.325",
-        "caseNumber": "2610002919",
-        "court": "SUP"
-      },
-      {
         "description": "MACHINE GUN PROHIBIT",
         "statute": "9.41.190",
         "caseNumber": "2610002919",
         "court": "SUP"
       },
       {
-        "description": "POSS / DELIVERY VUCSA",
-        "statute": "69.50.401",
+        "description": "UNDECTABLE/UNTRACEABLE FIREARMS",
+        "statute": "9.41.325",
+        "caseNumber": "2610002919",
+        "court": "SUP"
+      },
+      {
+        "description": "UNLAWFUL IMPRISONMMT",
+        "statute": "9A.40.040",
+        "caseNumber": "2610002919",
+        "court": "SUP"
+      },
+      {
+        "description": "OBSTRUCT PUBL SERVANT",
+        "statute": "9A.76.020.3",
         "caseNumber": "2610002919",
         "court": "SUP"
       }
     ],
     "bondTotal": 750000,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11422,14 +11422,8 @@
     "sex": "M",
     "charges": [
       {
-        "description": "COURT HRING- NOT Restitution",
-        "statute": "HOLD HEARING",
-        "caseNumber": "2510021719/TRPO",
-        "court": "SUP"
-      },
-      {
-        "description": "RESIDENTIAL BURGLARY",
-        "statute": "9A.52.025",
+        "description": "IDENTITY THEFT 2ND",
+        "statute": "9.35.020 (3)",
         "caseNumber": "2510021719/TRPO",
         "court": "SUP"
       },
@@ -11440,14 +11434,14 @@
         "court": "SUP"
       },
       {
-        "description": "THEFT 2ND DEGREE",
-        "statute": "9A.56.040.1",
+        "description": "RESIDENTIAL BURGLARY",
+        "statute": "9A.52.025",
         "caseNumber": "2510021719/TRPO",
         "court": "SUP"
       },
       {
-        "description": "IDENTITY THEFT 2ND",
-        "statute": "9.35.020 (3)",
+        "description": "THEFT 2ND DEGREE",
+        "statute": "9A.56.040.1",
         "caseNumber": "2510021719/TRPO",
         "court": "SUP"
       },
@@ -11456,10 +11450,16 @@
         "statute": "9A.56.050",
         "caseNumber": "2510021719/TRPO",
         "court": "SUP"
+      },
+      {
+        "description": "COURT HRING- NOT Restitution",
+        "statute": "HOLD HEARING",
+        "caseNumber": "2510021719/TRPO",
+        "court": "SUP"
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11674,6 +11674,12 @@
     "sex": "M",
     "charges": [
       {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2410009419/WRT",
+        "court": "SUP"
+      },
+      {
         "description": "RAPE 2",
         "statute": "9A.44.050(2)",
         "caseNumber": "2410009419/WRT",
@@ -11690,16 +11696,10 @@
         "statute": "9A.44.083",
         "caseNumber": "2410009419/WRT",
         "court": "SUP"
-      },
-      {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2410009419/WRT",
-        "court": "SUP"
       }
     ],
     "bondTotal": 500000,
-    "detailsCheckedAt": "2026-12-10T22:19:14",
+    "detailsCheckedAt": "2026-12-11T03:19:19",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
