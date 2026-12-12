@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:19:19",
+  "generatedAt": "2026-12-11T16:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 387,
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 104,
-      "pct": 27.4
+      "pct": 27.3
     },
     {
       "name": "SPOKANE, WA",
@@ -366,8 +366,8 @@
     },
     {
       "name": "MOSES LAKE, WA",
-      "count": 12,
-      "pct": 3.2
+      "count": 13,
+      "pct": 3.4
     },
     {
       "name": "KITTITAS, WA",
@@ -387,22 +387,22 @@
     {
       "name": "TACOMA, WA",
       "count": 4,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "EVERETT, WA",
       "count": 4,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "SEATTLE, WA",
       "count": 4,
-      "pct": 1.1
+      "pct": 1
     },
     {
       "name": "RENTON, WA",
       "count": 4,
-      "pct": 1.1
+      "pct": 1
     }
   ],
   "releaseSources": {
@@ -441,7 +441,7 @@
       }
     ],
     "currentMedianDaysHeld": 54.3,
-    "currentLongestDaysHeld": 973.9
+    "currentLongestDaysHeld": 974
   },
   "bond": {
     "withBond": 42,
