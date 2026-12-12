@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T18:19:14",
+  "generatedAt": "2026-12-11T19:19:16",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 387,
-    "bookingsObserved": 273,
+    "bookingsTracked": 388,
+    "bookingsObserved": 274,
     "releasesObserved": 285,
-    "inCustody": 102,
-    "uniquePeople": 387
+    "inCustody": 103,
+    "uniquePeople": 388
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-11",
-      "booked": 6,
+      "booked": 7,
       "released": 5
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 88,
-      "pct": 10.9
+      "count": 89,
+      "pct": 11
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -219,7 +219,7 @@
     {
       "name": "Assault 4th-Domestic Violence",
       "count": 15,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "CRIM TRESPASS 2ND",
@@ -242,14 +242,14 @@
       "pct": 1.5
     },
     {
-      "name": "Violation of DV NCO",
+      "name": "ASLT 4TH DOMESTIC VIOLENCE",
       "count": 11,
       "pct": 1.4
     },
     {
-      "name": "ASLT 4TH DOMESTIC VIOLENCE",
-      "count": 10,
-      "pct": 1.2
+      "name": "Violation of DV NCO",
+      "count": 11,
+      "pct": 1.4
     },
     {
       "name": "BURGLARY 2ND DEGREE",
@@ -266,19 +266,19 @@
     {
       "name": "SUP",
       "count": 354,
-      "pct": 43.8,
+      "pct": 43.7,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 242,
+      "count": 243,
       "pct": 30,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 100,
-      "pct": 12.4,
+      "pct": 12.3,
       "label": "U.S. Marshals hold"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "OCC",
-      "count": 29,
-      "pct": 3.6,
+      "count": 30,
+      "pct": 3.7,
       "label": "OCC"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 321,
-      "pct": 82.9
+      "count": 322,
+      "pct": 83
     },
     {
       "name": "Female",
       "count": 66,
-      "pct": 17.1
+      "pct": 17
     }
   ],
   "ages": {
@@ -327,7 +327,7 @@
       },
       {
         "label": "25–34",
-        "count": 94
+        "count": 95
       },
       {
         "label": "35–44",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 104,
-      "pct": 27.3
+      "pct": 27.2
     },
     {
       "name": "SPOKANE, WA",
@@ -356,8 +356,8 @@
     },
     {
       "name": "CLE ELUM, WA",
-      "count": 26,
-      "pct": 6.8
+      "count": 27,
+      "pct": 7.1
     },
     {
       "name": "YAKIMA, WA",
@@ -440,15 +440,15 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 54.4,
+    "currentMedianDaysHeld": 52.6,
     "currentLongestDaysHeld": 974.1
   },
   "bond": {
     "withBond": 42,
-    "noBond": 60,
+    "noBond": 61,
     "medianBond": 75000,
     "maxBond": 2000000,
-    "totalBond": 11417400
+    "totalBond": 11437400
   },
   "chargesPerBooking": 2.1
 }
