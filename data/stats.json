@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T09:19:16",
+  "generatedAt": "2026-12-12T10:19:14",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 390,
-    "bookingsObserved": 276,
+    "bookingsTracked": 391,
+    "bookingsObserved": 277,
     "releasesObserved": 285,
-    "inCustody": 105,
-    "uniquePeople": 390
+    "inCustody": 106,
+    "uniquePeople": 391
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 2,
+      "booked": 3,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 90,
-      "pct": 11.1
+      "count": 91,
+      "pct": 11.2
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 354,
-      "pct": 43.6,
+      "pct": 43.5,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 245,
-      "pct": 30.2,
+      "count": 246,
+      "pct": 30.3,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -310,12 +310,12 @@
     {
       "name": "Male",
       "count": 324,
-      "pct": 83.1
+      "pct": 82.9
     },
     {
       "name": "Female",
-      "count": 66,
-      "pct": 16.9
+      "count": 67,
+      "pct": 17.1
     }
   ],
   "ages": {
@@ -339,20 +339,20 @@
       },
       {
         "label": "55+",
-        "count": 30
+        "count": 31
       }
     ]
   },
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 104,
-      "pct": 27.1
+      "count": 105,
+      "pct": 27.3
     },
     {
       "name": "SPOKANE, WA",
       "count": 34,
-      "pct": 8.9
+      "pct": 8.8
     },
     {
       "name": "CLE ELUM, WA",
@@ -445,7 +445,7 @@
   },
   "bond": {
     "withBond": 43,
-    "noBond": 62,
+    "noBond": 63,
     "medianBond": 75000,
     "maxBond": 2000000,
     "totalBond": 11438400
