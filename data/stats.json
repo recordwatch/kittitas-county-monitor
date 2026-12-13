@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T05:19:16",
+  "generatedAt": "2026-12-13T06:19:17",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 395,
-    "bookingsObserved": 281,
+    "bookingsTracked": 396,
+    "bookingsObserved": 282,
     "releasesObserved": 288,
-    "inCustody": 107,
-    "uniquePeople": 395
+    "inCustody": 108,
+    "uniquePeople": 396
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-13",
-      "booked": 1,
+      "booked": 2,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 92,
-      "pct": 11.2
+      "count": 93,
+      "pct": 11.3
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 355,
-      "pct": 43.4,
+      "pct": 43.3,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 248,
-      "pct": 30.3,
+      "count": 249,
+      "pct": 30.4,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 327,
+      "count": 328,
       "pct": 82.8
     },
     {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 137
+        "count": 138
       },
       {
         "label": "45–54",
@@ -362,7 +362,7 @@
     {
       "name": "YAKIMA, WA",
       "count": 22,
-      "pct": 5.7
+      "pct": 5.6
     },
     {
       "name": "MOSES LAKE, WA",
@@ -440,12 +440,12 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 51.5,
-    "currentLongestDaysHeld": 975.5
+    "currentMedianDaysHeld": 50.9,
+    "currentLongestDaysHeld": 975.6
   },
   "bond": {
     "withBond": 45,
-    "noBond": 62,
+    "noBond": 63,
     "medianBond": 60000,
     "maxBond": 2000000,
     "totalBond": 11440900
