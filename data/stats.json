@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T17:19:14",
+  "generatedAt": "2026-12-12T18:19:13",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 393,
     "bookingsObserved": 279,
-    "releasesObserved": 286,
-    "inCustody": 107,
+    "releasesObserved": 287,
+    "inCustody": 106,
     "uniquePeople": 393
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-12",
       "booked": 5,
-      "released": 2
+      "released": 3
     }
   ],
   "topCharges": [
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 106,
-      "pct": 27.4
+      "count": 105,
+      "pct": 27.1
     },
     {
       "name": "SPOKANE, WA",
@@ -406,18 +406,18 @@
     }
   ],
   "releaseSources": {
-    "official": 285,
+    "official": 286,
     "observed": 1,
     "releasedListOnly": 37
   },
   "stay": {
-    "releasedCount": 286,
+    "releasedCount": 287,
     "medianDays": 2.6,
-    "meanDays": 27,
+    "meanDays": 26.9,
     "buckets": [
       {
         "label": "< 1 day",
-        "count": 98
+        "count": 99
       },
       {
         "label": "1–3 days",
@@ -440,15 +440,15 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 51,
-    "currentLongestDaysHeld": 975
+    "currentMedianDaysHeld": 51.2,
+    "currentLongestDaysHeld": 975.1
   },
   "bond": {
-    "withBond": 45,
+    "withBond": 44,
     "noBond": 62,
-    "medianBond": 60000,
+    "medianBond": 67500,
     "maxBond": 2000000,
-    "totalBond": 11439900
+    "totalBond": 11438900
   },
   "chargesPerBooking": 2.1
 }
