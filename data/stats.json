@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:19:14",
+  "generatedAt": "2026-12-13T14:19:14",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 396,
@@ -209,12 +209,12 @@
     {
       "name": "OPER VEH W/OUT IGNITION INTERLOCK",
       "count": 16,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "ASSAULT 2ND DEGREE",
       "count": 16,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "Assault 4th-Domestic Violence",
@@ -265,8 +265,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 355,
-      "pct": 43.3,
+      "count": 356,
+      "pct": 43.4,
       "label": "Superior Court"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "UDC",
       "count": 66,
-      "pct": 8.1,
+      "pct": 8,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -444,11 +444,11 @@
     "currentLongestDaysHeld": 975.9
   },
   "bond": {
-    "withBond": 45,
-    "noBond": 61,
-    "medianBond": 60000,
+    "withBond": 47,
+    "noBond": 59,
+    "medianBond": 50000,
     "maxBond": 2000000,
-    "totalBond": 11441400
+    "totalBond": 11471900
   },
   "chargesPerBooking": 2.1
 }
