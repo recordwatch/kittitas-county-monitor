@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T03:19:16",
+  "generatedAt": "2026-12-13T04:19:14",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 394,
-    "bookingsObserved": 280,
+    "bookingsTracked": 395,
+    "bookingsObserved": 281,
     "releasesObserved": 287,
-    "inCustody": 107,
-    "uniquePeople": 394
+    "inCustody": 108,
+    "uniquePeople": 395
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-13",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 91,
-      "pct": 11.1
+      "count": 92,
+      "pct": 11.2
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -174,7 +174,7 @@
     {
       "name": "DWLS THIRD DEGREE",
       "count": 52,
-      "pct": 6.4
+      "pct": 6.3
     },
     {
       "name": "THEFT 3RD DEG",
@@ -266,25 +266,25 @@
     {
       "name": "SUP",
       "count": 355,
-      "pct": 43.5,
+      "pct": 43.4,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 248,
-      "pct": 30.4,
+      "pct": 30.3,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 100,
-      "pct": 12.3,
+      "pct": 12.2,
       "label": "U.S. Marshals hold"
     },
     {
       "name": "UDC",
-      "count": 64,
-      "pct": 7.8,
+      "count": 66,
+      "pct": 8.1,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -310,12 +310,12 @@
     {
       "name": "Male",
       "count": 327,
-      "pct": 83
+      "pct": 82.8
     },
     {
       "name": "Female",
-      "count": 67,
-      "pct": 17
+      "count": 68,
+      "pct": 17.2
     }
   ],
   "ages": {
@@ -327,7 +327,7 @@
       },
       {
         "label": "25–34",
-        "count": 97
+        "count": 98
       },
       {
         "label": "35–44",
@@ -347,12 +347,12 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 106,
-      "pct": 27.3
+      "pct": 27.2
     },
     {
       "name": "SPOKANE, WA",
       "count": 34,
-      "pct": 8.8
+      "pct": 8.7
     },
     {
       "name": "CLE ELUM, WA",
@@ -367,7 +367,7 @@
     {
       "name": "MOSES LAKE, WA",
       "count": 13,
-      "pct": 3.4
+      "pct": 3.3
     },
     {
       "name": "KITTITAS, WA",
@@ -440,15 +440,15 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 51.4,
-    "currentLongestDaysHeld": 975.4
+    "currentMedianDaysHeld": 50.8,
+    "currentLongestDaysHeld": 975.5
   },
   "bond": {
-    "withBond": 44,
+    "withBond": 45,
     "noBond": 63,
-    "medianBond": 67500,
+    "medianBond": 60000,
     "maxBond": 2000000,
-    "totalBond": 11438900
+    "totalBond": 11440900
   },
   "chargesPerBooking": 2.1
 }

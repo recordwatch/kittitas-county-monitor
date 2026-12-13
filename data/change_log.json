@@ -1,5 +1,35 @@
 [
   {
+    "id": "48008",
+    "localId": "113662",
+    "name": "RIVERA, VICTORIA ELIZABETH",
+    "age": 27,
+    "city": "TEHACHAPI, CA",
+    "bookedAt": "2026-12-13T03:15:00",
+    "sex": "F",
+    "charges": [
+      {
+        "description": "RECKLESS DRIVING",
+        "statute": "46.61.500",
+        "caseNumber": "T00798138WSP",
+        "court": "UDC"
+      },
+      {
+        "description": "DRIVING UNDER THE INFLUENCE",
+        "statute": "46.61.502",
+        "caseNumber": "T00798138WSP",
+        "court": "UDC"
+      }
+    ],
+    "bondTotal": 2000,
+    "detailsCheckedAt": "2026-12-13T04:19:14",
+    "status": "in_custody",
+    "firstSeen": "2026-12-13T04:19:14",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "45418",
     "localId": "108855",
     "name": "BARGER, COLE WILLIAM",
@@ -16,7 +46,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-13T00:19:17",
     "releasedAt": null,
@@ -88,7 +118,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-12T10:19:14",
     "releasedAt": null,
@@ -177,20 +207,20 @@
     "sex": "F",
     "charges": [
       {
-        "description": "UNLAWFUL IMPRISONMMT",
-        "statute": "9A.40.040",
+        "description": "ASLT 4TH DOMESTIC VIOLENCE",
+        "statute": "9A.36.041.DV",
         "caseNumber": "AUTHTOHOLD",
         "court": "SUP"
       },
       {
-        "description": "ASLT 4TH DOMESTIC VIOLENCE",
-        "statute": "9A.36.041.DV",
+        "description": "UNLAWFUL IMPRISONMMT",
+        "statute": "9A.40.040",
         "caseNumber": "AUTHTOHOLD",
         "court": "SUP"
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-11T11:19:18",
     "releasedAt": null,
@@ -214,7 +244,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-11T11:19:18",
     "releasedAt": null,
@@ -238,7 +268,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-11T11:19:18",
     "releasedAt": null,
@@ -882,9 +912,9 @@
     "sex": "M",
     "charges": [
       {
-        "description": "DRIVING UNDER THE INFLUENCE",
-        "statute": "46.61.502",
-        "caseNumber": "26CR265142KCS",
+        "description": "DWLS THIRD DEGREE",
+        "statute": "46.20.342.1C",
+        "caseNumber": "26CR265147KCS",
         "court": "LDC"
       },
       {
@@ -894,14 +924,14 @@
         "court": "LDC"
       },
       {
-        "description": "DWLS THIRD DEGREE",
-        "statute": "46.20.342.1C",
-        "caseNumber": "26CR265147KCS",
+        "description": "DRIVING UNDER THE INFLUENCE",
+        "statute": "46.61.502",
+        "caseNumber": "26CR265142KCS",
         "court": "LDC"
       }
     ],
     "bondTotal": 30000,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-05T06:19:14",
     "releasedAt": null,
@@ -978,20 +1008,20 @@
         "court": "SUP"
       },
       {
-        "description": "OBSTRUCT PUBL SERVANT",
-        "statute": "9A.76.020.3",
+        "description": "POSSESION OF A CONTROLLED SUBS",
+        "statute": "69.50.4013",
         "caseNumber": "2610025819",
         "court": "SUP"
       },
       {
-        "description": "POSSESION OF A CONTROLLED SUBS",
-        "statute": "69.50.4013",
+        "description": "OBSTRUCT PUBL SERVANT",
+        "statute": "9A.76.020.3",
         "caseNumber": "2610025819",
         "court": "SUP"
       }
     ],
     "bondTotal": 50000,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-04T17:28:54",
     "releasedAt": null,
@@ -1099,7 +1129,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-04T10:19:17",
     "releasedAt": null,
@@ -2539,7 +2569,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-11-20T17:19:16",
     "releasedAt": null,
@@ -2737,7 +2767,7 @@
       }
     ],
     "bondTotal": 50000,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-11-19T05:19:14",
     "releasedAt": null,
@@ -3117,7 +3147,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-11-13T11:19:17",
     "releasedAt": null,
@@ -3333,7 +3363,7 @@
       }
     ],
     "bondTotal": 75000,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-11-12T14:19:14",
     "releasedAt": null,
@@ -7301,26 +7331,8 @@
     "sex": "M",
     "charges": [
       {
-        "description": "HARASSMENT",
-        "statute": "9A.46.020",
-        "caseNumber": "2610022319",
-        "court": "SUP"
-      },
-      {
-        "description": "ASSAULT 4TH DEGREE",
-        "statute": "9A.36.041",
-        "caseNumber": "2610022319",
-        "court": "SUP"
-      },
-      {
         "description": "CARRY CONCEAL PISTOL W/O PERMT",
         "statute": "9.41.050.1A",
-        "caseNumber": "2610022319",
-        "court": "SUP"
-      },
-      {
-        "description": "CARY/EXH/DRA DANG WE",
-        "statute": "9.41.270",
         "caseNumber": "2610022319",
         "court": "SUP"
       },
@@ -7331,8 +7343,26 @@
         "court": "SUP"
       },
       {
+        "description": "CARY/EXH/DRA DANG WE",
+        "statute": "9.41.270",
+        "caseNumber": "2610022319",
+        "court": "SUP"
+      },
+      {
         "description": "ASSAULT 2ND DEGREE",
         "statute": "9A.36.021.1",
+        "caseNumber": "2610022319",
+        "court": "SUP"
+      },
+      {
+        "description": "ASSAULT 4TH DEGREE",
+        "statute": "9A.36.041",
+        "caseNumber": "2610022319",
+        "court": "SUP"
+      },
+      {
+        "description": "HARASSMENT",
+        "statute": "9A.46.020",
         "caseNumber": "2610022319",
         "court": "SUP"
       },
@@ -7344,7 +7374,7 @@
       }
     ],
     "bondTotal": 100000,
-    "detailsCheckedAt": "2026-12-12T23:19:14",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-11T04:19:13",
     "releasedAt": null,
@@ -7764,7 +7794,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-12T23:19:14",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -7872,7 +7902,7 @@
       }
     ],
     "bondTotal": 75000,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -7889,27 +7919,27 @@
     "sex": "M",
     "charges": [
       {
-        "description": "PROTECTION ORDER VIO PREV CONV ATTE",
-        "statute": "7.105.450.5.A",
-        "caseNumber": "CC2026018ELL/WRT",
-        "court": "LDC"
-      },
-      {
         "description": "PROTECTION ORDER VIOLATION",
         "statute": "7.105.450.1",
         "caseNumber": "CC2026017ELL/WRT",
         "court": "LDC"
       },
       {
-        "description": "ANTIHARASSMENT PROTECTION ORDER VIO",
-        "statute": "7.105.455.2",
-        "caseNumber": "43873ELL/WRT",
-        "court": "LDC"
-      },
-      {
         "description": "PROTECTION ORDER VIOLATION",
         "statute": "7.105.450.1",
         "caseNumber": "44151ELL/WRT",
+        "court": "LDC"
+      },
+      {
+        "description": "PROTECTION ORDER VIO PREV CONV ATTE",
+        "statute": "7.105.450.5.A",
+        "caseNumber": "CC2026018ELL/WRT",
+        "court": "LDC"
+      },
+      {
+        "description": "ANTIHARASSMENT PROTECTION ORDER VIO",
+        "statute": "7.105.455.2",
+        "caseNumber": "43873ELL/WRT",
         "court": "LDC"
       },
       {
@@ -7920,7 +7950,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T00:19:17",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10556,16 +10586,10 @@
     "sex": "M",
     "charges": [
       {
-        "description": "ASSAULT 3RD",
-        "statute": "9A.36.031.1",
-        "caseNumber": "2610013319",
-        "court": "SUP"
-      },
-      {
-        "description": "MAL MIS 2ND",
-        "statute": "9A.48.080",
-        "caseNumber": "2610013319",
-        "court": "SUP"
+        "description": "OPER VEH W/OUT IGNITION INTERLOCK",
+        "statute": "46.20.740",
+        "caseNumber": "26CR66587WSP",
+        "court": "UDC"
       },
       {
         "description": "DRIVING UNDER THE INFLUENCE",
@@ -10580,16 +10604,22 @@
         "court": "UDC"
       },
       {
-        "description": "OPER VEH W/OUT IGNITION INTERLOCK",
-        "statute": "46.20.740",
-        "caseNumber": "26CR66587WSP",
-        "court": "UDC"
+        "description": "ASSAULT 3RD",
+        "statute": "9A.36.031.1",
+        "caseNumber": "2610013319",
+        "court": "SUP"
       },
       {
         "description": "ASSAULT 3RD",
         "statute": "9A.36.031.1",
         "caseNumber": "26CR66588WSP/REM",
         "court": "UDC"
+      },
+      {
+        "description": "MAL MIS 2ND",
+        "statute": "9A.48.080",
+        "caseNumber": "2610013319",
+        "court": "SUP"
       },
       {
         "description": "MAL MISCH 2ND DEG",
@@ -10599,7 +10629,7 @@
       }
     ],
     "bondTotal": 255000,
-    "detailsCheckedAt": "2026-12-12T23:19:14",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11099,7 +11129,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-12T23:19:14",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11147,7 +11177,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-12T23:19:14",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11171,7 +11201,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-12T23:19:14",
+    "detailsCheckedAt": "2026-12-13T04:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
