@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-12T23:19:14",
+  "generatedAt": "2026-12-13T00:19:17",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 393,
-    "bookingsObserved": 279,
+    "bookingsTracked": 394,
+    "bookingsObserved": 280,
     "releasesObserved": 287,
-    "inCustody": 106,
-    "uniquePeople": 393
+    "inCustody": 107,
+    "uniquePeople": 394
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-13",
-      "booked": 8,
-      "released": 15
-    },
     {
       "date": "2026-11-14",
       "booked": 2,
@@ -156,15 +151,20 @@
     },
     {
       "date": "2026-12-12",
-      "booked": 5,
+      "booked": 6,
       "released": 3
+    },
+    {
+      "date": "2026-12-13",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 91,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -189,12 +189,12 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 20,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "HOLD FOR USM, FBI, MP",
       "count": 20,
-      "pct": 2.5
+      "pct": 2.4
     },
     {
       "name": "POSSESION OF A CONTROLLED SUBS",
@@ -265,8 +265,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 354,
-      "pct": 43.4,
+      "count": 355,
+      "pct": 43.5,
       "label": "Superior Court"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "UDC",
       "count": 64,
-      "pct": 7.9,
+      "pct": 7.8,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 326,
+      "count": 327,
       "pct": 83
     },
     {
@@ -323,7 +323,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 68
+        "count": 69
       },
       {
         "label": "25–34",
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 105,
-      "pct": 27.1
+      "count": 106,
+      "pct": 27.3
     },
     {
       "name": "SPOKANE, WA",
@@ -440,12 +440,12 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 51.4,
+    "currentMedianDaysHeld": 51.3,
     "currentLongestDaysHeld": 975.3
   },
   "bond": {
     "withBond": 44,
-    "noBond": 62,
+    "noBond": 63,
     "medianBond": 67500,
     "maxBond": 2000000,
     "totalBond": 11438900
