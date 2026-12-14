@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T08:19:15",
+  "generatedAt": "2026-12-14T09:19:17",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 398,
-    "bookingsObserved": 284,
+    "bookingsTracked": 399,
+    "bookingsObserved": 285,
     "releasesObserved": 294,
-    "inCustody": 104,
-    "uniquePeople": 398
+    "inCustody": 105,
+    "uniquePeople": 399
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-14",
-      "booked": 1,
+      "booked": 2,
       "released": 1
     }
   ],
@@ -222,12 +222,12 @@
       "pct": 1.8
     },
     {
-      "name": "CRIM TRESPASS 2ND",
-      "count": 13,
-      "pct": 1.6
+      "name": "DWLS 2ND DEGREE",
+      "count": 14,
+      "pct": 1.7
     },
     {
-      "name": "DWLS 2ND DEGREE",
+      "name": "CRIM TRESPASS 2ND",
       "count": 13,
       "pct": 1.6
     },
@@ -239,7 +239,7 @@
     {
       "name": "MAL MISCH 3RD DEG",
       "count": 12,
-      "pct": 1.5
+      "pct": 1.4
     },
     {
       "name": "ASLT 4TH DOMESTIC VIOLENCE",
@@ -266,7 +266,7 @@
     {
       "name": "SUP",
       "count": 359,
-      "pct": 43.5,
+      "pct": 43.4,
       "label": "Superior Court"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "UDC",
-      "count": 67,
-      "pct": 8.1,
+      "count": 68,
+      "pct": 8.2,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 330,
-      "pct": 82.9
+      "count": 331,
+      "pct": 83
     },
     {
       "name": "Female",
       "count": 68,
-      "pct": 17.1
+      "pct": 17
     }
   ],
   "ages": {
@@ -335,7 +335,7 @@
       },
       {
         "label": "45–54",
-        "count": 61
+        "count": 62
       },
       {
         "label": "55+",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 107,
-      "pct": 27.3
+      "pct": 27.2
     },
     {
       "name": "SPOKANE, WA",
@@ -440,15 +440,15 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 54,
+    "currentMedianDaysHeld": 52.9,
     "currentLongestDaysHeld": 976.7
   },
   "bond": {
-    "withBond": 46,
+    "withBond": 47,
     "noBond": 58,
-    "medianBond": 55000,
+    "medianBond": 50000,
     "maxBond": 2000000,
-    "totalBond": 11490900
+    "totalBond": 11491900
   },
   "chargesPerBooking": 2.1
 }
