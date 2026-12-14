@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:19:16",
+  "generatedAt": "2026-12-14T04:19:16",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 397,
@@ -169,7 +169,7 @@
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 82,
-      "pct": 10
+      "pct": 9.9
     },
     {
       "name": "DWLS THIRD DEGREE",
@@ -265,20 +265,20 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 356,
-      "pct": 43.3,
+      "count": 359,
+      "pct": 43.5,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 251,
-      "pct": 30.5,
+      "pct": 30.4,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 100,
-      "pct": 12.2,
+      "pct": 12.1,
       "label": "U.S. Marshals hold"
     },
     {
@@ -440,8 +440,8 @@
         "count": 22
       }
     ],
-    "currentMedianDaysHeld": 53.8,
-    "currentLongestDaysHeld": 976.4
+    "currentMedianDaysHeld": 53.9,
+    "currentLongestDaysHeld": 976.5
   },
   "bond": {
     "withBond": 46,
