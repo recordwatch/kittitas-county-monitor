@@ -46,12 +46,12 @@
         "court": "LDC"
       }
     ],
-    "bondTotal": 5000,
-    "detailsCheckedAt": "2026-12-13T16:19:16",
-    "status": "in_custody",
+    "bondTotal": null,
+    "detailsCheckedAt": "2026-12-13T18:34:50",
+    "status": "released",
     "firstSeen": "2026-12-13T06:19:17",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-13T17:38:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -77,7 +77,7 @@
       }
     ],
     "bondTotal": 2500,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-12-13T04:19:14",
     "releasedAt": null,
@@ -107,7 +107,7 @@
       }
     ],
     "bondTotal": 25000,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-12-13T00:19:17",
     "releasedAt": null,
@@ -305,7 +305,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-12-11T11:19:18",
     "releasedAt": null,
@@ -329,7 +329,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-12-11T11:19:18",
     "releasedAt": null,
@@ -992,7 +992,7 @@
       }
     ],
     "bondTotal": 30000,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-12-05T06:19:14",
     "releasedAt": null,
@@ -1082,7 +1082,7 @@
       }
     ],
     "bondTotal": 50000,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-12-04T17:28:54",
     "releasedAt": null,
@@ -1190,7 +1190,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-12-04T10:19:17",
     "releasedAt": null,
@@ -2630,7 +2630,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-11-20T17:19:16",
     "releasedAt": null,
@@ -2828,7 +2828,7 @@
       }
     ],
     "bondTotal": 50000,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-11-19T05:19:14",
     "releasedAt": null,
@@ -3208,7 +3208,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-11-13T11:19:17",
     "releasedAt": null,
@@ -3424,7 +3424,7 @@
       }
     ],
     "bondTotal": 75000,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-11-12T14:19:14",
     "releasedAt": null,
@@ -7134,7 +7134,7 @@
       }
     ],
     "bondTotal": 25000,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-10-13T14:19:16",
     "releasedAt": null,
@@ -7435,7 +7435,7 @@
       }
     ],
     "bondTotal": 100000,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-10-11T04:19:13",
     "releasedAt": null,
@@ -9565,20 +9565,20 @@
         "court": "SUP"
       },
       {
-        "description": "RAPE OF A CHILD",
-        "statute": "9A.44.073",
+        "description": "CHILD MOLEST 1ST",
+        "statute": "9A.44.083",
         "caseNumber": "2610018319/WRT",
         "court": "SUP"
       },
       {
-        "description": "CHILD MOLEST 1ST",
-        "statute": "9A.44.083",
+        "description": "RAPE OF A CHILD",
+        "statute": "9A.44.073",
         "caseNumber": "2610018319/WRT",
         "court": "SUP"
       }
     ],
     "bondTotal": 25000,
-    "detailsCheckedAt": "2026-12-13T13:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9650,7 +9650,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T13:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9674,7 +9674,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-13T13:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9830,7 +9830,7 @@
       }
     ],
     "bondTotal": 100000,
-    "detailsCheckedAt": "2026-12-13T14:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11471,10 +11471,16 @@
     "sex": "M",
     "charges": [
       {
-        "description": "POSSESION OF A CONTROLLED SUBS",
-        "statute": "69.50.4013",
-        "caseNumber": "26CR99289ELL/REM",
-        "court": "LDC"
+        "description": "ARSON 1ST DEGREE",
+        "statute": "9A.48.020.1",
+        "caseNumber": "2610005719",
+        "court": "SUP"
+      },
+      {
+        "description": "RESISTING ARREST",
+        "statute": "9A.76.040",
+        "caseNumber": "2610005719",
+        "court": "SUP"
       },
       {
         "description": "ASSAULT 4TH DEGREE",
@@ -11483,26 +11489,20 @@
         "court": "LDC"
       },
       {
-        "description": "ARSON 1ST DEGREE",
-        "statute": "9A.48.020.1",
-        "caseNumber": "2610005719",
-        "court": "SUP"
-      },
-      {
         "description": "CRIM TRESPASS 1ST",
         "statute": "9A.52.070",
         "caseNumber": "10216CWU/COMM",
         "court": "LDC"
       },
       {
-        "description": "RESISTING ARREST",
-        "statute": "9A.76.040",
-        "caseNumber": "2610005719",
-        "court": "SUP"
+        "description": "POSSESION OF A CONTROLLED SUBS",
+        "statute": "69.50.4013",
+        "caseNumber": "26CR99289ELL/REM",
+        "court": "LDC"
       }
     ],
     "bondTotal": 300500,
-    "detailsCheckedAt": "2026-12-13T13:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11585,8 +11585,14 @@
     "sex": "M",
     "charges": [
       {
-        "description": "DWLS THIRD DEGREE",
-        "statute": "46.20.342.1C",
+        "description": "UNLAWFUL IMPRISONMMT",
+        "statute": "9A.40.040",
+        "caseNumber": "2610002919",
+        "court": "SUP"
+      },
+      {
+        "description": "OBSTRUCT PUBL SERVANT",
+        "statute": "9A.76.020.3",
         "caseNumber": "2610002919",
         "court": "SUP"
       },
@@ -11603,8 +11609,8 @@
         "court": "SUP"
       },
       {
-        "description": "POSS / DELIVERY VUCSA",
-        "statute": "69.50.401",
+        "description": "DWLS THIRD DEGREE",
+        "statute": "46.20.342.1C",
         "caseNumber": "2610002919",
         "court": "SUP"
       },
@@ -11615,32 +11621,26 @@
         "court": "SUP"
       },
       {
-        "description": "MACHINE GUN PROHIBIT",
-        "statute": "9.41.190",
-        "caseNumber": "2610002919",
-        "court": "SUP"
-      },
-      {
         "description": "UNDECTABLE/UNTRACEABLE FIREARMS",
         "statute": "9.41.325",
         "caseNumber": "2610002919",
         "court": "SUP"
       },
       {
-        "description": "UNLAWFUL IMPRISONMMT",
-        "statute": "9A.40.040",
+        "description": "MACHINE GUN PROHIBIT",
+        "statute": "9.41.190",
         "caseNumber": "2610002919",
         "court": "SUP"
       },
       {
-        "description": "OBSTRUCT PUBL SERVANT",
-        "statute": "9A.76.020.3",
+        "description": "POSS / DELIVERY VUCSA",
+        "statute": "69.50.401",
         "caseNumber": "2610002919",
         "court": "SUP"
       }
     ],
     "bondTotal": 750000,
-    "detailsCheckedAt": "2026-12-13T13:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -12017,36 +12017,6 @@
         "court": "SUP"
       },
       {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2510000719",
-        "court": "SUP"
-      },
-      {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2510000719",
-        "court": "SUP"
-      },
-      {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2510000719",
-        "court": "SUP"
-      },
-      {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2510000719",
-        "court": "SUP"
-      },
-      {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2510000719",
-        "court": "SUP"
-      },
-      {
         "description": "ASSAULT 4TH DEGREE",
         "statute": "9A.36.041.2",
         "caseNumber": "C00012329CPL/COMM",
@@ -12069,10 +12039,40 @@
         "statute": "9A.44.115",
         "caseNumber": "2610019619/REM",
         "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2510000719",
+        "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2510000719",
+        "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2510000719",
+        "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2510000719",
+        "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2510000719",
+        "court": "SUP"
       }
     ],
     "bondTotal": 275000,
-    "detailsCheckedAt": "2026-12-13T13:19:14",
+    "detailsCheckedAt": "2026-12-13T18:34:50",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
