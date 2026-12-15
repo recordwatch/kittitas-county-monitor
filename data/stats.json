@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-15T10:19:18",
+  "generatedAt": "2026-12-15T11:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 402,
-    "bookingsObserved": 288,
-    "releasesObserved": 300,
+    "bookingsTracked": 403,
+    "bookingsObserved": 289,
+    "releasesObserved": 301,
     "inCustody": 102,
-    "uniquePeople": 402
+    "uniquePeople": 403
   },
   "bookingsByDay": [
     {
       "date": "2026-11-16",
       "booked": 1,
-      "released": 6
+      "released": 5
     },
     {
       "date": "2026-11-17",
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-15",
-      "booked": 0,
-      "released": 1
+      "booked": 1,
+      "released": 3
     }
   ],
   "topCharges": [
@@ -173,8 +173,8 @@
     },
     {
       "name": "DWLS THIRD DEGREE",
-      "count": 52,
-      "pct": 6.2
+      "count": 53,
+      "pct": 6.3
     },
     {
       "name": "THEFT 3RD DEG",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 365,
-      "pct": 43.8,
+      "pct": 43.7,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 253,
-      "pct": 30.3,
+      "count": 254,
+      "pct": 30.4,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 333,
-      "pct": 82.8
+      "count": 334,
+      "pct": 82.9
     },
     {
       "name": "Female",
       "count": 69,
-      "pct": 17.2
+      "pct": 17.1
     }
   ],
   "ages": {
@@ -323,7 +323,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 70
+        "count": 71
       },
       {
         "label": "25–34",
@@ -362,7 +362,7 @@
     {
       "name": "YAKIMA, WA",
       "count": 22,
-      "pct": 5.6
+      "pct": 5.5
     },
     {
       "name": "MOSES LAKE, WA",
@@ -406,14 +406,14 @@
     }
   ],
   "releaseSources": {
-    "official": 299,
+    "official": 300,
     "observed": 1,
     "releasedListOnly": 39
   },
   "stay": {
-    "releasedCount": 300,
+    "releasedCount": 301,
     "medianDays": 2.4,
-    "meanDays": 26.4,
+    "meanDays": 27,
     "buckets": [
       {
         "label": "< 1 day",
@@ -437,18 +437,18 @@
       },
       {
         "label": "3+ months",
-        "count": 23
+        "count": 24
       }
     ],
-    "currentMedianDaysHeld": 58.1,
-    "currentLongestDaysHeld": 977.7
+    "currentMedianDaysHeld": 55.1,
+    "currentLongestDaysHeld": 977.8
   },
   "bond": {
     "withBond": 44,
     "noBond": 58,
-    "medianBond": 55000,
+    "medianBond": 50000,
     "maxBond": 2000000,
-    "totalBond": 11188400
+    "totalBond": 11018200
   },
   "chargesPerBooking": 2.1
 }
