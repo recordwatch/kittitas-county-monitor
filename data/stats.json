@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:19:15",
+  "generatedAt": "2026-12-14T19:19:14",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 402,
@@ -164,7 +164,7 @@
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 94,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -265,8 +265,8 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 364,
-      "pct": 43.6,
+      "count": 365,
+      "pct": 43.7,
       "label": "Superior Court"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "UDC",
       "count": 68,
-      "pct": 8.2,
+      "pct": 8.1,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -440,7 +440,7 @@
         "count": 23
       }
     ],
-    "currentMedianDaysHeld": 54.4,
+    "currentMedianDaysHeld": 54.5,
     "currentLongestDaysHeld": 977.1
   },
   "bond": {
