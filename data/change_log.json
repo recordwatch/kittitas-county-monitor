@@ -348,7 +348,7 @@
       }
     ],
     "bondTotal": 500,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-12T14:19:15",
     "releasedAt": null,
@@ -444,7 +444,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-11T19:19:16",
     "releasedAt": null,
@@ -793,7 +793,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-08T17:19:14",
     "releasedAt": null,
@@ -981,7 +981,7 @@
       }
     ],
     "bondTotal": 45000,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-12-07T00:19:15",
     "releasedAt": null,
@@ -2185,7 +2185,7 @@
       }
     ],
     "bondTotal": 100,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-11-29T23:19:15",
     "releasedAt": null,
@@ -3490,14 +3490,14 @@
         "court": "SUP"
       },
       {
-        "description": "ASSAULT 4TH DEGREE",
-        "statute": "9A.36.041.2",
+        "description": "KIDNAPPING 1ST DEG",
+        "statute": "9A.40.020.1",
         "caseNumber": "2610024519/WRT",
         "court": "SUP"
       },
       {
-        "description": "KIDNAPPING 1ST DEG",
-        "statute": "9A.40.020.1",
+        "description": "ASSAULT 4TH DEGREE",
+        "statute": "9A.36.041.2",
         "caseNumber": "2610024519/WRT",
         "court": "SUP"
       },
@@ -3515,7 +3515,7 @@
       }
     ],
     "bondTotal": 500000,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-11-12T17:59:47",
     "releasedAt": null,
@@ -4332,7 +4332,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-11-06T11:19:17",
     "releasedAt": null,
@@ -5128,7 +5128,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-30T17:19:14",
     "releasedAt": null,
@@ -5152,7 +5152,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-30T17:19:14",
     "releasedAt": null,
@@ -5176,7 +5176,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-30T18:19:16",
     "releasedAt": null,
@@ -6769,7 +6769,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-16T13:19:13",
     "releasedAt": null,
@@ -6793,7 +6793,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-16T13:19:13",
     "releasedAt": null,
@@ -7122,10 +7122,10 @@
     "sex": "M",
     "charges": [
       {
-        "description": "DRIVING UNDER THE INFLUENCE",
-        "statute": "46.61.502",
-        "caseNumber": "C00018275KCS/REM",
-        "court": "UDC"
+        "description": "RAPE 3RD",
+        "statute": "9A.44.060",
+        "caseNumber": "2610022619",
+        "court": "SUP"
       },
       {
         "description": "ASSAULT 2ND DEGREE",
@@ -7134,20 +7134,20 @@
         "court": "SUP"
       },
       {
-        "description": "RECKLESS ENDANGER",
-        "statute": "9A.36.050",
+        "description": "DRIVING UNDER THE INFLUENCE",
+        "statute": "46.61.502",
         "caseNumber": "C00018275KCS/REM",
         "court": "UDC"
       },
       {
-        "description": "RAPE 3RD",
-        "statute": "9A.44.060",
-        "caseNumber": "2610022619",
-        "court": "SUP"
+        "description": "RECKLESS ENDANGER",
+        "statute": "9A.36.050",
+        "caseNumber": "C00018275KCS/REM",
+        "court": "UDC"
       }
     ],
     "bondTotal": 25100,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-13T22:19:14",
     "releasedAt": null,
@@ -9361,7 +9361,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -9385,7 +9385,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10739,7 +10739,7 @@
       }
     ],
     "bondTotal": 750000,
-    "detailsCheckedAt": "2026-12-15T07:19:15",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10763,7 +10763,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10787,7 +10787,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T08:19:17",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11377,7 +11377,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T07:19:15",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11425,7 +11425,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-15T07:19:15",
+    "detailsCheckedAt": "2026-12-15T13:19:14",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
