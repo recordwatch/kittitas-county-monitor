@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T16:26:48",
+  "generatedAt": "2026-12-16T17:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 405,
-    "bookingsObserved": 291,
+    "bookingsTracked": 406,
+    "bookingsObserved": 292,
     "releasesObserved": 305,
-    "inCustody": 100,
-    "uniquePeople": 405
+    "inCustody": 101,
+    "uniquePeople": 406
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-16",
-      "booked": 1,
+      "booked": 2,
       "released": 2
     }
   ],
@@ -173,8 +173,8 @@
     },
     {
       "name": "DWLS THIRD DEGREE",
-      "count": 54,
-      "pct": 6.4
+      "count": 55,
+      "pct": 6.5
     },
     {
       "name": "THEFT 3RD DEG",
@@ -184,7 +184,7 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 24,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "HARASSMENT",
@@ -266,7 +266,7 @@
     {
       "name": "SUP",
       "count": 365,
-      "pct": 43.4,
+      "pct": 43.3,
       "label": "Superior Court"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "UDC",
-      "count": 69,
-      "pct": 8.2,
+      "count": 70,
+      "pct": 8.3,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 336,
+      "count": 337,
       "pct": 83
     },
     {
@@ -335,7 +335,7 @@
       },
       {
         "label": "45–54",
-        "count": 63
+        "count": 64
       },
       {
         "label": "55+",
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 109,
-      "pct": 27.3
+      "count": 110,
+      "pct": 27.5
     },
     {
       "name": "SPOKANE, WA",
@@ -357,7 +357,7 @@
     {
       "name": "CLE ELUM, WA",
       "count": 29,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "YAKIMA, WA",
@@ -440,12 +440,12 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 59.3,
+    "currentMedianDaysHeld": 57.5,
     "currentLongestDaysHeld": 979
   },
   "bond": {
     "withBond": 45,
-    "noBond": 55,
+    "noBond": 56,
     "medianBond": 50000,
     "maxBond": 2000000,
     "totalBond": 11018800
