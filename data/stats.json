@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:19:17",
+  "generatedAt": "2026-12-17T07:19:34",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 407,
@@ -199,12 +199,12 @@
     {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 19,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "POSSESION OF A CONTROLLED SUBS",
       "count": 19,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "OPER VEH W/OUT IGNITION INTERLOCK",
@@ -278,7 +278,7 @@
     {
       "name": "USM",
       "count": 100,
-      "pct": 11.9,
+      "pct": 11.8,
       "label": "U.S. Marshals hold"
     },
     {
@@ -295,8 +295,8 @@
     },
     {
       "name": "OS",
-      "count": 10,
-      "pct": 1.2,
+      "count": 11,
+      "pct": 1.3,
       "label": "OS"
     },
     {
@@ -440,7 +440,7 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 58,
+    "currentMedianDaysHeld": 58.1,
     "currentLongestDaysHeld": 979.6
   },
   "bond": {
