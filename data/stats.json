@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:19:22",
+  "generatedAt": "2026-12-18T13:19:21",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 409,
@@ -169,7 +169,7 @@
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 82,
-      "pct": 9.7
+      "pct": 9.6
     },
     {
       "name": "DWLS THIRD DEGREE",
@@ -179,7 +179,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 31,
-      "pct": 3.7
+      "pct": 3.6
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -265,14 +265,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 368,
-      "pct": 43.4,
+      "count": 370,
+      "pct": 43.6,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 260,
-      "pct": 30.7,
+      "pct": 30.6,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "UDC",
       "count": 70,
-      "pct": 8.3,
+      "pct": 8.2,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -440,8 +440,8 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 63,
-    "currentLongestDaysHeld": 980.8
+    "currentMedianDaysHeld": 63.1,
+    "currentLongestDaysHeld": 980.9
   },
   "bond": {
     "withBond": 41,
