@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:19:23",
+  "generatedAt": "2026-12-17T17:53:26",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 409,
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 111,
-      "pct": 27.5
+      "count": 110,
+      "pct": 27.3
     },
     {
       "name": "SPOKANE, WA",
@@ -361,8 +361,8 @@
     },
     {
       "name": "YAKIMA, WA",
-      "count": 22,
-      "pct": 5.5
+      "count": 23,
+      "pct": 5.7
     },
     {
       "name": "MOSES LAKE, WA",
