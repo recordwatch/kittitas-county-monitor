@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T20:19:24",
+  "generatedAt": "2026-12-18T21:19:21",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 412,
-    "bookingsObserved": 298,
+    "bookingsTracked": 413,
+    "bookingsObserved": 299,
     "releasesObserved": 311,
-    "inCustody": 101,
-    "uniquePeople": 412
+    "inCustody": 102,
+    "uniquePeople": 413
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 3,
+      "booked": 4,
       "released": 2
     }
   ],
@@ -265,7 +265,7 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 375,
+      "count": 376,
       "pct": 43.9,
       "label": "Superior Court"
     },
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 343,
+      "count": 344,
       "pct": 83.3
     },
     {
@@ -335,7 +335,7 @@
       },
       {
         "label": "45–54",
-        "count": 65
+        "count": 66
       },
       {
         "label": "55+",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 112,
-      "pct": 27.6
+      "pct": 27.5
     },
     {
       "name": "SPOKANE, WA",
@@ -440,12 +440,12 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 59.6,
+    "currentMedianDaysHeld": 58.6,
     "currentLongestDaysHeld": 981.2
   },
   "bond": {
     "withBond": 41,
-    "noBond": 60,
+    "noBond": 61,
     "medianBond": 60000,
     "maxBond": 2000000,
     "totalBond": 11007700
