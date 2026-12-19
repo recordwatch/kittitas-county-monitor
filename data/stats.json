@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T03:19:17",
+  "generatedAt": "2026-12-19T04:19:19",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 416,
-    "bookingsObserved": 302,
+    "bookingsTracked": 417,
+    "bookingsObserved": 303,
     "releasesObserved": 311,
-    "inCustody": 105,
-    "uniquePeople": 416
+    "inCustody": 106,
+    "uniquePeople": 417
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 2,
+      "booked": 3,
       "released": 0
     }
   ],
@@ -178,8 +178,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 33,
-      "pct": 3.8
+      "count": 34,
+      "pct": 3.9
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -214,7 +214,7 @@
     {
       "name": "ASSAULT 2ND DEGREE",
       "count": 16,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "DWLS 2ND DEGREE",
@@ -271,8 +271,8 @@
     },
     {
       "name": "LDC",
-      "count": 263,
-      "pct": 30.5,
+      "count": 264,
+      "pct": 30.6,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 346,
+      "count": 347,
       "pct": 83.2
     },
     {
@@ -327,7 +327,7 @@
       },
       {
         "label": "25–34",
-        "count": 102
+        "count": 103
       },
       {
         "label": "35–44",
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 113,
-      "pct": 27.6
+      "count": 114,
+      "pct": 27.7
     },
     {
       "name": "SPOKANE, WA",
@@ -440,15 +440,15 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 57.4,
-    "currentLongestDaysHeld": 981.4
+    "currentMedianDaysHeld": 56.8,
+    "currentLongestDaysHeld": 981.5
   },
   "bond": {
-    "withBond": 41,
+    "withBond": 42,
     "noBond": 64,
-    "medianBond": 60000,
+    "medianBond": 55000,
     "maxBond": 2000000,
-    "totalBond": 11007700
+    "totalBond": 11007800
   },
   "chargesPerBooking": 2.1
 }
