@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T00:19:22",
+  "generatedAt": "2026-12-19T01:19:22",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 414,
-    "bookingsObserved": 300,
+    "bookingsTracked": 415,
+    "bookingsObserved": 301,
     "releasesObserved": 311,
-    "inCustody": 103,
-    "uniquePeople": 414
+    "inCustody": 104,
+    "uniquePeople": 415
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -164,7 +164,7 @@
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 97,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -187,6 +187,11 @@
       "pct": 2.8
     },
     {
+      "name": "PROTECTION ORDER VIOLATION",
+      "count": 20,
+      "pct": 2.3
+    },
+    {
       "name": "HARASSMENT",
       "count": 20,
       "pct": 2.3
@@ -195,11 +200,6 @@
       "name": "HOLD FOR USM, FBI, MP",
       "count": 20,
       "pct": 2.3
-    },
-    {
-      "name": "PROTECTION ORDER VIOLATION",
-      "count": 19,
-      "pct": 2.2
     },
     {
       "name": "POSSESION OF A CONTROLLED SUBS",
@@ -271,8 +271,8 @@
     },
     {
       "name": "LDC",
-      "count": 261,
-      "pct": 30.3,
+      "count": 262,
+      "pct": 30.4,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 345,
-      "pct": 83.3
+      "count": 346,
+      "pct": 83.4
     },
     {
       "name": "Female",
       "count": 69,
-      "pct": 16.7
+      "pct": 16.6
     }
   ],
   "ages": {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 140
+        "count": 141
       },
       {
         "label": "45–54",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 112,
-      "pct": 27.5
+      "pct": 27.4
     },
     {
       "name": "SPOKANE, WA",
@@ -357,7 +357,7 @@
     {
       "name": "CLE ELUM, WA",
       "count": 30,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "name": "YAKIMA, WA",
@@ -440,12 +440,12 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 57.6,
-    "currentLongestDaysHeld": 981.3
+    "currentMedianDaysHeld": 57.5,
+    "currentLongestDaysHeld": 981.4
   },
   "bond": {
     "withBond": 41,
-    "noBond": 62,
+    "noBond": 63,
     "medianBond": 60000,
     "maxBond": 2000000,
     "totalBond": 11007700
