@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-18T23:19:21",
+  "generatedAt": "2026-12-19T00:19:22",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 413,
-    "bookingsObserved": 299,
+    "bookingsTracked": 414,
+    "bookingsObserved": 300,
     "releasesObserved": 311,
-    "inCustody": 102,
-    "uniquePeople": 413
+    "inCustody": 103,
+    "uniquePeople": 414
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-19",
-      "booked": 7,
-      "released": 3
-    },
     {
       "date": "2026-11-20",
       "booked": 6,
@@ -156,8 +151,13 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 4,
+      "booked": 5,
       "released": 2
+    },
+    {
+      "date": "2026-12-19",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -227,6 +227,11 @@
       "pct": 1.7
     },
     {
+      "name": "ASLT 4TH DOMESTIC VIOLENCE",
+      "count": 13,
+      "pct": 1.5
+    },
+    {
       "name": "CRIM TRESPASS 2ND",
       "count": 13,
       "pct": 1.5
@@ -247,11 +252,6 @@
       "pct": 1.4
     },
     {
-      "name": "ASLT 4TH DOMESTIC VIOLENCE",
-      "count": 12,
-      "pct": 1.4
-    },
-    {
       "name": "MAL MISCH 3RD DEG",
       "count": 12,
       "pct": 1.4
@@ -266,7 +266,7 @@
     {
       "name": "SUP",
       "count": 380,
-      "pct": 44.2,
+      "pct": 44.1,
       "label": "Superior Court"
     },
     {
@@ -301,15 +301,15 @@
     },
     {
       "name": "CEMU",
-      "count": 7,
-      "pct": 0.8,
+      "count": 8,
+      "pct": 0.9,
       "label": "CEMU"
     }
   ],
   "sex": [
     {
       "name": "Male",
-      "count": 344,
+      "count": 345,
       "pct": 83.3
     },
     {
@@ -339,7 +339,7 @@
       },
       {
         "label": "55+",
-        "count": 32
+        "count": 33
       }
     ]
   },
@@ -352,17 +352,17 @@
     {
       "name": "SPOKANE, WA",
       "count": 34,
-      "pct": 8.4
+      "pct": 8.3
     },
     {
       "name": "CLE ELUM, WA",
-      "count": 29,
-      "pct": 7.1
+      "count": 30,
+      "pct": 7.4
     },
     {
       "name": "YAKIMA, WA",
       "count": 23,
-      "pct": 5.7
+      "pct": 5.6
     },
     {
       "name": "MOSES LAKE, WA",
@@ -440,12 +440,12 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 58.6,
+    "currentMedianDaysHeld": 57.6,
     "currentLongestDaysHeld": 981.3
   },
   "bond": {
     "withBond": 41,
-    "noBond": 61,
+    "noBond": 62,
     "medianBond": 60000,
     "maxBond": 2000000,
     "totalBond": 11007700
