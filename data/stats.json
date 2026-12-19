@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T17:19:22",
+  "generatedAt": "2026-12-18T17:54:35",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 410,
-    "bookingsObserved": 296,
+    "bookingsTracked": 411,
+    "bookingsObserved": 297,
     "releasesObserved": 311,
-    "inCustody": 99,
-    "uniquePeople": 410
+    "inCustody": 100,
+    "uniquePeople": 411
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-18",
-      "booked": 1,
+      "booked": 2,
       "released": 2
     }
   ],
@@ -174,7 +174,7 @@
     {
       "name": "DWLS THIRD DEGREE",
       "count": 55,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "THEFT 3RD DEG",
@@ -189,12 +189,12 @@
     {
       "name": "HARASSMENT",
       "count": 20,
-      "pct": 2.4
+      "pct": 2.3
     },
     {
       "name": "HOLD FOR USM, FBI, MP",
       "count": 20,
-      "pct": 2.4
+      "pct": 2.3
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -265,20 +265,20 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 370,
-      "pct": 43.5,
+      "count": 372,
+      "pct": 43.7,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 261,
-      "pct": 30.7,
+      "pct": 30.6,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 100,
-      "pct": 11.8,
+      "pct": 11.7,
       "label": "U.S. Marshals hold"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 341,
+      "count": 342,
       "pct": 83.2
     },
     {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 139
+        "count": 140
       },
       {
         "label": "45–54",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 111,
-      "pct": 27.5
+      "pct": 27.4
     },
     {
       "name": "SPOKANE, WA",
@@ -440,12 +440,12 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 63.3,
+    "currentMedianDaysHeld": 61.4,
     "currentLongestDaysHeld": 981
   },
   "bond": {
     "withBond": 41,
-    "noBond": 58,
+    "noBond": 59,
     "medianBond": 60000,
     "maxBond": 2000000,
     "totalBond": 11007700
