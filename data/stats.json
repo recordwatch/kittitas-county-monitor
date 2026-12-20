@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T22:19:21",
+  "generatedAt": "2026-12-19T23:19:19",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 417,
-    "bookingsObserved": 303,
+    "bookingsTracked": 418,
+    "bookingsObserved": 304,
     "releasesObserved": 315,
-    "inCustody": 102,
-    "uniquePeople": 417
+    "inCustody": 103,
+    "uniquePeople": 418
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-19",
-      "booked": 3,
+      "booked": 4,
       "released": 4
     }
   ],
@@ -242,6 +242,11 @@
       "pct": 1.5
     },
     {
+      "name": "Violation of DV NCO",
+      "count": 12,
+      "pct": 1.4
+    },
+    {
       "name": "BURGLARY 2ND DEGREE",
       "count": 12,
       "pct": 1.4
@@ -255,23 +260,18 @@
       "name": "MAL MISCH 3RD DEG",
       "count": 12,
       "pct": 1.4
-    },
-    {
-      "name": "Violation of DV NCO",
-      "count": 11,
-      "pct": 1.3
     }
   ],
   "courts": [
     {
       "name": "SUP",
       "count": 380,
-      "pct": 44,
+      "pct": 43.9,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 264,
+      "count": 265,
       "pct": 30.6,
       "label": "Lower Kittitas District Court"
     },
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 347,
-      "pct": 83.2
+      "count": 348,
+      "pct": 83.3
     },
     {
       "name": "Female",
       "count": 70,
-      "pct": 16.8
+      "pct": 16.7
     }
   ],
   "ages": {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 141
+        "count": 142
       },
       {
         "label": "45–54",
@@ -361,8 +361,8 @@
     },
     {
       "name": "YAKIMA, WA",
-      "count": 23,
-      "pct": 5.6
+      "count": 24,
+      "pct": 5.8
     },
     {
       "name": "MOSES LAKE, WA",
@@ -440,15 +440,15 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 59.6,
-    "currentLongestDaysHeld": 982.2
+    "currentMedianDaysHeld": 58.5,
+    "currentLongestDaysHeld": 982.3
   },
   "bond": {
-    "withBond": 44,
+    "withBond": 45,
     "noBond": 58,
-    "medianBond": 55000,
+    "medianBond": 50000,
     "maxBond": 2000000,
-    "totalBond": 11118600
+    "totalBond": 11133600
   },
   "chargesPerBooking": 2.1
 }
