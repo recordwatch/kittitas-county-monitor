@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T13:19:22",
+  "generatedAt": "2026-12-21T14:19:21",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 422,
     "bookingsObserved": 308,
-    "releasesObserved": 320,
-    "inCustody": 102,
+    "releasesObserved": 321,
+    "inCustody": 101,
     "uniquePeople": 422
   },
   "bookingsByDay": [
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-21",
       "booked": 4,
-      "released": 5
+      "released": 6
     }
   ],
   "topCharges": [
@@ -406,14 +406,14 @@
     }
   ],
   "releaseSources": {
-    "official": 318,
+    "official": 319,
     "observed": 2,
     "releasedListOnly": 41
   },
   "stay": {
-    "releasedCount": 320,
-    "medianDays": 2.3,
-    "meanDays": 27.4,
+    "releasedCount": 321,
+    "medianDays": 2.4,
+    "meanDays": 27.3,
     "buckets": [
       {
         "label": "< 1 day",
@@ -421,7 +421,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 64
+        "count": 65
       },
       {
         "label": "3–7 days",
@@ -440,15 +440,15 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 60,
+    "currentMedianDaysHeld": 60.2,
     "currentLongestDaysHeld": 983.9
   },
   "bond": {
-    "withBond": 44,
+    "withBond": 43,
     "noBond": 58,
     "medianBond": 50000,
     "maxBond": 2000000,
-    "totalBond": 10452600
+    "totalBond": 10447600
   },
   "chargesPerBooking": 2.1
 }
