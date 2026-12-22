@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T10:19:22",
+  "generatedAt": "2026-12-22T11:19:23",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 423,
-    "bookingsObserved": 309,
-    "releasesObserved": 322,
-    "inCustody": 101,
-    "uniquePeople": 423
+    "bookingsTracked": 425,
+    "bookingsObserved": 311,
+    "releasesObserved": 323,
+    "inCustody": 102,
+    "uniquePeople": 425
   },
   "bookingsByDay": [
     {
@@ -156,25 +156,25 @@
     },
     {
       "date": "2026-12-22",
-      "booked": 0,
-      "released": 0
+      "booked": 2,
+      "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 98,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 82,
-      "pct": 9.4
+      "pct": 9.3
     },
     {
       "name": "DWLS THIRD DEGREE",
-      "count": 57,
-      "pct": 6.5
+      "count": 58,
+      "pct": 6.6
     },
     {
       "name": "THEFT 3RD DEG",
@@ -184,7 +184,7 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 25,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -265,32 +265,32 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 380,
-      "pct": 43.6,
+      "count": 386,
+      "pct": 43.9,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 271,
-      "pct": 31.1,
+      "pct": 30.8,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 100,
-      "pct": 11.5,
+      "pct": 11.4,
       "label": "U.S. Marshals hold"
     },
     {
       "name": "UDC",
-      "count": 71,
-      "pct": 8.1,
+      "count": 73,
+      "pct": 8.3,
       "label": "Upper Kittitas District Court"
     },
     {
       "name": "OCC",
       "count": 31,
-      "pct": 3.6,
+      "pct": 3.5,
       "label": "OCC"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 351,
-      "pct": 83
+      "count": 353,
+      "pct": 83.1
     },
     {
       "name": "Female",
       "count": 72,
-      "pct": 17
+      "pct": 16.9
     }
   ],
   "ages": {
@@ -327,11 +327,11 @@
       },
       {
         "label": "25–34",
-        "count": 103
+        "count": 104
       },
       {
         "label": "35–44",
-        "count": 144
+        "count": 145
       },
       {
         "label": "45–54",
@@ -347,12 +347,12 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 118,
-      "pct": 28.3
+      "pct": 28.2
     },
     {
       "name": "SPOKANE, WA",
       "count": 34,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "CLE ELUM, WA",
@@ -361,8 +361,8 @@
     },
     {
       "name": "YAKIMA, WA",
-      "count": 24,
-      "pct": 5.8
+      "count": 25,
+      "pct": 6
     },
     {
       "name": "MOSES LAKE, WA",
@@ -372,7 +372,7 @@
     {
       "name": "KITTITAS, WA",
       "count": 9,
-      "pct": 2.2
+      "pct": 2.1
     },
     {
       "name": "SEATTLE, WA",
@@ -406,14 +406,14 @@
     }
   ],
   "releaseSources": {
-    "official": 321,
+    "official": 322,
     "observed": 1,
     "releasedListOnly": 42
   },
   "stay": {
-    "releasedCount": 322,
-    "medianDays": 2.3,
-    "meanDays": 25.5,
+    "releasedCount": 323,
+    "medianDays": 2.4,
+    "meanDays": 25.4,
     "buckets": [
       {
         "label": "< 1 day",
@@ -425,7 +425,7 @@
       },
       {
         "label": "3–7 days",
-        "count": 22
+        "count": 23
       },
       {
         "label": "1–4 weeks",
@@ -440,12 +440,12 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 63.2,
-    "currentLongestDaysHeld": 984.7
+    "currentMedianDaysHeld": 62.1,
+    "currentLongestDaysHeld": 984.8
   },
   "bond": {
     "withBond": 43,
-    "noBond": 58,
+    "noBond": 59,
     "medianBond": 60000,
     "maxBond": 2000000,
     "totalBond": 11160100
