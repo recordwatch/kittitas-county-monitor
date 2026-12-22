@@ -36,7 +36,8 @@ endpoint returns 401 — don't use it. Details still load after release.
 - Details cost one ~190 KB request each. Each run fetches details for new
   bookings, new releases (final charges) and released-list-only bookings,
   plus `REFRESH_PER_RUN` (20) least-recently-checked people, 500 ms apart —
-  everyone refreshes about every 3 hours. The first run fetches all (~130,
+  with about 105 people and hourly runs everyone refreshes about every 5 to 6
+  hours. The first run fetches all (~130,
   ~3 min).
 - Bookings that start and end between runs only appear in the released
   table; they're added with `fromReleasedList: true`.
@@ -72,8 +73,8 @@ endpoint returns 401 — don't use it. Details still load after release.
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
   measured gaps were 3–9 hours (median ~5.5 h), not 30 minutes.
-- The real trigger should be an external **cron-job.org** job that POSTs
-  every 30 minutes to
+- The real trigger is an external **cron-job.org** job that POSTs about
+  every hour (measured 2026-12-21: median gap 1 hour over the last 100 runs) to
   `https://api.github.com/repos/recordwatch/kittitas-county-monitor/actions/workflows/scrape.yml/dispatches`
   with body `{"ref":"main"}`, using the same fine-grained token as the other
   county repos (Actions: read & write). That token must include this repo,
