@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:55:12",
+  "generatedAt": "2026-12-21T17:19:20",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 423,
@@ -164,7 +164,7 @@
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 98,
-      "pct": 11.3
+      "pct": 11.2
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -209,7 +209,7 @@
     {
       "name": "OPER VEH W/OUT IGNITION INTERLOCK",
       "count": 17,
-      "pct": 2
+      "pct": 1.9
     },
     {
       "name": "Assault 4th-Domestic Violence",
@@ -227,6 +227,11 @@
       "pct": 1.7
     },
     {
+      "name": "Violation of DV NCO",
+      "count": 14,
+      "pct": 1.6
+    },
+    {
       "name": "ASLT 4TH DOMESTIC VIOLENCE",
       "count": 13,
       "pct": 1.5
@@ -240,11 +245,6 @@
       "name": "POSS DEPICT OF MINOR/SEX EXPLI",
       "count": 13,
       "pct": 1.5
-    },
-    {
-      "name": "Violation of DV NCO",
-      "count": 12,
-      "pct": 1.4
     },
     {
       "name": "BURGLARY 2ND DEGREE",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 380,
-      "pct": 43.7,
+      "pct": 43.6,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 269,
-      "pct": 30.9,
+      "count": 271,
+      "pct": 31.1,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "UDC",
       "count": 71,
-      "pct": 8.2,
+      "pct": 8.1,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -448,7 +448,7 @@
     "noBond": 58,
     "medianBond": 50000,
     "maxBond": 2000000,
-    "totalBond": 10425600
+    "totalBond": 10455600
   },
   "chargesPerBooking": 2.1
 }
