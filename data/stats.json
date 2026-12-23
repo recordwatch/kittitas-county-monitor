@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:19:22",
+  "generatedAt": "2026-12-22T18:19:22",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 426,
@@ -32,7 +32,7 @@
     {
       "date": "2026-11-27",
       "booked": 2,
-      "released": 4
+      "released": 3
     },
     {
       "date": "2026-11-28",
@@ -157,7 +157,7 @@
     {
       "date": "2026-12-22",
       "booked": 3,
-      "released": 1
+      "released": 2
     }
   ],
   "topCharges": [
@@ -188,8 +188,8 @@
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
-      "count": 21,
-      "pct": 2.4
+      "count": 20,
+      "pct": 2.3
     },
     {
       "name": "HARASSMENT",
@@ -271,14 +271,14 @@
     },
     {
       "name": "LDC",
-      "count": 271,
-      "pct": 30.7,
+      "count": 270,
+      "pct": 30.6,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 100,
-      "pct": 11.3,
+      "pct": 11.4,
       "label": "U.S. Marshals hold"
     },
     {
@@ -408,12 +408,12 @@
   "releaseSources": {
     "official": 322,
     "observed": 1,
-    "releasedListOnly": 42
+    "releasedListOnly": 41
   },
   "stay": {
     "releasedCount": 323,
-    "medianDays": 2.4,
-    "meanDays": 25.4,
+    "medianDays": 2.2,
+    "meanDays": 25.3,
     "buckets": [
       {
         "label": "< 1 day",
@@ -421,7 +421,7 @@
       },
       {
         "label": "1–3 days",
-        "count": 66
+        "count": 67
       },
       {
         "label": "3–7 days",
@@ -433,22 +433,22 @@
       },
       {
         "label": "1–3 months",
-        "count": 49
+        "count": 48
       },
       {
         "label": "3+ months",
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 61.3,
-    "currentLongestDaysHeld": 985
+    "currentMedianDaysHeld": 63.5,
+    "currentLongestDaysHeld": 985.1
   },
   "bond": {
-    "withBond": 43,
-    "noBond": 60,
-    "medianBond": 60000,
+    "withBond": 42,
+    "noBond": 61,
+    "medianBond": 67500,
     "maxBond": 2000000,
-    "totalBond": 11160100
+    "totalBond": 11152600
   },
   "chargesPerBooking": 2.1
 }
