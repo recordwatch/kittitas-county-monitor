@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:58:35",
+  "generatedAt": "2026-12-22T17:19:22",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 426,
@@ -265,20 +265,20 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 387,
-      "pct": 43.9,
+      "count": 388,
+      "pct": 44,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 271,
-      "pct": 30.8,
+      "pct": 30.7,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 100,
-      "pct": 11.4,
+      "pct": 11.3,
       "label": "U.S. Marshals hold"
     },
     {
