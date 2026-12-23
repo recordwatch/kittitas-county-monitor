@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:19:22",
+  "generatedAt": "2026-12-22T16:19:22",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 426,
@@ -319,7 +319,7 @@
     }
   ],
   "ages": {
-    "median": 36,
+    "median": 36.5,
     "groups": [
       {
         "label": "18–24",
@@ -327,11 +327,11 @@
       },
       {
         "label": "25–34",
-        "count": 105
+        "count": 104
       },
       {
         "label": "35–44",
-        "count": 145
+        "count": 146
       },
       {
         "label": "45–54",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 118,
-      "pct": 28.2
+      "pct": 28.1
     },
     {
       "name": "SPOKANE, WA",
@@ -357,7 +357,7 @@
     {
       "name": "CLE ELUM, WA",
       "count": 30,
-      "pct": 7.2
+      "pct": 7.1
     },
     {
       "name": "YAKIMA, WA",
@@ -441,7 +441,7 @@
       }
     ],
     "currentMedianDaysHeld": 61.2,
-    "currentLongestDaysHeld": 984.9
+    "currentLongestDaysHeld": 985
   },
   "bond": {
     "withBond": 43,
