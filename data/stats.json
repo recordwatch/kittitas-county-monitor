@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T01:19:25",
+  "generatedAt": "2026-12-23T02:19:26",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 426,
-    "bookingsObserved": 312,
+    "bookingsTracked": 427,
+    "bookingsObserved": 313,
     "releasesObserved": 323,
-    "inCustody": 103,
-    "uniquePeople": 426
+    "inCustody": 104,
+    "uniquePeople": 427
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
@@ -207,14 +207,14 @@
       "pct": 2.2
     },
     {
-      "name": "OPER VEH W/OUT IGNITION INTERLOCK",
+      "name": "Assault 4th-Domestic Violence",
       "count": 17,
       "pct": 1.9
     },
     {
-      "name": "Assault 4th-Domestic Violence",
-      "count": 16,
-      "pct": 1.8
+      "name": "OPER VEH W/OUT IGNITION INTERLOCK",
+      "count": 17,
+      "pct": 1.9
     },
     {
       "name": "ASSAULT 2ND DEGREE",
@@ -271,14 +271,14 @@
     },
     {
       "name": "LDC",
-      "count": 270,
-      "pct": 30.6,
+      "count": 271,
+      "pct": 30.7,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 100,
-      "pct": 11.4,
+      "pct": 11.3,
       "label": "U.S. Marshals hold"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 354,
+      "count": 355,
       "pct": 83.1
     },
     {
@@ -319,7 +319,7 @@
     }
   ],
   "ages": {
-    "median": 36.5,
+    "median": 36,
     "groups": [
       {
         "label": "18–24",
@@ -327,7 +327,7 @@
       },
       {
         "label": "25–34",
-        "count": 104
+        "count": 105
       },
       {
         "label": "35–44",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 118,
-      "pct": 28.1
+      "pct": 28
     },
     {
       "name": "SPOKANE, WA",
@@ -362,7 +362,7 @@
     {
       "name": "YAKIMA, WA",
       "count": 25,
-      "pct": 6
+      "pct": 5.9
     },
     {
       "name": "MOSES LAKE, WA",
@@ -440,12 +440,12 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 63.8,
+    "currentMedianDaysHeld": 62.8,
     "currentLongestDaysHeld": 985.4
   },
   "bond": {
     "withBond": 42,
-    "noBond": 61,
+    "noBond": 62,
     "medianBond": 67500,
     "maxBond": 2000000,
     "totalBond": 11152600
