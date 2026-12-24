@@ -78,7 +78,7 @@ endpoint returns 401 — don't use it. Details still load after release.
   `https://api.github.com/repos/recordwatch/kittitas-county-monitor/actions/workflows/scrape.yml/dispatches`
   with body `{"ref":"main"}`, using the same fine-grained token as the other
   county repos (Actions: read & write). That token must include this repo,
-  and it **expires in August 2027**.
+  and it **expires Aug 20, 2027**.
 
 ## Data files
 - `data/change_log.json` — every booking ever seen, newest `bookedAt` first
