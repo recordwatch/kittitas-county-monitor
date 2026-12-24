@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T15:19:23",
+  "generatedAt": "2026-12-23T16:19:22",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 427,
-    "bookingsObserved": 313,
+    "bookingsTracked": 428,
+    "bookingsObserved": 314,
     "releasesObserved": 326,
-    "inCustody": 101,
-    "uniquePeople": 427
+    "inCustody": 102,
+    "uniquePeople": 428
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-23",
-      "booked": 1,
+      "booked": 2,
       "released": 3
     }
   ],
@@ -164,27 +164,27 @@
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 98,
-      "pct": 11.1
+      "pct": 11
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 82,
-      "pct": 9.3
+      "pct": 9.2
     },
     {
       "name": "DWLS THIRD DEGREE",
       "count": 58,
-      "pct": 6.6
+      "pct": 6.5
     },
     {
       "name": "THEFT 3RD DEG",
       "count": 35,
-      "pct": 4
+      "pct": 3.9
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 25,
-      "pct": 2.8
+      "count": 26,
+      "pct": 2.9
     },
     {
       "name": "PROTECTION ORDER VIOLATION",
@@ -265,14 +265,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 388,
-      "pct": 43.9,
+      "count": 390,
+      "pct": 44,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 273,
-      "pct": 30.9,
+      "pct": 30.8,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "UDC",
       "count": 73,
-      "pct": 8.3,
+      "pct": 8.2,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -309,13 +309,13 @@
   "sex": [
     {
       "name": "Male",
-      "count": 355,
-      "pct": 83.1
+      "count": 356,
+      "pct": 83.2
     },
     {
       "name": "Female",
       "count": 72,
-      "pct": 16.9
+      "pct": 16.8
     }
   ],
   "ages": {
@@ -323,7 +323,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 74
+        "count": 75
       },
       {
         "label": "25–34",
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 118,
-      "pct": 28
+      "count": 119,
+      "pct": 28.2
     },
     {
       "name": "SPOKANE, WA",
@@ -392,17 +392,17 @@
     {
       "name": "TACOMA, WA",
       "count": 4,
-      "pct": 1
+      "pct": 0.9
     },
     {
       "name": "EVERETT, WA",
       "count": 4,
-      "pct": 1
+      "pct": 0.9
     },
     {
       "name": "RENTON, WA",
       "count": 4,
-      "pct": 1
+      "pct": 0.9
     }
   ],
   "releaseSources": {
@@ -440,15 +440,15 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 68.2,
-    "currentLongestDaysHeld": 985.9
+    "currentMedianDaysHeld": 66.3,
+    "currentLongestDaysHeld": 986
   },
   "bond": {
-    "withBond": 40,
+    "withBond": 41,
     "noBond": 61,
     "medianBond": 75000,
     "maxBond": 2000000,
-    "totalBond": 11137100
+    "totalBond": 11157100
   },
   "chargesPerBooking": 2.1
 }
