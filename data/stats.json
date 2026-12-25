@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:19:22",
+  "generatedAt": "2026-12-25T00:19:20",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 429,
@@ -9,11 +9,6 @@
     "uniquePeople": 429
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-25",
-      "booked": 2,
-      "released": 3
-    },
     {
       "date": "2026-11-26",
       "booked": 2,
@@ -156,6 +151,11 @@
     },
     {
       "date": "2026-12-24",
+      "booked": 0,
+      "released": 0
+    },
+    {
+      "date": "2026-12-25",
       "booked": 0,
       "released": 0
     }
