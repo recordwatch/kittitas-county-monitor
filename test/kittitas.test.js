@@ -85,7 +85,7 @@ test('details headers changed: throws (fetchDetails turns it into a failed fetch
 
 // ── End to end: the real scrape.js against built pages in a temp DATA_DIR ────
 
-function scrapeWith(n, html, env = {}) {
+function scrapeWith(n, html, env = {}, edit = l => l) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'kittitas-test-'));
   const log = Array.from({ length: n }, (_, i) => ({
     id: String(50001 + i), localId: String(100001 + i), name: `LAST${i + 1}, FIRST`, age: 44, city: 'ELLENSBURG, WA',
@@ -93,7 +93,7 @@ function scrapeWith(n, html, env = {}) {
     status: 'in_custody', firstSeen: '2026-12-03T20:47:00', releasedAt: null, baseline: false,
   }));
   fs.mkdirSync(path.join(dir, 'data'));
-  fs.writeFileSync(path.join(dir, 'data/change_log.json'), JSON.stringify(log));
+  fs.writeFileSync(path.join(dir, 'data/change_log.json'), JSON.stringify(edit(log)));
   fs.writeFileSync(path.join(dir, 'data/status.json'), JSON.stringify({ inCustody: n, lastUpdated: '2026-12-09T10:00:00' }));
   fs.writeFileSync(path.join(dir, 'page.html'), html);
   // stdout and stderr both kept: a run that succeeds can still log an error.
@@ -103,7 +103,7 @@ function scrapeWith(n, html, env = {}) {
   const after = JSON.parse(fs.readFileSync(path.join(dir, 'data/change_log.json'), 'utf8'));
   fs.rmSync(dir, { recursive: true, force: true });
   const released = after.filter(e => e.status === 'released');
-  return { code: run.status, out: `${run.stdout}${run.stderr}`, rows: after.length,
+  return { code: run.status, out: `${run.stdout}${run.stderr}`, rows: after.length, after,
     released: released.length, official: released.filter(e => e.releaseSource === 'official').length };
 }
 
@@ -173,4 +173,94 @@ test('empty roster or a maintenance page -> stops', () => {
   const r = scrapeWith(8, '<html><body>Site maintenance</body></html>');
   assert.equal(r.code, 1);
   assert.match(r.out, /Roster: column headers changed/);
+});
+
+// ── Release times: only a time that parses is official ───────────────────────
+
+const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/;
+const BAD_TIMES = { blank: '', pending: 'Pending', 'date only': '12/9/2026', 'out of range': '12/9/2026 13:75:00 PM', garbage: 'N/A' };
+
+test('released table with an unparseable release time: release is observed at our scrape time, never official', () => {
+  for (const [label, value] of Object.entries(BAD_TIMES)) {
+    const r = scrapeWith(3, page(people(1, 2), [{ ...person(3), releasedAt: value }]));
+    assert.equal(r.code, 0, `${label}: ${r.out}`);
+    const e = r.after.find(x => x.id === person(3).id);
+    assert.equal(e.status, 'released', label);
+    assert.equal(e.releaseSource, 'observed', `${label}: labeled ${e.releaseSource} with releasedAt ${JSON.stringify(e.releasedAt)}`);
+    assert.match(e.releasedAt, ISO, label);
+  }
+});
+
+test('earlier observed release, released table now shows an unparseable time: stays observed', () => {
+  const r = scrapeWith(2, page(people(1, 2), [{ ...person(3), releasedAt: 'Pending' }]), {}, log => [...log, {
+    ...log[0], id: person(3).id, localId: person(3).localId, name: 'LAST3, FIRST',
+    status: 'released', releasedAt: '2026-12-26T09:00:00', releaseSource: 'observed',
+  }]);
+  assert.equal(r.code, 0, r.out);
+  const e = r.after.find(x => x.id === person(3).id);
+  assert.equal(e.releaseSource, 'observed', `releasedAt ${JSON.stringify(e.releasedAt)}`);
+  assert.equal(e.releasedAt, '2026-12-26T09:00:00');
+});
+
+test('released-list-only booking with an unparseable time: not stored as official', () => {
+  const r = scrapeWith(2, page(people(1, 2), [{ ...person(9), releasedAt: 'Pending' }]));
+  assert.equal(r.code, 0, r.out);
+  const bad = r.after.filter(e => e.releaseSource === 'official' && !ISO.test(e.releasedAt || ''));
+  assert.deepEqual(bad.map(e => [e.id, e.releasedAt]), []);
+});
+
+test('a good release time is still official (control)', () => {
+  const r = scrapeWith(3, page(people(1, 2), [person(3)]));
+  const e = r.after.find(x => x.id === person(3).id);
+  assert.equal(e.releaseSource, 'official');
+  assert.equal(e.releasedAt, '2026-12-09T09:30:00');
+});
+
+// ── Reappearance: a released booking listed again keeps its release ─────────
+
+const releasedFirst = (extra = {}) => log => log.map((e, i) => i === 0
+  ? { ...e, status: 'released', releasedAt: '2026-12-08T14:00:00', releaseSource: 'official', ...extra } : e);
+
+test('reappearance: release undone, kept in releaseReversals, REAPPEARED logged, no duplicate', () => {
+  const r = scrapeWith(3, page(people(1, 3)), {}, releasedFirst());
+  assert.equal(r.code, 0, r.out);
+  assert.equal(r.rows, 3);
+  const e = r.after.find(x => x.id === person(1).id);
+  assert.equal(e.status, 'in_custody');
+  assert.equal(e.releasedAt, null);
+  assert.equal(e.releaseSource, null);
+  assert.match(r.out, /REAPPEARED/);
+  assert.equal(e.releaseReversals?.length, 1, 'no releaseReversals kept');
+  assert.equal(e.releaseReversals[0].releasedAt, '2026-12-08T14:00:00');
+  assert.equal(e.releaseReversals[0].releaseSource, 'official');
+  assert.match(e.releaseReversals[0].reversedAt, ISO);
+});
+
+test('reappearance a second time: earlier reversal kept, new one added after it', () => {
+  const earlier = { releasedAt: '2026-12-05T10:00:00', releaseSource: 'observed', reversedAt: '2026-12-05T11:00:00' };
+  const r = scrapeWith(3, page(people(1, 3)), {}, releasedFirst({ releaseReversals: [earlier] }));
+  const e = r.after.find(x => x.id === person(1).id);
+  assert.equal(e.releaseReversals?.length, 2);
+  assert.deepEqual(e.releaseReversals[0], earlier);
+  assert.equal(e.releaseReversals[1].releasedAt, '2026-12-08T14:00:00');
+});
+
+test('released-list-only booking later listed in custody: reversal kept', () => {
+  const r = scrapeWith(3, page(people(1, 3)), {}, releasedFirst({ fromReleasedList: true }));
+  const e = r.after.find(x => x.id === person(1).id);
+  assert.equal(e.status, 'in_custody');
+  assert.equal(e.releaseReversals?.length, 1);
+});
+
+test('someone simply still in custody: no REAPPEARED line, no releaseReversals', () => {
+  const r = scrapeWith(3, page(people(1, 3)));
+  assert.doesNotMatch(r.out, /REAPPEARED/);
+  assert.ok(r.after.every(e => !e.releaseReversals));
+});
+
+test('isLocalIso: only a real time in range passes', async () => {
+  const { isLocalIso } = await import('../scrapers/kittitas.js');
+  for (const ok of ['2026-12-09T09:30:00', '2026-12-31T23:59:59', '2028-02-29T00:00:00']) assert.equal(isLocalIso(ok), true, ok);
+  for (const bad of [null, undefined, '', 'Pending', '12/9/2026', '2026-12-09T13:75:00', '2026-12-09T24:00:00',
+    '2026-02-30T09:00:00', '2026-13-01T09:00:00', '2026-12-09', ' 2026-12-09T09:30:00']) assert.equal(isLocalIso(bad), false, String(bad));
 });

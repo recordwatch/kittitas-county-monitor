@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { fetchRoster, fetchDetails, delay } from './scrapers/kittitas.js';
+import { fetchRoster, fetchDetails, delay, isLocalIso } from './scrapers/kittitas.js';
 import { nowLocalIso } from './utils.js';
 import { buildStats } from './stats.js';
 
@@ -117,6 +117,17 @@ async function run() {
       continue;
     }
 
+    // Listed again after we marked it released: undo the release, but keep
+    // it in releaseReversals (oldest first) so the history shows it.
+    // Before 2026-12-27 the release was silently erased.
+    if (existing.status === 'released') {
+      console.log(`  REAPPEARED: ${inmate.name} (${inmate.id}), released ${existing.releasedAt} (${existing.releaseSource})`);
+      existing.releaseReversals = [
+        ...(existing.releaseReversals || []),
+        { releasedAt: existing.releasedAt, releaseSource: existing.releaseSource, reversedAt: now },
+      ];
+    }
+
     // Still in custody: refresh fields that change during a stay.
     existing.status = 'in_custody';
     existing.releasedAt = null;
@@ -128,7 +139,15 @@ async function run() {
 
   // Releases: the released table lists the same booking ids with the
   // official release time. Fall back to the scrape where they went missing.
-  const releasedById = new Map(releasedList.filter(r => r.releasedAt).map(r => [r.id, r]));
+  // Only a time that parses counts: a row showing "Pending" or a bare date is
+  // left out (logged), so it can't be stored as official, and a booking seen
+  // only on the released list is added once its time parses.
+  for (const r of releasedList) {
+    if (r.releasedAt && !isLocalIso(r.releasedAt)) {
+      console.log(`  RELEASE TIME UNREADABLE: ${r.id} shows ${JSON.stringify(r.releasedAt)}; not used until it parses`);
+    }
+  }
+  const releasedById = new Map(releasedList.filter(r => isLocalIso(r.releasedAt)).map(r => [r.id, r]));
 
   let releasedCount = 0;
   for (const entry of wasInCustody) {

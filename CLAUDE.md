@@ -1,5 +1,12 @@
 # Kittitas Jail Roster — Project Context
 
+## Pending verification
+Built and merged but not yet seen in production. Remove an item once it's
+confirmed, noting the date and evidence.
+1. **Reappearance** (added 2026-12-27): the first real `REAPPEARED` line in a
+   run log. Check that booking keeps its earlier release in
+   `releaseReversals` and has no duplicate record.
+
 ## What it is
 A public jail roster monitor for Kittitas County, WA, built from the same
 template as `recordwatch/skagit-county-monitor`, `clark-county-monitor`,
@@ -42,7 +49,18 @@ endpoint returns 401 — don't use it. Details still load after release.
 - Bookings that start and end between runs only appear in the released
   table; they're added with `fromReleasedList: true`.
 - Release: `releaseSource: 'official'` from the released table, else
-  `'observed'` (scrape time); retried for 3 days.
+  `'observed'` (scrape time); retried for 3 days. Only a release time that
+  is a real time (`isLocalIso()` in `scrapers/kittitas.js`: right shape and
+  every part in range) counts, because `toLocalIso()` returns the county's
+  raw text when it can't parse it (fixed 2026-12-27; before, "Pending" would
+  have been stored as an official time; 0 bad values in the data then). A
+  row with an unreadable time is logged as `RELEASE TIME UNREADABLE` and
+  ignored until it parses, so a released-list-only booking is added later.
+- Reappearance: if a booking marked released is listed again, it goes back
+  to `in_custody`, the run logs `REAPPEARED`, and the undone release is kept
+  in `releaseReversals` (`{ releasedAt, releaseSource, reversedAt }`, oldest
+  first; added 2026-12-27, same as Clark). Before that the release was
+  silently erased, so "0 reversals" in older data proves nothing.
 - "Arrest Date" is used as `bookedAt` (it's the only intake time given).
 - Blank city & state prints as ","; stored as null.
 - First county with demographics: age (roster) and sex (details). No
@@ -66,9 +84,9 @@ endpoint returns 401 — don't use it. Details still load after release.
   the error and drops that table, so release times fall back to `observed`
   (retried for 3 days). A changed details header counts as a failed details
   fetch, so the charges we have are kept.
-- Tests: `npm test` (parser header checks, and end-to-end runs of
-  `scrape.js` against built pages in a throwaway `DATA_DIR`, with
-  `SKIP_DETAILS=1`).
+- Tests: `npm test` (parser header checks, release-time checks and
+  reappearance, and end-to-end runs of `scrape.js` against built pages in a
+  throwaway `DATA_DIR`, with `SKIP_DETAILS=1`).
 
 ## Scheduling (important)
 - GitHub's own `schedule:` cron is unreliable for small repos — Kitsap's
