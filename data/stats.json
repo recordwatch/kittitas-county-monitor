@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-27T23:19:32",
+  "generatedAt": "2026-12-28T00:19:33",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 434,
-    "bookingsObserved": 320,
+    "bookingsTracked": 435,
+    "bookingsObserved": 321,
     "releasesObserved": 329,
-    "inCustody": 105,
-    "uniquePeople": 434
+    "inCustody": 106,
+    "uniquePeople": 435
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-28",
-      "booked": 2,
-      "released": 2
-    },
     {
       "date": "2026-11-29",
       "booked": 3,
@@ -156,8 +151,13 @@
     },
     {
       "date": "2026-12-27",
-      "booked": 3,
+      "booked": 4,
       "released": 2
+    },
+    {
+      "date": "2026-12-28",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -207,14 +207,14 @@
       "pct": 2.1
     },
     {
-      "name": "OPER VEH W/OUT IGNITION INTERLOCK",
+      "name": "Assault 4th-Domestic Violence",
       "count": 18,
       "pct": 2
     },
     {
-      "name": "Assault 4th-Domestic Violence",
-      "count": 17,
-      "pct": 1.9
+      "name": "OPER VEH W/OUT IGNITION INTERLOCK",
+      "count": 18,
+      "pct": 2
     },
     {
       "name": "ASSAULT 2ND DEGREE",
@@ -272,19 +272,19 @@
     {
       "name": "LDC",
       "count": 273,
-      "pct": 30.5,
+      "pct": 30.4,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 100,
-      "pct": 11.2,
+      "pct": 11.1,
       "label": "U.S. Marshals hold"
     },
     {
       "name": "UDC",
-      "count": 74,
-      "pct": 8.3,
+      "count": 75,
+      "pct": 8.4,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -310,12 +310,12 @@
     {
       "name": "Male",
       "count": 361,
-      "pct": 83.2
+      "pct": 83
     },
     {
       "name": "Female",
-      "count": 73,
-      "pct": 16.8
+      "count": 74,
+      "pct": 17
     }
   ],
   "ages": {
@@ -339,7 +339,7 @@
       },
       {
         "label": "55+",
-        "count": 34
+        "count": 35
       }
     ]
   },
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 122,
-      "pct": 28.5
+      "pct": 28.4
     },
     {
       "name": "SPOKANE, WA",
@@ -356,8 +356,8 @@
     },
     {
       "name": "CLE ELUM, WA",
-      "count": 30,
-      "pct": 7
+      "count": 31,
+      "pct": 7.2
     },
     {
       "name": "YAKIMA, WA",
@@ -440,12 +440,12 @@
         "count": 24
       }
     ],
-    "currentMedianDaysHeld": 66.3,
+    "currentMedianDaysHeld": 65.6,
     "currentLongestDaysHeld": 990.3
   },
   "bond": {
     "withBond": 43,
-    "noBond": 62,
+    "noBond": 63,
     "medianBond": 60000,
     "maxBond": 2000000,
     "totalBond": 11232100
