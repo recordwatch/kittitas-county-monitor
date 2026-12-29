@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T11:19:22",
+  "generatedAt": "2026-12-29T11:29:44",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 443,
-    "bookingsObserved": 329,
+    "bookingsTracked": 444,
+    "bookingsObserved": 330,
     "releasesObserved": 333,
-    "inCustody": 110,
-    "uniquePeople": 443
+    "inCustody": 111,
+    "uniquePeople": 444
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2026-12-29",
-      "booked": 7,
+      "booked": 8,
       "released": 1
     }
   ],
@@ -168,8 +168,8 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 84,
-      "pct": 9.2
+      "count": 85,
+      "pct": 9.3
     },
     {
       "name": "DWLS THIRD DEGREE",
@@ -179,7 +179,7 @@
     {
       "name": "THEFT 3RD DEG",
       "count": 35,
-      "pct": 3.9
+      "pct": 3.8
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -224,7 +224,7 @@
     {
       "name": "DWLS 2ND DEGREE",
       "count": 15,
-      "pct": 1.7
+      "pct": 1.6
     },
     {
       "name": "Violation of DV NCO",
@@ -266,7 +266,7 @@
     {
       "name": "SUP",
       "count": 401,
-      "pct": 44.2,
+      "pct": 44.1,
       "label": "Superior Court"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "USM",
-      "count": 103,
-      "pct": 11.3,
+      "count": 104,
+      "pct": 11.4,
       "label": "U.S. Marshals hold"
     },
     {
@@ -310,12 +310,12 @@
     {
       "name": "Male",
       "count": 365,
-      "pct": 82.4
+      "pct": 82.2
     },
     {
       "name": "Female",
-      "count": 78,
-      "pct": 17.6
+      "count": 79,
+      "pct": 17.8
     }
   ],
   "ages": {
@@ -335,7 +335,7 @@
       },
       {
         "label": "45–54",
-        "count": 70
+        "count": 71
       },
       {
         "label": "55+",
@@ -351,8 +351,8 @@
     },
     {
       "name": "SPOKANE, WA",
-      "count": 35,
-      "pct": 8
+      "count": 36,
+      "pct": 8.2
     },
     {
       "name": "CLE ELUM, WA",
@@ -445,10 +445,10 @@
   },
   "bond": {
     "withBond": 47,
-    "noBond": 63,
+    "noBond": 64,
     "medianBond": 50000,
     "maxBond": 2000000,
     "totalBond": 11267100
   },
-  "chargesPerBooking": 2.1
+  "chargesPerBooking": 2
 }
