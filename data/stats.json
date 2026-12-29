@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:19:22",
+  "generatedAt": "2026-12-29T13:19:37",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 444,
@@ -375,12 +375,12 @@
       "pct": 2.1
     },
     {
-      "name": "SEATTLE, WA",
-      "count": 6,
-      "pct": 1.4
+      "name": "TACOMA, WA",
+      "count": 5,
+      "pct": 1.1
     },
     {
-      "name": "TACOMA, WA",
+      "name": "SEATTLE, WA",
       "count": 5,
       "pct": 1.1
     },
@@ -441,14 +441,14 @@
       }
     ],
     "currentMedianDaysHeld": 60,
-    "currentLongestDaysHeld": 991.8
+    "currentLongestDaysHeld": 991.9
   },
   "bond": {
-    "withBond": 47,
-    "noBond": 64,
-    "medianBond": 50000,
+    "withBond": 48,
+    "noBond": 63,
+    "medianBond": 47500,
     "maxBond": 2000000,
-    "totalBond": 11267100
+    "totalBond": 11292100
   },
   "chargesPerBooking": 2
 }
