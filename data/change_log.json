@@ -1,5 +1,185 @@
 [
   {
+    "id": "47687",
+    "localId": "113092",
+    "name": "AZIZI, PAYKAN",
+    "age": 22,
+    "city": "DES MOINES, WA",
+    "bookedAt": "2026-12-29T09:25:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "DWLS THIRD DEGREE",
+        "statute": "46.20.342.1C",
+        "caseNumber": "26CR125602WSP/WRT",
+        "court": "LDC"
+      }
+    ],
+    "bondTotal": 15000,
+    "detailsCheckedAt": "2026-12-29T11:19:22",
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:19:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "46047",
+    "localId": "110135",
+    "name": "COULTAS, CHRISTOPHER G",
+    "age": 44,
+    "city": "GOLDENDALE, WA",
+    "bookedAt": "2026-12-29T09:25:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "DWLS IN FIRST DEGREE",
+        "statute": "46.20.342.1A",
+        "caseNumber": "5A0077272WSP/WRT",
+        "court": "LDC"
+      }
+    ],
+    "bondTotal": 15000,
+    "detailsCheckedAt": "2026-12-29T11:19:22",
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:19:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "44956",
+    "localId": "109397",
+    "name": "FARMER, SAFIYA TAHIRA",
+    "age": 37,
+    "city": "TACOMA, WA",
+    "bookedAt": "2026-12-29T09:25:00",
+    "sex": "F",
+    "charges": [
+      {
+        "description": "FORGERY",
+        "statute": "9A.60.020",
+        "caseNumber": "2410013319/WRT",
+        "court": "SUP"
+      }
+    ],
+    "bondTotal": null,
+    "detailsCheckedAt": "2026-12-29T11:19:22",
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:19:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "39155",
+    "localId": "97769",
+    "name": "PARENT, MARY ELIZABETH",
+    "age": 39,
+    "city": "SEATTLE, WA",
+    "bookedAt": "2026-12-29T09:25:00",
+    "sex": "F",
+    "charges": [
+      {
+        "description": "DRIVING UNDER THE INFLUENCE",
+        "statute": "46.61.502",
+        "caseNumber": "CC2024015WSP/WRT",
+        "court": "LDC"
+      },
+      {
+        "description": "RECKLESS ENDANGER",
+        "statute": "9A.36.050",
+        "caseNumber": "CC2024015WSP/WRT",
+        "court": "LDC"
+      },
+      {
+        "description": "DWLS THIRD DEGREE",
+        "statute": "46.20.342.1C",
+        "caseNumber": "CC2024015WSP/WRT",
+        "court": "LDC"
+      }
+    ],
+    "bondTotal": 15000,
+    "detailsCheckedAt": "2026-12-29T11:19:22",
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:19:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "27689",
+    "localId": "94967",
+    "name": "PERRY, JOE EDWARD",
+    "age": 42,
+    "city": "PUYALLUP, WA",
+    "bookedAt": "2026-12-29T09:25:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "DWLS THIRD DEGREE",
+        "statute": "46.20.342.1C",
+        "caseNumber": "7Z0595584WSP/WRT",
+        "court": "LDC"
+      }
+    ],
+    "bondTotal": null,
+    "detailsCheckedAt": "2026-12-29T11:19:22",
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:19:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "47071",
+    "localId": "111977",
+    "name": "BRADLEY, ERIKA LORRAINE",
+    "age": 35,
+    "city": "DEER PARK, WA",
+    "bookedAt": "2026-12-29T09:10:00",
+    "sex": "F",
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "statute": "HOLD",
+        "caseNumber": "HOLD",
+        "court": "USM"
+      }
+    ],
+    "bondTotal": null,
+    "detailsCheckedAt": "2026-12-29T11:19:22",
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:19:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
+    "id": "48033",
+    "localId": "113709",
+    "name": "LOPEZESCOBAR, LUIS FERNANDO",
+    "age": 22,
+    "city": "SPOKANE, WA",
+    "bookedAt": "2026-12-29T09:10:00",
+    "sex": "M",
+    "charges": [
+      {
+        "description": "HOLD FOR OTHER AGNCY",
+        "statute": "HOLD",
+        "caseNumber": "HOLD",
+        "court": "USM"
+      }
+    ],
+    "bondTotal": null,
+    "detailsCheckedAt": "2026-12-29T11:19:22",
+    "status": "in_custody",
+    "firstSeen": "2026-12-29T11:19:22",
+    "releasedAt": null,
+    "releaseSource": null,
+    "baseline": false
+  },
+  {
     "id": "48030",
     "name": "URIBE, REBECCA ANN",
     "age": 54,
@@ -807,7 +987,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-12-17T17:19:23",
     "releasedAt": null,
@@ -1457,7 +1637,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-12-11T11:19:18",
     "releasedAt": null,
@@ -1481,7 +1661,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-12-11T11:19:18",
     "releasedAt": null,
@@ -1505,7 +1685,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-12-11T13:19:15",
     "releasedAt": null,
@@ -2150,7 +2330,7 @@
       }
     ],
     "bondTotal": 30000,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-12-05T06:19:14",
     "releasedAt": null,
@@ -2240,7 +2420,7 @@
       }
     ],
     "bondTotal": 50000,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-12-04T17:28:54",
     "releasedAt": null,
@@ -3800,7 +3980,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-11-20T17:19:16",
     "releasedAt": null,
@@ -3998,7 +4178,7 @@
       }
     ],
     "bondTotal": 50000,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-11-19T05:19:14",
     "releasedAt": null,
@@ -4378,7 +4558,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-11-13T11:19:17",
     "releasedAt": null,
@@ -4594,7 +4774,7 @@
       }
     ],
     "bondTotal": 75000,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-11-12T14:19:14",
     "releasedAt": null,
@@ -6652,7 +6832,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-10-25T16:19:14",
     "releasedAt": null,
@@ -8124,7 +8304,7 @@
       }
     ],
     "bondTotal": 25100,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-10-13T22:19:14",
     "releasedAt": null,
@@ -8304,7 +8484,7 @@
       }
     ],
     "bondTotal": 25000,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-10-13T14:19:16",
     "releasedAt": null,
@@ -8599,7 +8779,7 @@
       }
     ],
     "bondTotal": 100000,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-10-11T04:19:13",
     "releasedAt": null,
@@ -10163,7 +10343,7 @@
       }
     ],
     "bondTotal": 500000,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10742,7 +10922,7 @@
       }
     ],
     "bondTotal": 25000,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11716,7 +11896,7 @@
       }
     ],
     "bondTotal": 750000,
-    "detailsCheckedAt": "2026-12-29T05:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -12402,7 +12582,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-29T05:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -12426,11 +12606,11 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-29T06:19:21",
-    "status": "in_custody",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
+    "status": "released",
     "firstSeen": "2026-10-10T22:28:48",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2026-12-29T09:25:00",
+    "releaseSource": "official",
     "baseline": true
   },
   {
@@ -13050,7 +13230,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-29T05:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -13164,7 +13344,7 @@
       }
     ],
     "bondTotal": 705000,
-    "detailsCheckedAt": "2026-12-29T05:19:21",
+    "detailsCheckedAt": "2026-12-29T11:19:22",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
