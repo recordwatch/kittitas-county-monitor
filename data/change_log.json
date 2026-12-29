@@ -113,7 +113,7 @@
       }
     ],
     "bondTotal": 30000,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-12-27T03:19:19",
     "releasedAt": null,
@@ -1529,7 +1529,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-12-11T13:19:15",
     "releasedAt": null,
@@ -1704,7 +1704,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-12-08T16:19:25",
     "releasedAt": null,
@@ -2257,9 +2257,9 @@
     "sex": "M",
     "charges": [
       {
-        "description": "DWLS 2ND DEGREE",
-        "statute": "46.20.342.1B",
-        "caseNumber": "5A0818187KCS/COMM",
+        "description": "DRIVING UNDER THE INFLUENCE",
+        "statute": "46.61.502",
+        "caseNumber": "18676KCS/COMM",
         "court": "LDC"
       },
       {
@@ -2269,14 +2269,14 @@
         "court": "LDC"
       },
       {
-        "description": "DRIVING UNDER THE INFLUENCE",
-        "statute": "46.61.502",
-        "caseNumber": "18676KCS/COMM",
+        "description": "DWLS 2ND DEGREE",
+        "statute": "46.20.342.1B",
+        "caseNumber": "5A0818187KCS/COMM",
         "court": "LDC"
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-12-04T17:19:19",
     "releasedAt": null,
@@ -2293,20 +2293,14 @@
     "sex": "M",
     "charges": [
       {
-        "description": "MAL MIS 2ND",
-        "statute": "9A.48.080",
-        "caseNumber": "2610025919",
-        "court": "SUP"
-      },
-      {
         "description": "BURGLARY 2ND DEGREE",
         "statute": "9A.52.030",
         "caseNumber": "2610025919",
         "court": "SUP"
       },
       {
-        "description": "MAK-HAV BURGLAR TOOL",
-        "statute": "9A.52.060",
+        "description": "MAL MIS 2ND",
+        "statute": "9A.48.080",
         "caseNumber": "2610025919",
         "court": "SUP"
       },
@@ -2321,10 +2315,16 @@
         "statute": "9A.56.050",
         "caseNumber": "2610025919",
         "court": "SUP"
+      },
+      {
+        "description": "MAK-HAV BURGLAR TOOL",
+        "statute": "9A.52.060",
+        "caseNumber": "2610025919",
+        "court": "SUP"
       }
     ],
     "bondTotal": 15000,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-12-04T14:19:21",
     "releasedAt": null,
@@ -3704,7 +3704,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-11-20T12:36:59",
     "releasedAt": null,
@@ -4761,30 +4761,6 @@
     "sex": "F",
     "charges": [
       {
-        "description": "DRIVING UNDER THE INFLUENCE",
-        "statute": "46.61.502",
-        "caseNumber": "43820ELL/COMM",
-        "court": "LDC"
-      },
-      {
-        "description": "PROTECTION ORDER VIOLATION",
-        "statute": "7.105.450.1",
-        "caseNumber": "26CR270767KCS",
-        "court": "LDC"
-      },
-      {
-        "description": "ASSAULT 4TH/DV",
-        "statute": "9A.04.010 KMC",
-        "caseNumber": "26CR230307KCS",
-        "court": "UDC"
-      },
-      {
-        "description": "ASSAULT 4TH/DV",
-        "statute": "9A.04.010 KMC",
-        "caseNumber": "26CR230307KCS",
-        "court": "UDC"
-      },
-      {
         "description": "ASSAULT 2ND DEGREE",
         "statute": "9A.36.021.1",
         "caseNumber": "AUTHTOHOLD",
@@ -4795,10 +4771,34 @@
         "statute": "9a.36.041-DV",
         "caseNumber": "AUTHTOHOLD",
         "court": "SUP"
+      },
+      {
+        "description": "ASSAULT 4TH/DV",
+        "statute": "9A.04.010 KMC",
+        "caseNumber": "26CR230307KCS",
+        "court": "UDC"
+      },
+      {
+        "description": "ASSAULT 4TH/DV",
+        "statute": "9A.04.010 KMC",
+        "caseNumber": "26CR230307KCS",
+        "court": "UDC"
+      },
+      {
+        "description": "DRIVING UNDER THE INFLUENCE",
+        "statute": "46.61.502",
+        "caseNumber": "43820ELL/COMM",
+        "court": "LDC"
+      },
+      {
+        "description": "PROTECTION ORDER VIOLATION",
+        "statute": "7.105.450.1",
+        "caseNumber": "26CR270767KCS",
+        "court": "LDC"
       }
     ],
     "bondTotal": 5000,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-11-10T17:19:15",
     "releasedAt": null,
@@ -4822,7 +4822,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-11-10T14:06:35",
     "releasedAt": null,
@@ -4846,7 +4846,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-11-10T16:19:15",
     "releasedAt": null,
@@ -4870,7 +4870,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-11-10T16:19:15",
     "releasedAt": null,
@@ -4894,7 +4894,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-11-10T16:19:15",
     "releasedAt": null,
@@ -7372,7 +7372,7 @@
       }
     ],
     "bondTotal": 500,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-10-20T06:19:13",
     "releasedAt": null,
@@ -8793,7 +8793,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10180,12 +10180,6 @@
     "sex": "M",
     "charges": [
       {
-        "description": "OPER VEH W/OUT IGNITION INTERLOCK",
-        "statute": "46.20.740",
-        "caseNumber": "26CR137646KCS",
-        "court": "UDC"
-      },
-      {
         "description": "DRIVING UNDER THE INFLUENCE",
         "statute": "46.61.502",
         "caseNumber": "5A0067623WSP/WRT",
@@ -10196,10 +10190,16 @@
         "statute": "46.61.502",
         "caseNumber": "26CR137646KCS",
         "court": "UDC"
+      },
+      {
+        "description": "OPER VEH W/OUT IGNITION INTERLOCK",
+        "statute": "46.20.740",
+        "caseNumber": "26CR137646KCS",
+        "court": "UDC"
       }
     ],
     "bondTotal": 25000,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10838,7 +10838,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -10994,7 +10994,7 @@
       }
     ],
     "bondTotal": 100000,
-    "detailsCheckedAt": "2026-12-28T18:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11482,7 +11482,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2026-12-28T17:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -12330,7 +12330,7 @@
       }
     ],
     "bondTotal": 60000,
-    "detailsCheckedAt": "2026-12-28T17:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -12666,7 +12666,7 @@
       }
     ],
     "bondTotal": 300500,
-    "detailsCheckedAt": "2026-12-28T17:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -12696,7 +12696,7 @@
       }
     ],
     "bondTotal": 1000000,
-    "detailsCheckedAt": "2026-12-28T17:19:20",
+    "detailsCheckedAt": "2026-12-28T22:19:21",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
