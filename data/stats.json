@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:50:27",
+  "generatedAt": "2026-12-28T20:19:23",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 436,
@@ -174,7 +174,7 @@
     {
       "name": "DWLS THIRD DEGREE",
       "count": 58,
-      "pct": 6.5
+      "pct": 6.4
     },
     {
       "name": "THEFT 3RD DEG",
@@ -187,17 +187,17 @@
       "pct": 2.9
     },
     {
+      "name": "HOLD FOR USM, FBI, MP",
+      "count": 21,
+      "pct": 2.3
+    },
+    {
       "name": "PROTECTION ORDER VIOLATION",
       "count": 20,
       "pct": 2.2
     },
     {
       "name": "HARASSMENT",
-      "count": 20,
-      "pct": 2.2
-    },
-    {
-      "name": "HOLD FOR USM, FBI, MP",
       "count": 20,
       "pct": 2.2
     },
@@ -277,20 +277,20 @@
     },
     {
       "name": "USM",
-      "count": 100,
-      "pct": 11.1,
+      "count": 101,
+      "pct": 11.2,
       "label": "U.S. Marshals hold"
     },
     {
       "name": "UDC",
       "count": 75,
-      "pct": 8.4,
+      "pct": 8.3,
       "label": "Upper Kittitas District Court"
     },
     {
       "name": "OCC",
       "count": 31,
-      "pct": 3.5,
+      "pct": 3.4,
       "label": "OCC"
     },
     {
@@ -441,7 +441,7 @@
       }
     ],
     "currentMedianDaysHeld": 67.3,
-    "currentLongestDaysHeld": 991.1
+    "currentLongestDaysHeld": 991.2
   },
   "bond": {
     "withBond": 44,
