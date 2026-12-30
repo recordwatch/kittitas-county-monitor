@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T00:19:22",
+  "generatedAt": "2026-12-30T01:19:22",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 444,
-    "bookingsObserved": 330,
+    "bookingsTracked": 445,
+    "bookingsObserved": 331,
     "releasesObserved": 332,
-    "inCustody": 112,
-    "uniquePeople": 444
+    "inCustody": 113,
+    "uniquePeople": 445
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 0,
+      "booked": 1,
       "released": 0
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 102,
-      "pct": 11.2
+      "count": 104,
+      "pct": 11.4
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -224,7 +224,7 @@
     {
       "name": "DWLS 2ND DEGREE",
       "count": 16,
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "name": "Violation of DV NCO",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 401,
-      "pct": 44,
+      "pct": 43.9,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 279,
-      "pct": 30.6,
+      "count": 281,
+      "pct": 30.7,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -310,12 +310,12 @@
     {
       "name": "Male",
       "count": 365,
-      "pct": 82.2
+      "pct": 82
     },
     {
       "name": "Female",
-      "count": 79,
-      "pct": 17.8
+      "count": 80,
+      "pct": 18
     }
   ],
   "ages": {
@@ -331,7 +331,7 @@
       },
       {
         "label": "35–44",
-        "count": 154
+        "count": 155
       },
       {
         "label": "45–54",
@@ -346,8 +346,8 @@
   "topCities": [
     {
       "name": "ELLENSBURG, WA",
-      "count": 122,
-      "pct": 27.9
+      "count": 123,
+      "pct": 28
     },
     {
       "name": "SPOKANE, WA",
@@ -441,14 +441,14 @@
       }
     ],
     "currentMedianDaysHeld": 60.5,
-    "currentLongestDaysHeld": 992.3
+    "currentLongestDaysHeld": 992.4
   },
   "bond": {
-    "withBond": 50,
+    "withBond": 51,
     "noBond": 62,
-    "medianBond": 47500,
+    "medianBond": 45000,
     "maxBond": 2000000,
-    "totalBond": 11349100
+    "totalBond": 11350100
   },
   "chargesPerBooking": 2.1
 }
