@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:34:11",
+  "generatedAt": "2026-12-30T00:19:22",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 444,
@@ -9,11 +9,6 @@
     "uniquePeople": 444
   },
   "bookingsByDay": [
-    {
-      "date": "2026-11-30",
-      "booked": 4,
-      "released": 6
-    },
     {
       "date": "2026-12-01",
       "booked": 5,
@@ -158,6 +153,11 @@
       "date": "2026-12-29",
       "booked": 8,
       "released": 2
+    },
+    {
+      "date": "2026-12-30",
+      "booked": 0,
+      "released": 0
     }
   ],
   "topCharges": [
@@ -173,8 +173,8 @@
     },
     {
       "name": "DWLS THIRD DEGREE",
-      "count": 61,
-      "pct": 6.7
+      "count": 63,
+      "pct": 6.9
     },
     {
       "name": "THEFT 3RD DEG",
@@ -184,7 +184,7 @@
     {
       "name": "ASSAULT 4TH DEGREE",
       "count": 26,
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "HOLD FOR USM, FBI, MP",
@@ -266,13 +266,13 @@
     {
       "name": "SUP",
       "count": 401,
-      "pct": 44.1,
+      "pct": 44,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
       "count": 279,
-      "pct": 30.7,
+      "pct": 30.6,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -283,8 +283,8 @@
     },
     {
       "name": "UDC",
-      "count": 75,
-      "pct": 8.2,
+      "count": 77,
+      "pct": 8.4,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -440,15 +440,15 @@
         "count": 25
       }
     ],
-    "currentMedianDaysHeld": 60.4,
+    "currentMedianDaysHeld": 60.5,
     "currentLongestDaysHeld": 992.3
   },
   "bond": {
-    "withBond": 49,
-    "noBond": 63,
-    "medianBond": 50000,
+    "withBond": 50,
+    "noBond": 62,
+    "medianBond": 47500,
     "maxBond": 2000000,
-    "totalBond": 11342100
+    "totalBond": 11349100
   },
   "chargesPerBooking": 2.1
 }
