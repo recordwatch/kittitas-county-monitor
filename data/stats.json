@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T05:19:21",
+  "generatedAt": "2026-12-31T06:19:18",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 447,
-    "bookingsObserved": 333,
+    "bookingsTracked": 448,
+    "bookingsObserved": 334,
     "releasesObserved": 339,
-    "inCustody": 108,
-    "uniquePeople": 447
+    "inCustody": 109,
+    "uniquePeople": 448
   },
   "bookingsByDay": [
     {
@@ -151,7 +151,7 @@
     },
     {
       "date": "2026-12-30",
-      "booked": 2,
+      "booked": 3,
       "released": 7
     },
     {
@@ -168,8 +168,8 @@
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
-      "count": 85,
-      "pct": 9.3
+      "count": 86,
+      "pct": 9.4
     },
     {
       "name": "DWLS THIRD DEGREE",
@@ -266,7 +266,7 @@
     {
       "name": "SUP",
       "count": 401,
-      "pct": 43.8,
+      "pct": 43.7,
       "label": "Superior Court"
     },
     {
@@ -277,8 +277,8 @@
     },
     {
       "name": "USM",
-      "count": 104,
-      "pct": 11.4,
+      "count": 105,
+      "pct": 11.5,
       "label": "U.S. Marshals hold"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 366,
+      "count": 367,
       "pct": 81.9
     },
     {
@@ -335,7 +335,7 @@
       },
       {
         "label": "45–54",
-        "count": 72
+        "count": 73
       },
       {
         "label": "55+",
@@ -352,12 +352,12 @@
     {
       "name": "SPOKANE, WA",
       "count": 36,
-      "pct": 8.2
+      "pct": 8.1
     },
     {
       "name": "CLE ELUM, WA",
       "count": 32,
-      "pct": 7.3
+      "pct": 7.2
     },
     {
       "name": "YAKIMA, WA",
@@ -441,14 +441,14 @@
       }
     ],
     "currentMedianDaysHeld": 61.7,
-    "currentLongestDaysHeld": 993.5
+    "currentLongestDaysHeld": 993.6
   },
   "bond": {
     "withBond": 51,
-    "noBond": 57,
+    "noBond": 58,
     "medianBond": 45000,
     "maxBond": 2000000,
     "totalBond": 11290100
   },
-  "chargesPerBooking": 2.1
+  "chargesPerBooking": 2
 }
