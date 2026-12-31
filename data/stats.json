@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T09:19:14",
+  "generatedAt": "2026-12-31T09:39:34",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 448,
-    "bookingsObserved": 334,
-    "releasesObserved": 339,
-    "inCustody": 109,
-    "uniquePeople": 448
+    "bookingsTracked": 449,
+    "bookingsObserved": 335,
+    "releasesObserved": 341,
+    "inCustody": 108,
+    "uniquePeople": 449
   },
   "bookingsByDay": [
     {
@@ -156,8 +156,8 @@
     },
     {
       "date": "2026-12-31",
-      "booked": 1,
-      "released": 1
+      "booked": 2,
+      "released": 3
     }
   ],
   "topCharges": [
@@ -178,8 +178,8 @@
     },
     {
       "name": "THEFT 3RD DEG",
-      "count": 35,
-      "pct": 3.8
+      "count": 36,
+      "pct": 3.9
     },
     {
       "name": "ASSAULT 4TH DEGREE",
@@ -219,7 +219,7 @@
     {
       "name": "ASSAULT 2ND DEGREE",
       "count": 17,
-      "pct": 1.9
+      "pct": 1.8
     },
     {
       "name": "DWLS 2ND DEGREE",
@@ -272,13 +272,13 @@
     {
       "name": "LDC",
       "count": 282,
-      "pct": 30.8,
+      "pct": 30.7,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 105,
-      "pct": 11.5,
+      "pct": 11.4,
       "label": "U.S. Marshals hold"
     },
     {
@@ -289,8 +289,8 @@
     },
     {
       "name": "OCC",
-      "count": 31,
-      "pct": 3.4,
+      "count": 32,
+      "pct": 3.5,
       "label": "OCC"
     },
     {
@@ -310,12 +310,12 @@
     {
       "name": "Male",
       "count": 367,
-      "pct": 81.9
+      "pct": 81.7
     },
     {
       "name": "Female",
-      "count": 81,
-      "pct": 18.1
+      "count": 82,
+      "pct": 18.3
     }
   ],
   "ages": {
@@ -327,7 +327,7 @@
       },
       {
         "label": "25–34",
-        "count": 108
+        "count": 109
       },
       {
         "label": "35–44",
@@ -347,7 +347,7 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 124,
-      "pct": 28.1
+      "pct": 28
     },
     {
       "name": "SPOKANE, WA",
@@ -406,14 +406,14 @@
     }
   ],
   "releaseSources": {
-    "official": 338,
+    "official": 340,
     "observed": 1,
     "releasedListOnly": 44
   },
   "stay": {
-    "releasedCount": 339,
+    "releasedCount": 341,
     "medianDays": 2.4,
-    "meanDays": 26.3,
+    "meanDays": 27.8,
     "buckets": [
       {
         "label": "< 1 day",
@@ -437,18 +437,18 @@
       },
       {
         "label": "3+ months",
-        "count": 27
+        "count": 29
       }
     ],
-    "currentMedianDaysHeld": 61.8,
+    "currentMedianDaysHeld": 58.4,
     "currentLongestDaysHeld": 993.7
   },
   "bond": {
-    "withBond": 51,
+    "withBond": 50,
     "noBond": 58,
-    "medianBond": 45000,
+    "medianBond": 40000,
     "maxBond": 2000000,
-    "totalBond": 11290100
+    "totalBond": 10540100
   },
   "chargesPerBooking": 2
 }
