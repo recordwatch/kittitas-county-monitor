@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T03:19:16",
+  "generatedAt": "2027-01-01T04:01:55",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 458,
-    "bookingsObserved": 344,
+    "bookingsTracked": 459,
+    "bookingsObserved": 345,
     "releasesObserved": 349,
-    "inCustody": 109,
-    "uniquePeople": 458
+    "inCustody": 110,
+    "uniquePeople": 459
   },
   "bookingsByDay": [
     {
@@ -156,15 +156,15 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 4,
+      "booked": 5,
       "released": 1
     }
   ],
   "topCharges": [
     {
       "name": "DRIVING UNDER THE INFLUENCE",
-      "count": 109,
-      "pct": 11.7
+      "count": 110,
+      "pct": 11.8
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
@@ -189,12 +189,12 @@
     {
       "name": "HARASSMENT",
       "count": 21,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "HOLD FOR USM, FBI, MP",
       "count": 21,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "OPER VEH W/OUT IGNITION INTERLOCK",
@@ -265,20 +265,20 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 409,
+      "count": 410,
       "pct": 43.9,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 287,
+      "count": 288,
       "pct": 30.8,
       "label": "Lower Kittitas District Court"
     },
     {
       "name": "USM",
       "count": 105,
-      "pct": 11.3,
+      "pct": 11.2,
       "label": "U.S. Marshals hold"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 374,
+      "count": 375,
       "pct": 81.7
     },
     {
@@ -335,7 +335,7 @@
       },
       {
         "label": "45–54",
-        "count": 73
+        "count": 74
       },
       {
         "label": "55+",
@@ -347,22 +347,22 @@
     {
       "name": "ELLENSBURG, WA",
       "count": 127,
-      "pct": 28.1
+      "pct": 28
     },
     {
       "name": "SPOKANE, WA",
       "count": 36,
-      "pct": 8
+      "pct": 7.9
     },
     {
       "name": "CLE ELUM, WA",
-      "count": 33,
-      "pct": 7.3
+      "count": 32,
+      "pct": 7.1
     },
     {
       "name": "YAKIMA, WA",
       "count": 26,
-      "pct": 5.8
+      "pct": 5.7
     },
     {
       "name": "MOSES LAKE, WA",
@@ -440,15 +440,15 @@
         "count": 29
       }
     ],
-    "currentMedianDaysHeld": 55.8,
-    "currentLongestDaysHeld": 994.4
+    "currentMedianDaysHeld": 54.5,
+    "currentLongestDaysHeld": 994.5
   },
   "bond": {
-    "withBond": 47,
+    "withBond": 48,
     "noBond": 62,
     "medianBond": 45000,
     "maxBond": 2000000,
-    "totalBond": 9687600
+    "totalBond": 9688600
   },
   "chargesPerBooking": 2
 }
