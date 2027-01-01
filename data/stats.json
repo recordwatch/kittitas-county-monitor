@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T09:19:14",
+  "generatedAt": "2027-01-01T10:19:17",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
-    "bookingsTracked": 459,
-    "bookingsObserved": 345,
+    "bookingsTracked": 460,
+    "bookingsObserved": 346,
     "releasesObserved": 351,
-    "inCustody": 108,
-    "uniquePeople": 459
+    "inCustody": 109,
+    "uniquePeople": 460
   },
   "bookingsByDay": [
     {
@@ -156,7 +156,7 @@
     },
     {
       "date": "2027-01-01",
-      "booked": 5,
+      "booked": 6,
       "released": 3
     }
   ],
@@ -164,27 +164,27 @@
     {
       "name": "DRIVING UNDER THE INFLUENCE",
       "count": 110,
-      "pct": 11.8
+      "pct": 11.7
     },
     {
       "name": "HOLD FOR OTHER AGNCY",
       "count": 86,
-      "pct": 9.2
+      "pct": 9.1
     },
     {
       "name": "DWLS THIRD DEGREE",
       "count": 65,
-      "pct": 7
+      "pct": 6.9
     },
     {
       "name": "THEFT 3RD DEG",
       "count": 36,
-      "pct": 3.9
+      "pct": 3.8
     },
     {
       "name": "ASSAULT 4TH DEGREE",
-      "count": 27,
-      "pct": 2.9
+      "count": 28,
+      "pct": 3
     },
     {
       "name": "HARASSMENT",
@@ -265,14 +265,14 @@
   "courts": [
     {
       "name": "SUP",
-      "count": 410,
+      "count": 413,
       "pct": 43.9,
       "label": "Superior Court"
     },
     {
       "name": "LDC",
-      "count": 288,
-      "pct": 30.8,
+      "count": 291,
+      "pct": 31,
       "label": "Lower Kittitas District Court"
     },
     {
@@ -284,7 +284,7 @@
     {
       "name": "UDC",
       "count": 78,
-      "pct": 8.4,
+      "pct": 8.3,
       "label": "Upper Kittitas District Court"
     },
     {
@@ -309,7 +309,7 @@
   "sex": [
     {
       "name": "Male",
-      "count": 375,
+      "count": 376,
       "pct": 81.7
     },
     {
@@ -323,7 +323,7 @@
     "groups": [
       {
         "label": "18–24",
-        "count": 81
+        "count": 82
       },
       {
         "label": "25–34",
@@ -357,7 +357,7 @@
     {
       "name": "CLE ELUM, WA",
       "count": 32,
-      "pct": 7.1
+      "pct": 7
     },
     {
       "name": "YAKIMA, WA",
@@ -444,11 +444,11 @@
     "currentLongestDaysHeld": 994.7
   },
   "bond": {
-    "withBond": 46,
+    "withBond": 47,
     "noBond": 62,
-    "medianBond": 47500,
+    "medianBond": 45000,
     "maxBond": 2000000,
-    "totalBond": 9686600
+    "totalBond": 9716600
   },
   "chargesPerBooking": 2
 }
