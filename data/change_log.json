@@ -40,7 +40,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2027-01-01T03:19:16",
     "releasedAt": null,
@@ -63,12 +63,12 @@
         "court": "LDC"
       }
     ],
-    "bondTotal": 1000,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
-    "status": "in_custody",
+    "bondTotal": null,
+    "detailsCheckedAt": "2027-01-01T07:19:31",
+    "status": "released",
     "firstSeen": "2027-01-01T03:19:16",
-    "releasedAt": null,
-    "releaseSource": null,
+    "releasedAt": "2027-01-01T06:13:00",
+    "releaseSource": "official",
     "baseline": false
   },
   {
@@ -271,7 +271,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-12-31T18:19:25",
     "releasedAt": null,
@@ -295,7 +295,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-12-31T09:39:34",
     "releasedAt": null,
@@ -669,7 +669,7 @@
       }
     ],
     "bondTotal": 10000,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-12-27T14:19:29",
     "releasedAt": null,
@@ -933,7 +933,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-12-22T11:19:23",
     "releasedAt": null,
@@ -963,7 +963,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-12-22T11:19:23",
     "releasedAt": null,
@@ -1122,7 +1122,7 @@
       }
     ],
     "bondTotal": 45000,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-12-19T23:19:19",
     "releasedAt": null,
@@ -1676,7 +1676,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-12-14T10:18:47",
     "releasedAt": null,
@@ -2356,7 +2356,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-12-08T17:19:14",
     "releasedAt": null,
@@ -2550,7 +2550,7 @@
       }
     ],
     "bondTotal": 45000,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-12-07T00:19:15",
     "releasedAt": null,
@@ -4609,7 +4609,7 @@
       }
     ],
     "bondTotal": 50000,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-11-19T05:19:14",
     "releasedAt": null,
@@ -4989,7 +4989,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-11-13T11:19:17",
     "releasedAt": null,
@@ -5205,7 +5205,7 @@
       }
     ],
     "bondTotal": 75000,
-    "detailsCheckedAt": "2027-01-01T03:19:16",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-11-12T14:19:14",
     "releasedAt": null,
@@ -9442,7 +9442,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T02:19:14",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11011,7 +11011,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T02:19:14",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11643,7 +11643,7 @@
       }
     ],
     "bondTotal": 100000,
-    "detailsCheckedAt": "2027-01-01T02:19:14",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11746,7 +11746,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T02:19:14",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -12413,7 +12413,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T02:19:14",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -12443,7 +12443,7 @@
       }
     ],
     "bondTotal": 2000000,
-    "detailsCheckedAt": "2027-01-01T02:19:14",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -13111,7 +13111,7 @@
       }
     ],
     "bondTotal": 250000,
-    "detailsCheckedAt": "2027-01-01T02:19:14",
+    "detailsCheckedAt": "2027-01-01T07:19:31",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
