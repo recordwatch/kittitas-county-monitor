@@ -263,7 +263,7 @@
       }
     ],
     "bondTotal": 35000,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2027-01-01T02:19:14",
     "releasedAt": null,
@@ -981,7 +981,7 @@
       }
     ],
     "bondTotal": 25000,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-12-23T16:19:22",
     "releasedAt": null,
@@ -1029,7 +1029,7 @@
       }
     ],
     "bondTotal": 20000,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-12-22T14:19:33",
     "releasedAt": null,
@@ -1512,7 +1512,7 @@
       }
     ],
     "bondTotal": 25000,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-12-18T14:57:34",
     "releasedAt": null,
@@ -2307,7 +2307,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-12-11T13:19:15",
     "releasedAt": null,
@@ -3711,7 +3711,7 @@
       }
     ],
     "bondTotal": 1000,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-12-01T16:19:18",
     "releasedAt": null,
@@ -3752,20 +3752,20 @@
     "sex": "M",
     "charges": [
       {
-        "description": "POSSESS EXPLOSIVE DE",
-        "statute": "70.74.180",
+        "description": "DWLS THIRD DEGREE",
+        "statute": "46.20.342.1C",
         "caseNumber": "2610025519",
         "court": "SUP"
       },
       {
-        "description": "DWLS THIRD DEGREE",
-        "statute": "46.20.342.1C",
+        "description": "POSSESS EXPLOSIVE DE",
+        "statute": "70.74.180",
         "caseNumber": "2610025519",
         "court": "SUP"
       }
     ],
     "bondTotal": 20000,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-12-01T05:19:18",
     "releasedAt": null,
@@ -4465,7 +4465,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-11-20T12:36:59",
     "releasedAt": null,
@@ -4561,7 +4561,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-11-20T17:19:16",
     "releasedAt": null,
@@ -6856,7 +6856,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T18:19:29",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-30T15:19:16",
     "releasedAt": null,
@@ -6904,7 +6904,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T18:19:29",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-30T17:19:14",
     "releasedAt": null,
@@ -6928,7 +6928,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-30T17:19:14",
     "releasedAt": null,
@@ -7451,7 +7451,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-25T16:19:14",
     "releasedAt": null,
@@ -7546,50 +7546,8 @@
     "sex": "M",
     "charges": [
       {
-        "description": "RESIDENTIAL BURGLARY",
-        "statute": "9A.52.025",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "ASSAULT 4TH DEGREE",
-        "statute": "9A.36.041",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
         "description": "FURNISH/CONSUME ALCOH TO MINOR",
         "statute": "66.44.270",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "RESISTING ARREST",
-        "statute": "9A.76.040",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "OBS PUB SER",
-        "statute": "9A.76.020",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "BURGLARY 1ST",
-        "statute": "9A.52.020",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "VEHICLE PROWLING",
-        "statute": "9A.52.100",
-        "caseNumber": "2610023219",
-        "court": "SUP"
-      },
-      {
-        "description": "MAL MIS 2ND",
-        "statute": "9A.48.080",
         "caseNumber": "2610023219",
         "court": "SUP"
       },
@@ -7600,8 +7558,20 @@
         "court": "SUP"
       },
       {
+        "description": "ASSAULT 4TH DEGREE",
+        "statute": "9A.36.041",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
         "description": "HARASSMENT",
         "statute": "9A.46.020",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
+        "description": "MAL MIS 2ND",
+        "statute": "9A.48.080",
         "caseNumber": "2610023219",
         "court": "SUP"
       },
@@ -7612,8 +7582,38 @@
         "court": "SUP"
       },
       {
+        "description": "BURGLARY 1ST",
+        "statute": "9A.52.020",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
+        "description": "RESIDENTIAL BURGLARY",
+        "statute": "9A.52.025",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
+        "description": "VEHICLE PROWLING",
+        "statute": "9A.52.100",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
         "description": "OBS PUB SER",
         "statute": "9A.76.020",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
+        "description": "OBS PUB SER",
+        "statute": "9A.76.020",
+        "caseNumber": "2610023219",
+        "court": "SUP"
+      },
+      {
+        "description": "RESISTING ARREST",
+        "statute": "9A.76.040",
         "caseNumber": "2610023219",
         "court": "SUP"
       },
@@ -7625,7 +7625,7 @@
       }
     ],
     "bondTotal": 300000,
-    "detailsCheckedAt": "2027-01-01T19:19:14",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-24T03:19:14",
     "releasedAt": null,
@@ -9812,7 +9812,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T18:19:29",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -11457,7 +11457,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T18:19:29",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -12172,44 +12172,14 @@
     "sex": "M",
     "charges": [
       {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2610016719",
-        "court": "SUP"
-      },
-      {
         "description": "UNLAWFUL POSS FRARM 2ND DEGREE",
         "statute": "9.41.040(2)(a)",
         "caseNumber": "2610016719",
         "court": "SUP"
       },
       {
-        "description": "RAPE OF A CHILD",
-        "statute": "9A.44.073",
-        "caseNumber": "2610016719",
-        "court": "SUP"
-      },
-      {
         "description": "SEXUAL/EXPLOIT MINOR",
         "statute": "9.68A.040",
-        "caseNumber": "2610016719",
-        "court": "SUP"
-      },
-      {
-        "description": "RAPE OF A CHILD",
-        "statute": "9A.44.073",
-        "caseNumber": "2610016719",
-        "court": "SUP"
-      },
-      {
-        "description": "RAPE OF A CHILD",
-        "statute": "9A.44.073",
-        "caseNumber": "2610016719",
-        "court": "SUP"
-      },
-      {
-        "description": "RAPE OF A CHILD",
-        "statute": "9A.44.073",
         "caseNumber": "2610016719",
         "court": "SUP"
       },
@@ -12252,12 +12222,42 @@
       {
         "description": "POSS DEPICT OF MINOR/SEX EXPLI",
         "statute": "9.68A.070",
+        "caseNumber": "2610016719",
+        "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2610016719",
+        "court": "SUP"
+      },
+      {
+        "description": "RAPE OF A CHILD",
+        "statute": "9A.44.073",
+        "caseNumber": "2610016719",
+        "court": "SUP"
+      },
+      {
+        "description": "RAPE OF A CHILD",
+        "statute": "9A.44.073",
+        "caseNumber": "2610016719",
+        "court": "SUP"
+      },
+      {
+        "description": "RAPE OF A CHILD",
+        "statute": "9A.44.073",
+        "caseNumber": "2610016719",
+        "court": "SUP"
+      },
+      {
+        "description": "RAPE OF A CHILD",
+        "statute": "9A.44.073",
         "caseNumber": "2610016719",
         "court": "SUP"
       }
     ],
     "bondTotal": 750000,
-    "detailsCheckedAt": "2027-01-01T18:19:29",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -12677,7 +12677,7 @@
       }
     ],
     "bondTotal": null,
-    "detailsCheckedAt": "2027-01-01T18:19:29",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -13278,20 +13278,20 @@
     "sex": "M",
     "charges": [
       {
-        "description": "LURING",
-        "statute": "9A.40.090",
+        "description": "KIDNAP 2ND",
+        "statute": "9A.40.030.1",
         "caseNumber": "2510028119/WRT",
         "court": "SUP"
       },
       {
-        "description": "KIDNAP 2ND",
-        "statute": "9A.40.030.1",
+        "description": "LURING",
+        "statute": "9A.40.090",
         "caseNumber": "2510028119/WRT",
         "court": "SUP"
       }
     ],
     "bondTotal": 500000,
-    "detailsCheckedAt": "2027-01-01T18:19:29",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
@@ -13992,6 +13992,36 @@
         "court": "SUP"
       },
       {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2510000719",
+        "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2510000719",
+        "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2510000719",
+        "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2510000719",
+        "court": "SUP"
+      },
+      {
+        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
+        "statute": "9.68A.070",
+        "caseNumber": "2510000719",
+        "court": "SUP"
+      },
+      {
         "description": "ASSAULT 4TH DEGREE",
         "statute": "9A.36.041.2",
         "caseNumber": "C00012329CPL/COMM",
@@ -14014,40 +14044,10 @@
         "statute": "9A.44.115",
         "caseNumber": "2610019619/REM",
         "court": "SUP"
-      },
-      {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2510000719",
-        "court": "SUP"
-      },
-      {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2510000719",
-        "court": "SUP"
-      },
-      {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2510000719",
-        "court": "SUP"
-      },
-      {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2510000719",
-        "court": "SUP"
-      },
-      {
-        "description": "POSS DEPICT OF MINOR/SEX EXPLI",
-        "statute": "9.68A.070",
-        "caseNumber": "2510000719",
-        "court": "SUP"
       }
     ],
     "bondTotal": 275000,
-    "detailsCheckedAt": "2027-01-01T18:19:29",
+    "detailsCheckedAt": "2027-01-02T00:00:32",
     "status": "in_custody",
     "firstSeen": "2026-10-10T22:28:48",
     "releasedAt": null,
