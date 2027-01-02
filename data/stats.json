@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:19:34",
+  "generatedAt": "2027-01-02T02:19:15",
   "monitoringSince": "2026-10-10T22:28:48",
   "totals": {
     "bookingsTracked": 463,
@@ -440,7 +440,7 @@
         "count": 30
       }
     ],
-    "currentMedianDaysHeld": 53.3,
+    "currentMedianDaysHeld": 53.4,
     "currentLongestDaysHeld": 995.4
   },
   "bond": {
